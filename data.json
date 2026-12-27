@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-27T12:56:14.385732+00:00",
+  "generated_at_utc": "2026-12-27T18:46:00.378844+00:00",
   "edition_date": "Sunday, December 27, 2026",
   "sector_performance": {
     "Banks & Money": {
@@ -46,31 +46,85 @@
   "pages": {
     "stock_market": [
       {
-        "id": "a2f6409816",
-        "title": "Nifty Pharma stocks on a high-dose rally! Laurus Labs, Gland Pharma and 6 others rally up to 163%; what’s next in 2027?",
-        "summary": "Nifty Pharma surged 38.5% in 2026, led by Laurus Labs, Divi’s Laboratories and Gland Pharma. Gains were supported by resilient domestic demand, improving US generics profitability and opportunities from supply-chain shifts and weight-loss drugs.",
-        "link": "https://www.livemint.com/market/stock-market-news/nifty-pharma-stocks-on-a-high-dose-rally-laurus-labs-gland-pharma-and-6-others-rally-up-to-163-what-s-next-in-2027-11798361026015.html",
+        "id": "4f9c09b76c",
+        "title": "Not the US, Korea or Taiwan: Bulgaria's SOFIX surges 95% to become the world's best-performing stock index",
+        "summary": "Bulgaria’s SOFIX index surged about 95% in 2026, making it the world’s top-performing major equity benchmark. Euro adoption, improving market access, rising domestic participation, takeover deals and expectations of future institutional investment helped fuel the rally.",
+        "link": "https://www.livemint.com/market/stock-market-news/not-the-us-korea-or-taiwan-bulgarias-sofix-surges-95-to-become-the-worlds-best-performing-stock-index-11798384110484.html",
         "source": "LiveMint Markets",
         "sources": [
           {
             "name": "LiveMint Markets",
-            "url": "https://www.livemint.com/market/stock-market-news/nifty-pharma-stocks-on-a-high-dose-rally-laurus-labs-gland-pharma-and-6-others-rally-up-to-163-what-s-next-in-2027-11798361026015.html"
+            "url": "https://www.livemint.com/market/stock-market-news/not-the-us-korea-or-taiwan-bulgarias-sofix-surges-95-to-become-the-worlds-best-performing-stock-index-11798384110484.html"
           }
         ],
-        "published": "Sun, 27 Dec 2026 14:55:14 +0530",
-        "sector": "Medicine & Pharma",
+        "published": "Sun, 27 Dec 2026 21:22:09 +0530",
+        "sector": "General Markets",
         "sentiment": {
           "label": "Bullish",
           "score": 3
         },
         "is_ai_related": false,
         "page": "stock_market",
-        "in_simple_words": "This is good news for medicine & pharma — sentiment turned more positive. Nifty Pharma surged 38.5% in 2026, led by Laurus Labs, Divi’s Laboratories and Gland Pharma. Gains were supported by resilient domestic demand, improving US generics profitability and opportunities fr",
+        "in_simple_words": "This is good news for general markets — sentiment turned more positive. Bulgaria’s SOFIX index surged about 95% in 2026, making it the world’s top-performing major equity benchmark. Euro adoption, improving market access, rising domestic participation, takeover deals and",
         "means_for_you": [
-          "Keep an eye on Sun Pharma, Cipla, Dr Reddy's, Nifty Pharma — sentiment here is currently supportive."
+          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
         ],
-        "why_matters": "Pharma is largely export-driven (US generics), so it reacts sharply to USFDA plant approvals or warning letters — usually stock-specific, not index-wide.",
-        "watch": "Sun Pharma, Cipla, Dr Reddy's, Nifty Pharma"
+        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
+        "watch": "Nifty 50, Sensex"
+      },
+      {
+        "id": "6458fb231a",
+        "title": "IndusInd Bank shares jump 17% in 2026, set to end 2-year slump; what's driving recovery and how much upside ahead?",
+        "summary": "IndusInd Bank shares have rebounded 17.5% in 2026 after declines in 2024 and 2025, supported by stronger profitability and improving asset quality. The bank returned to profit in the September quarter, while brokerages remain cautiously optimistic about its longer-term recovery.",
+        "link": "https://www.livemint.com/market/stock-market-news/indusind-bank-shares-jump-17-in-2026-set-to-end-2-year-slump-whats-driving-recovery-and-how-much-upside-ahead-11798374136677.html",
+        "source": "LiveMint Markets",
+        "sources": [
+          {
+            "name": "LiveMint Markets",
+            "url": "https://www.livemint.com/market/stock-market-news/indusind-bank-shares-jump-17-in-2026-set-to-end-2-year-slump-whats-driving-recovery-and-how-much-upside-ahead-11798374136677.html"
+          }
+        ],
+        "published": "Sun, 27 Dec 2026 19:30:13 +0530",
+        "sector": "Banks & Money",
+        "sentiment": {
+          "label": "Bullish",
+          "score": 3
+        },
+        "is_ai_related": false,
+        "page": "stock_market",
+        "in_simple_words": "This is good news for banks & money — sentiment turned more positive. IndusInd Bank shares have rebounded 17.5% in 2026 after declines in 2024 and 2025, supported by stronger profitability and improving asset quality. The bank returned to profit in the September quarter",
+        "means_for_you": [
+          "Keep an eye on HDFC Bank, ICICI Bank, SBI, Bank Nifty — sentiment here is currently supportive."
+        ],
+        "why_matters": "Banking is the single heaviest-weighted group in Nifty 50 and Sensex, so it tends to move the index before the index moves it. RBI repo-rate and NPA commentary especially affects NBFCs and housing finance names.",
+        "watch": "HDFC Bank, ICICI Bank, SBI, Bank Nifty"
+      },
+      {
+        "id": "eb218fb238",
+        "title": "US stock markets this week: Wall Street ends 2nd straight week in green - Will Santa rally extend another week?",
+        "summary": "US stocks posted a second consecutive weekly gain, with the Dow up 1.95%, the S&amp;amp;P 500 1.78% and the Nasdaq 1.20%. Investors will watch Federal Reserve minutes and year-end trading to see whether the Santa rally continues, alongside developments in US-China trade policy.",
+        "link": "https://www.livemint.com/market/stock-market-news/us-stock-markets-this-week-wall-street-ends-2nd-straight-week-in-green-will-santa-rally-extend-another-week-11798376249416.html",
+        "source": "LiveMint Markets",
+        "sources": [
+          {
+            "name": "LiveMint Markets",
+            "url": "https://www.livemint.com/market/stock-market-news/us-stock-markets-this-week-wall-street-ends-2nd-straight-week-in-green-will-santa-rally-extend-another-week-11798376249416.html"
+          }
+        ],
+        "published": "Sun, 27 Dec 2026 19:10:50 +0530",
+        "sector": "Global & Macro",
+        "sentiment": {
+          "label": "Bullish",
+          "score": 3
+        },
+        "is_ai_related": false,
+        "page": "stock_market",
+        "in_simple_words": "This is good news for global & macro — sentiment turned more positive. US stocks posted a second consecutive weekly gain, with the Dow up 1.95%, the S&amp;amp;P 500 1.78% and the Nasdaq 1.20%. Investors will watch Federal Reserve minutes and year-end trading to see wheth",
+        "means_for_you": [
+          "Keep an eye on Nifty 50, Sensex, USD-INR, India VIX — sentiment here is currently supportive."
+        ],
+        "why_matters": "Macro-level news — US Fed decisions, FII/DII flows, rupee moves — usually sets the tone for the whole market rather than one sector.",
+        "watch": "Nifty 50, Sensex, USD-INR, India VIX"
       },
       {
         "id": "e1196d4310",
@@ -320,58 +374,32 @@
         "watch": "HDFC Bank, ICICI Bank, SBI, Bank Nifty"
       },
       {
-        "id": "3cd03beaa2",
-        "title": "10 high dividend yield stocks for 2027: Coal India, REC, PTL Enterprises, Indian Oil and others to watch | List",
-        "summary": "Investors tracking potential dividend income in 2027 may consider the ten stocks featured, among them Taparia Tools, Coal India, REC and Indian Oil.&amp;nbsp;",
-        "link": "https://www.livemint.com/market/stock-market-news/10-high-dividend-yield-stocks-for-2027-coal-india-rec-ptl-enterprises-indian-oil-and-others-to-watch-list-11798349094508.html",
-        "source": "LiveMint Markets",
+        "id": "dcfe033b74",
+        "title": "Trade Setup For Dec 28: Bulls On Back Foot As Nifty Faces Heat Below 25,400; Check Key Levels",
+        "summary": "Nifty closed with a bearish candlestick formation below the crucial support of 25,400, indicating near-term weakness. The index now faces a higher probability of retracing towards the 24,800 zone",
+        "link": "https://www.ndtvprofit.com/markets/trade-setup-for-dec-28-bulls-on-back-foot-as-nifty-faces-heat-below-25-400-check-key-levels-12519017#publisher=newsstand",
+        "source": "NDTV Profit Markets",
         "sources": [
           {
-            "name": "LiveMint Markets",
-            "url": "https://www.livemint.com/market/stock-market-news/10-high-dividend-yield-stocks-for-2027-coal-india-rec-ptl-enterprises-indian-oil-and-others-to-watch-list-11798349094508.html"
+            "name": "NDTV Profit Markets",
+            "url": "https://www.ndtvprofit.com/markets/trade-setup-for-dec-28-bulls-on-back-foot-as-nifty-faces-heat-below-25-400-check-key-levels-12519017#publisher=newsstand"
           }
         ],
-        "published": "Sun, 27 Dec 2026 11:31:51 +0530",
-        "sector": "Energy & Oil",
+        "published": "Sun, 27 Dec 2026 23:23:27 +0530",
+        "sector": "Global & Macro",
         "sentiment": {
-          "label": "Bullish",
-          "score": 2
+          "label": "Bearish",
+          "score": -2
         },
         "is_ai_related": false,
         "page": "stock_market",
-        "in_simple_words": "This is good news for energy & oil — sentiment turned more positive. Investors tracking potential dividend income in 2027 may consider the ten stocks featured, among them Taparia Tools, Coal India, REC and Indian Oil.&amp;nbsp;",
+        "in_simple_words": "This is a caution sign for global & macro — sentiment turned more negative. Nifty closed with a bearish candlestick formation below the crucial support of 25,400, indicating near-term weakness. The index now faces a higher probability of retracing towards the 24,800 zone",
         "means_for_you": [
-          "Keep an eye on Reliance Industries, ONGC, oil marketing companies — sentiment here is currently supportive."
+          "Nifty 50, Sensex, USD-INR, India VIX may see near-term pressure.",
+          "Worth watching before adding fresh positions."
         ],
-        "why_matters": "This sector tracks Brent crude prices closely — rising crude squeezes margins and widens India's import bill; falling crude does the opposite.",
-        "watch": "Reliance Industries, ONGC, oil marketing companies"
-      },
-      {
-        "id": "3ef0720dd0",
-        "title": "Gold, silver price prediction forecast 2027: Experts forecast rates for New Year as bullion rises before 2026 ends",
-        "summary": "Gold and silver rose on Thursday as the US dollar weakened, though their weekly performance was mixed: gold gained 0.31%, while silver fell 0.80%.&amp;nbsp;",
-        "link": "https://www.livemint.com/market/commodities/gold-silver-price-forecast-bullion-rises-ahead-of-new-year-will-precious-metals-shine-brighter-in-2027-experts-view-11798345915117.html",
-        "source": "LiveMint Markets",
-        "sources": [
-          {
-            "name": "LiveMint Markets",
-            "url": "https://www.livemint.com/market/commodities/gold-silver-price-forecast-bullion-rises-ahead-of-new-year-will-precious-metals-shine-brighter-in-2027-experts-view-11798345915117.html"
-          }
-        ],
-        "published": "Sun, 27 Dec 2026 10:31:47 +0530",
-        "sector": "General Markets",
-        "sentiment": {
-          "label": "Bullish",
-          "score": 2
-        },
-        "is_ai_related": false,
-        "page": "stock_market",
-        "in_simple_words": "This is good news for general markets — sentiment turned more positive. Gold and silver rose on Thursday as the US dollar weakened, though their weekly performance was mixed: gold gained 0.31%, while silver fell 0.80%.&amp;nbsp;",
-        "means_for_you": [
-          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
-        ],
-        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
-        "watch": "Nifty 50, Sensex"
+        "why_matters": "Macro-level news — US Fed decisions, FII/DII flows, rupee moves — usually sets the tone for the whole market rather than one sector.",
+        "watch": "Nifty 50, Sensex, USD-INR, India VIX"
       },
       {
         "id": "71ece759f0",
@@ -510,6 +538,60 @@
         "watch": "Nifty 50, Sensex"
       },
       {
+        "id": "7bd5bc9fda",
+        "title": "YES Bank stock in focus on Monday over fundraising plan: Board to meet soon to explore preferential allotment for funds",
+        "summary": "YES Bank shares have gained over 11 per cent in a month. The lender’s board will meet on December 30 to consider a fundraising proposal",
+        "link": "https://www.livemint.com/market/stock-market-news/yes-bank-fundraising-plan-board-to-meet-soon-to-explore-preferential-allotment-other-routes-to-raise-funds-11798380224632.html",
+        "source": "LiveMint Markets",
+        "sources": [
+          {
+            "name": "LiveMint Markets",
+            "url": "https://www.livemint.com/market/stock-market-news/yes-bank-fundraising-plan-board-to-meet-soon-to-explore-preferential-allotment-other-routes-to-raise-funds-11798380224632.html"
+          }
+        ],
+        "published": "Sun, 27 Dec 2026 20:04:02 +0530",
+        "sector": "Banks & Money",
+        "sentiment": {
+          "label": "Bullish",
+          "score": 1
+        },
+        "is_ai_related": false,
+        "page": "stock_market",
+        "in_simple_words": "This is good news for banks & money — sentiment turned more positive. YES Bank shares have gained over 11 per cent in a month. The lender’s board will meet on December 30 to consider a fundraising proposal",
+        "means_for_you": [
+          "Keep an eye on HDFC Bank, ICICI Bank, SBI, Bank Nifty — sentiment here is currently supportive."
+        ],
+        "why_matters": "Banking is the single heaviest-weighted group in Nifty 50 and Sensex, so it tends to move the index before the index moves it. RBI repo-rate and NPA commentary especially affects NBFCs and housing finance names.",
+        "watch": "HDFC Bank, ICICI Bank, SBI, Bank Nifty"
+      },
+      {
+        "id": "837f0b611a",
+        "title": "Anthropic spooked Indian IT's investors. Now it and OpenAI are part of the fix as AI eats into core business",
+        "summary": "Anthropic's AI tools rattled Indian IT investors in 2026. Now, OpenAI and Anthropic partnerships are helping the $315-billion industry navigate disruption and find new growth.",
+        "link": "https://www.livemint.com/market/anthropic-spooked-indian-its-investors-now-it-and-openai-are-part-of-the-fix-as-ai-eats-into-core-business-11798375099915.html",
+        "source": "LiveMint Markets",
+        "sources": [
+          {
+            "name": "LiveMint Markets",
+            "url": "https://www.livemint.com/market/anthropic-spooked-indian-its-investors-now-it-and-openai-are-part-of-the-fix-as-ai-eats-into-core-business-11798375099915.html"
+          }
+        ],
+        "published": "Sun, 27 Dec 2026 18:47:45 +0530",
+        "sector": "General Markets",
+        "sentiment": {
+          "label": "Bullish",
+          "score": 1
+        },
+        "is_ai_related": true,
+        "page": "stock_market",
+        "in_simple_words": "This is good news for general markets — sentiment turned more positive. Anthropic's AI tools rattled Indian IT investors in 2026. Now, OpenAI and Anthropic partnerships are helping the $315-billion industry navigate disruption and find new growth.",
+        "means_for_you": [
+          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
+        ],
+        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
+        "watch": "Nifty 50, Sensex"
+      },
+      {
         "id": "acd2d66584",
         "title": "Forecast 2027: MCX Gold rates on losing streak for 3rd week; down 31% from 2026 peak - What do technical indicators say?",
         "summary": "Gold and silver extended their declines as a stronger US dollar and expectations of further Federal Reserve rate hikes pressured precious metals. Gold fell 0.6% on the week to  ₹1,25,344, while silver dropped 0.83% to  ₹1,50,138.",
@@ -538,101 +620,18 @@
         "watch": "Nifty 50, Sensex"
       },
       {
-        "id": "21f5e95a2c",
-        "title": "FPIs turn cautious after record November buying; what will drive 2027 flows as Nifty falls 3.2% in 2026?",
-        "summary": "Foreign investors turned cautious in December after record November buying. US rate concerns, a strong dollar and elevated oil prices weighed on sentiment, while analysts see potential for inflows in 2027, depending partly on global rates and AI investment trends.",
-        "link": "https://www.livemint.com/market/stock-market-news/fpis-turn-cautious-after-record-november-buying-what-will-drive-2027-flows-as-nifty-falls-3-2-in-2026-11798352460156.html",
-        "source": "LiveMint Markets",
+        "id": "1f96fe01f9",
+        "title": "Cosmic Tug-of-War NASA's Hubble Catches Young Star Pull A Planet's Air Into Itself In Rare Magnetic Siphoning",
+        "summary": "Researchers are now using Hubble to search other planetary systems for similar signs of atmospheric loss.",
+        "link": "https://www.ndtvprofit.com/science/nasa-s-hubble-watches-young-star-pull-a-planet-s-atmosphere-into-itself-in-rare-magnetic-siphoning-12518961#publisher=newsstand",
+        "source": "NDTV Profit Markets",
         "sources": [
           {
-            "name": "LiveMint Markets",
-            "url": "https://www.livemint.com/market/stock-market-news/fpis-turn-cautious-after-record-november-buying-what-will-drive-2027-flows-as-nifty-falls-3-2-in-2026-11798352460156.html"
+            "name": "NDTV Profit Markets",
+            "url": "https://www.ndtvprofit.com/science/nasa-s-hubble-watches-young-star-pull-a-planet-s-atmosphere-into-itself-in-rare-magnetic-siphoning-12518961#publisher=newsstand"
           }
         ],
-        "published": "Sun, 27 Dec 2026 13:08:41 +0530",
-        "sector": "Global & Macro",
-        "sentiment": {
-          "label": "Bearish",
-          "score": -1
-        },
-        "is_ai_related": true,
-        "page": "stock_market",
-        "in_simple_words": "This is a caution sign for global & macro — sentiment turned more negative. Foreign investors turned cautious in December after record November buying. US rate concerns, a strong dollar and elevated oil prices weighed on sentiment, while analysts see potential for inflows in",
-        "means_for_you": [
-          "Nifty 50, Sensex, USD-INR, India VIX may see near-term pressure.",
-          "Worth watching before adding fresh positions."
-        ],
-        "why_matters": "Macro-level news — US Fed decisions, FII/DII flows, rupee moves — usually sets the tone for the whole market rather than one sector.",
-        "watch": "Nifty 50, Sensex, USD-INR, India VIX"
-      },
-      {
-        "id": "732cebfa84",
-        "title": "Stocks to buy under  ₹100: Paisalo Digital, Inox Wind, Ujjivan Small Finance Bank by Sumeet Bagadia | Targets, stoploss",
-        "summary": "Stock market prediction: Sumeet Bagadia of Choice Broking believes the Nifty 50 index must reclaim the 25,450 to 25,500 levels on a closing basis for improvement in Dalal Street bias",
-        "link": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-under-rs-100-paisalo-digital-inox-wind-ujjivan-small-finance-bank-by-sumeet-bagadia-targets-stoploss-11798347146519.html",
-        "source": "LiveMint Markets",
-        "sources": [
-          {
-            "name": "LiveMint Markets",
-            "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-under-rs-100-paisalo-digital-inox-wind-ujjivan-small-finance-bank-by-sumeet-bagadia-targets-stoploss-11798347146519.html"
-          }
-        ],
-        "published": "Sun, 27 Dec 2026 10:43:38 +0530",
-        "sector": "Banks & Money",
-        "sentiment": {
-          "label": "Bearish",
-          "score": -1
-        },
-        "is_ai_related": false,
-        "page": "stock_market",
-        "in_simple_words": "This is a caution sign for banks & money — sentiment turned more negative. Stock market prediction: Sumeet Bagadia of Choice Broking believes the Nifty 50 index must reclaim the 25,450 to 25,500 levels on a closing basis for improvement in Dalal Street bias",
-        "means_for_you": [
-          "HDFC Bank, ICICI Bank, SBI, Bank Nifty may see near-term pressure.",
-          "Worth watching before adding fresh positions."
-        ],
-        "why_matters": "Banking is the single heaviest-weighted group in Nifty 50 and Sensex, so it tends to move the index before the index moves it. RBI repo-rate and NPA commentary especially affects NBFCs and housing finance names.",
-        "watch": "HDFC Bank, ICICI Bank, SBI, Bank Nifty"
-      },
-      {
-        "id": "a8c3e3b509",
-        "title": "US markets today: NVIDIA, Meta to Tesla — how Magnificent seven stocks performed in 2026 amid AI scrutiny",
-        "summary": "US markets today: Apple emerged as the group's best performer, gaining around 27.6% in 2026, followed by Amazon and Meta Platforms.",
-        "link": "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-meta-to-tesla-how-magnificent-seven-stocks-performed-in-2026-amid-ai-scrutiny-11798294896688.html",
-        "source": "LiveMint Markets",
-        "sources": [
-          {
-            "name": "LiveMint Markets",
-            "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-meta-to-tesla-how-magnificent-seven-stocks-performed-in-2026-amid-ai-scrutiny-11798294896688.html"
-          }
-        ],
-        "published": "Sun, 27 Dec 2026 10:17:13 +0530",
-        "sector": "General Markets",
-        "sentiment": {
-          "label": "Bullish",
-          "score": 1
-        },
-        "is_ai_related": true,
-        "page": "stock_market",
-        "in_simple_words": "This is good news for general markets — sentiment turned more positive. US markets today: Apple emerged as the group's best performer, gaining around 27.6% in 2026, followed by Amazon and Meta Platforms.",
-        "means_for_you": [
-          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
-        ],
-        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
-        "watch": "Nifty 50, Sensex"
-      },
-      {
-        "id": "ecc1048497",
-        "title": "Best 3 stocks to buy: Ganesh Dongre of Anand Rathi recommends PNB, Reliance, Ashok Leyland shares | Target, stop-loss",
-        "summary": "Stock market view: Ganesh Dongre of Anand Rathi is expecting a near-term consolidation on Dalal Street",
-        "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-ganesh-dongre-of-anand-rathi-recommends-pnb-reliance-ashok-leyland-shares-target-stoploss-11798344253466.html",
-        "source": "LiveMint Markets",
-        "sources": [
-          {
-            "name": "LiveMint Markets",
-            "url": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-ganesh-dongre-of-anand-rathi-recommends-pnb-reliance-ashok-leyland-shares-target-stoploss-11798344253466.html"
-          }
-        ],
-        "published": "Sun, 27 Dec 2026 10:02:58 +0530",
+        "published": "Sun, 27 Dec 2026 23:12:17 +0530",
         "sector": "General Markets",
         "sentiment": {
           "label": "Bearish",
@@ -640,7 +639,7 @@
         },
         "is_ai_related": false,
         "page": "stock_market",
-        "in_simple_words": "This is a caution sign for general markets — sentiment turned more negative. Stock market view: Ganesh Dongre of Anand Rathi is expecting a near-term consolidation on Dalal Street",
+        "in_simple_words": "This is a caution sign for general markets — sentiment turned more negative. Researchers are now using Hubble to search other planetary systems for similar signs of atmospheric loss.",
         "means_for_you": [
           "Nifty 50, Sensex may see near-term pressure.",
           "Worth watching before adding fresh positions."
@@ -649,18 +648,18 @@
         "watch": "Nifty 50, Sensex"
       },
       {
-        "id": "fc4c966369",
-        "title": "India Vs Sri Lanka 3rd T20I Live Streaming: When And Where To Watch IND Vs SL Match?",
-        "summary": "Sri Lanka will aim to end the series on a winning note after losing the first two T20Is against India. Here's everything you need to know about the final match.",
-        "link": "https://www.ndtvprofit.com/sports/india-vs-sri-lanka-3rd-t20i-live-streaming-when-and-where-to-watch-ind-vs-sl-match-12513383#publisher=newsstand",
+        "id": "452f4b01f1",
+        "title": "$1 Trillion Export Push: PM Modi Sets Three Priorities For States To Maximise District-Level FTA Gains",
+        "summary": "Modi asks states to raise export value, diversify products and explore new markets, with district-level strategies and dedicated support for businesses to maximise opportunities under India's free trade agreements.",
+        "link": "https://www.ndtvprofit.com/india/1-trillion-export-push-pm-modi-sets-three-priorities-for-states-to-maximise-district-level-fta-gains-12518984#publisher=newsstand",
         "source": "NDTV Profit Markets",
         "sources": [
           {
             "name": "NDTV Profit Markets",
-            "url": "https://www.ndtvprofit.com/sports/india-vs-sri-lanka-3rd-t20i-live-streaming-when-and-where-to-watch-ind-vs-sl-match-12513383#publisher=newsstand"
+            "url": "https://www.ndtvprofit.com/india/1-trillion-export-push-pm-modi-sets-three-priorities-for-states-to-maximise-district-level-fta-gains-12518984#publisher=newsstand"
           }
         ],
-        "published": "Sun, 27 Dec 2026 16:00:01 +0530",
+        "published": "Sun, 27 Dec 2026 23:10:25 +0530",
         "sector": "General Markets",
         "sentiment": {
           "label": "Bullish",
@@ -668,67 +667,12 @@
         },
         "is_ai_related": false,
         "page": "stock_market",
-        "in_simple_words": "This is good news for general markets — sentiment turned more positive. Sri Lanka will aim to end the series on a winning note after losing the first two T20Is against India. Here's everything you need to know about the final match.",
+        "in_simple_words": "This is good news for general markets — sentiment turned more positive. Modi asks states to raise export value, diversify products and explore new markets, with district-level strategies and dedicated support for businesses to maximise opportunities under India's free tra",
         "means_for_you": [
           "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
         ],
         "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
         "watch": "Nifty 50, Sensex"
-      },
-      {
-        "id": "c524d3a060",
-        "title": "Idupu Kayitham Box Office Collection Day 16: Priyadarshi-Naga Durga Starrer Sees 1.8% Rise On Saturday, Check Earnings",
-        "summary": "Idupu Kayitham released in theatres on December 11, 2026.",
-        "link": "https://www.ndtvprofit.com/entertainment/idupu-kayitham-box-office-collection-day-16-priyadarshi-naga-durga-starrer-sees-1-8-rise-on-saturday-check-earnings-12517640#publisher=newsstand",
-        "source": "NDTV Profit Markets",
-        "sources": [
-          {
-            "name": "NDTV Profit Markets",
-            "url": "https://www.ndtvprofit.com/entertainment/idupu-kayitham-box-office-collection-day-16-priyadarshi-naga-durga-starrer-sees-1-8-rise-on-saturday-check-earnings-12517640#publisher=newsstand"
-          }
-        ],
-        "published": "Sun, 27 Dec 2026 15:50:01 +0530",
-        "sector": "General Markets",
-        "sentiment": {
-          "label": "Bullish",
-          "score": 1
-        },
-        "is_ai_related": false,
-        "page": "stock_market",
-        "in_simple_words": "This is good news for general markets — sentiment turned more positive. Idupu Kayitham released in theatres on December 11, 2026.",
-        "means_for_you": [
-          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
-        ],
-        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
-        "watch": "Nifty 50, Sensex"
-      },
-      {
-        "id": "a064b968fa",
-        "title": "Gold Crashes, Copper Holds: How To Play Commodities Amid The Rate Hike Cycle In 2027?",
-        "summary": "Axis Mutual Fund recommends a measured, staggered allocation to gold, citing central bank demand, geopolitical uncertainty and the possibility of a more favourable US interest rate environment.",
-        "link": "https://www.ndtvprofit.com/markets/gold-crashes-copper-holds-how-to-play-commodities-amid-the-rate-hike-cycle-in-2027-12517539#publisher=newsstand",
-        "source": "NDTV Profit Markets",
-        "sources": [
-          {
-            "name": "NDTV Profit Markets",
-            "url": "https://www.ndtvprofit.com/markets/gold-crashes-copper-holds-how-to-play-commodities-amid-the-rate-hike-cycle-in-2027-12517539#publisher=newsstand"
-          }
-        ],
-        "published": "Sun, 27 Dec 2026 14:11:42 +0530",
-        "sector": "Banks & Money",
-        "sentiment": {
-          "label": "Bearish",
-          "score": -1
-        },
-        "is_ai_related": false,
-        "page": "stock_market",
-        "in_simple_words": "This is a caution sign for banks & money — sentiment turned more negative. Axis Mutual Fund recommends a measured, staggered allocation to gold, citing central bank demand, geopolitical uncertainty and the possibility of a more favourable US interest rate environment.",
-        "means_for_you": [
-          "HDFC Bank, ICICI Bank, SBI, Bank Nifty may see near-term pressure.",
-          "Worth watching before adding fresh positions."
-        ],
-        "why_matters": "Banking is the single heaviest-weighted group in Nifty 50 and Sensex, so it tends to move the index before the index moves it. RBI repo-rate and NPA commentary especially affects NBFCs and housing finance names.",
-        "watch": "HDFC Bank, ICICI Bank, SBI, Bank Nifty"
       },
       {
         "id": "d29f9383bc",
@@ -1244,6 +1188,87 @@
         "watch": "Realty Index, DLF, cement and construction names"
       },
       {
+        "id": "ff43a25304",
+        "title": "US Stock Market: Fed minutes in focus as Wall Street bets on another rate hike in January; what should investors expect?",
+        "summary": "US Stock Market: Fed minutes in focus as Wall Street bets on another rate hike in January 2027; what should investors expect?",
+        "link": "https://www.livemint.com/market/stock-market-news/us-stock-market-fed-minutes-in-focus-as-wall-street-bets-on-another-rate-hike-in-january-what-should-investors-expect-11798383398244.html",
+        "source": "LiveMint Markets",
+        "sources": [
+          {
+            "name": "LiveMint Markets",
+            "url": "https://www.livemint.com/market/stock-market-news/us-stock-market-fed-minutes-in-focus-as-wall-street-bets-on-another-rate-hike-in-january-what-should-investors-expect-11798383398244.html"
+          }
+        ],
+        "published": "Sun, 27 Dec 2026 20:56:17 +0530",
+        "sector": "General Markets",
+        "sentiment": {
+          "label": "Neutral",
+          "score": 0
+        },
+        "is_ai_related": false,
+        "page": "stock_market",
+        "in_simple_words": "Not a big mover either way for general markets right now. US Stock Market: Fed minutes in focus as Wall Street bets on another rate hike in January 2027; what should investors expect?",
+        "means_for_you": [
+          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
+        ],
+        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
+        "watch": "Nifty 50, Sensex"
+      },
+      {
+        "id": "01d5714023",
+        "title": "Wall St Week Ahead-Investors eye Fed minutes to close out volatile US stocks year",
+        "summary": "USA-STOCKS/WEEKAHEAD (REPEAT, SCHEDULED COLUMN):RPT-Wall St Week Ahead-Investors eye Fed minutes to close out volatile US stocks year",
+        "link": "https://www.livemint.com/market/wall-st-week-ahead-investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year-11798380076788.html",
+        "source": "LiveMint Markets",
+        "sources": [
+          {
+            "name": "LiveMint Markets",
+            "url": "https://www.livemint.com/market/wall-st-week-ahead-investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year-11798380076788.html"
+          }
+        ],
+        "published": "Sun, 27 Dec 2026 19:31:16 +0530",
+        "sector": "General Markets",
+        "sentiment": {
+          "label": "Neutral",
+          "score": 0
+        },
+        "is_ai_related": false,
+        "page": "stock_market",
+        "in_simple_words": "Not a big mover either way for general markets right now. USA-STOCKS/WEEKAHEAD (REPEAT, SCHEDULED COLUMN):RPT-Wall St Week Ahead-Investors eye Fed minutes to close out volatile US stocks year",
+        "means_for_you": [
+          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
+        ],
+        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
+        "watch": "Nifty 50, Sensex"
+      },
+      {
+        "id": "5f9118b7fb",
+        "title": "PSU dividend stocks: ONGC, PFC, Coal India, NMDC — high yield or rising payouts, what matters more?",
+        "summary": "ONGC and PFC have raised dividend payouts, while Coal India has kept its payout steady. Should investors chase high dividend yields or look for stocks with rising payouts?",
+        "link": "https://www.livemint.com/market/stock-market-news/psu-dividend-stocks-ongc-pfc-coal-india-nmdc-high-yield-or-rising-payouts-what-matters-more-11798376414263.html",
+        "source": "LiveMint Markets",
+        "sources": [
+          {
+            "name": "LiveMint Markets",
+            "url": "https://www.livemint.com/market/stock-market-news/psu-dividend-stocks-ongc-pfc-coal-india-nmdc-high-yield-or-rising-payouts-what-matters-more-11798376414263.html"
+          }
+        ],
+        "published": "Sun, 27 Dec 2026 19:03:16 +0530",
+        "sector": "Energy & Oil",
+        "sentiment": {
+          "label": "Neutral",
+          "score": 0
+        },
+        "is_ai_related": false,
+        "page": "stock_market",
+        "in_simple_words": "Not a big mover either way for energy & oil right now. ONGC and PFC have raised dividend payouts, while Coal India has kept its payout steady. Should investors chase high dividend yields or look for stocks with rising payouts?",
+        "means_for_you": [
+          "Keep an eye on Reliance Industries, ONGC, oil marketing companies — sentiment here is currently supportive."
+        ],
+        "why_matters": "This sector tracks Brent crude prices closely — rising crude squeezes margins and widens India's import bill; falling crude does the opposite.",
+        "watch": "Reliance Industries, ONGC, oil marketing companies"
+      },
+      {
         "id": "db21f06e49",
         "title": "Eternal stock in focus on Monday after hitting  ₹500 cr order milestone across Blinkit, Zomato, District on Christmas",
         "summary": "Eternal shares will remain in focus on Monday, December 28, after it recorded net order value above  ₹500 crore across Blinkit, District and Zomato on Christmas Day, with more than one crore customers placing orders.&amp;nbsp;",
@@ -1379,45 +1404,45 @@
         "watch": "Nifty 50, Sensex"
       },
       {
-        "id": "b308604a16",
-        "title": "Stocks to watch tomorrow Monday, 28 December: Why RailTel, Data Patterns, SpiceJet, CIAN Agro, other shares are in focus",
-        "summary": "Stocks to watch tomorrow Monday, 28 December: CIAN Agro, Bharat Forge, BEML, Data Patterns and SpiceJet will be in focus when the market opens on Monday. RailTel, PG Electroplast and JK Cement will also be on investors’ radar after their weekend announcements",
-        "link": "https://www.livemint.com/market/stock-market-news/stocks-to-watch-tomorrow-monday-28-december-why-railtel-data-patterns-spicejet-cian-agro-other-stocks-in-focus-11798358411642.html",
-        "source": "LiveMint Markets",
+        "id": "118b7a5674",
+        "title": "Stocks To Watch Today: SBI, Infosys, Bank of Baroda, Waaree Renewable Tech, Bharat Forge, NTPC Green, Eternal & More",
+        "summary": "Here's a look at stocks that are likely to be in focus during the trading session on Monday.",
+        "link": "https://www.ndtvprofit.com/markets/stocks-to-watch-today-sbi-infosys-bank-of-baroda-waaree-renewable-technologies-bharat-forge-ntpc-green-eternal-more-12519041#publisher=newsstand",
+        "source": "NDTV Profit Markets",
         "sources": [
           {
-            "name": "LiveMint Markets",
-            "url": "https://www.livemint.com/market/stock-market-news/stocks-to-watch-tomorrow-monday-28-december-why-railtel-data-patterns-spicejet-cian-agro-other-stocks-in-focus-11798358411642.html"
+            "name": "NDTV Profit Markets",
+            "url": "https://www.ndtvprofit.com/markets/stocks-to-watch-today-sbi-infosys-bank-of-baroda-waaree-renewable-technologies-bharat-forge-ntpc-green-eternal-more-12519041#publisher=newsstand"
           }
         ],
-        "published": "Sun, 27 Dec 2026 14:05:44 +0530",
-        "sector": "Real Estate/Housing",
+        "published": "Mon, 28 Dec 2026 00:00:01 +0530",
+        "sector": "Banks & Money",
         "sentiment": {
           "label": "Neutral",
           "score": 0
         },
         "is_ai_related": false,
         "page": "stock_market",
-        "in_simple_words": "Not a big mover either way for real estate/housing right now. Stocks to watch tomorrow Monday, 28 December: CIAN Agro, Bharat Forge, BEML, Data Patterns and SpiceJet will be in focus when the market opens on Monday. RailTel, PG Electroplast and JK Cement will al",
+        "in_simple_words": "Not a big mover either way for banks & money right now. Here's a look at stocks that are likely to be in focus during the trading session on Monday.",
         "means_for_you": [
-          "Keep an eye on Realty Index, DLF, cement and construction names — sentiment here is currently supportive."
+          "Keep an eye on HDFC Bank, ICICI Bank, SBI, Bank Nifty — sentiment here is currently supportive."
         ],
-        "why_matters": "Rate-sensitive sector — project financing costs move directly with RBI policy and bond yields.",
-        "watch": "Realty Index, DLF, cement and construction names"
+        "why_matters": "Banking is the single heaviest-weighted group in Nifty 50 and Sensex, so it tends to move the index before the index moves it. RBI repo-rate and NPA commentary especially affects NBFCs and housing finance names.",
+        "watch": "HDFC Bank, ICICI Bank, SBI, Bank Nifty"
       },
       {
-        "id": "8a7dc25080",
-        "title": "BoM Cyber Fraud: Pune Arrest Brings 'Maker-Checker', OTP Risks In Spotlight, Widens Probe Into Mule Accounts",
-        "summary": "Pune arrest in BoM cyber fraud case puts OTP security and mule accounts under scrutiny.",
-        "link": "https://www.ndtvprofit.com/india/bom-cyber-fraud-pune-arrest-brings-maker-checker-otp-risks-in-spotlight-widens-probe-into-mule-accounts-12517838#publisher=newsstand",
+        "id": "152088b269",
+        "title": "India vs Sri Lanka: List Of Records Created In High-Scoring Pune Thriller",
+        "summary": "India defeated Sri Lanka by 17 runs in the third and final T20I",
+        "link": "https://www.ndtvprofit.com/sports/list-of-records-created-in-high-scoring-india-vs-sri-lanka-pune-thriller-12518985#publisher=newsstand",
         "source": "NDTV Profit Markets",
         "sources": [
           {
             "name": "NDTV Profit Markets",
-            "url": "https://www.ndtvprofit.com/india/bom-cyber-fraud-pune-arrest-brings-maker-checker-otp-risks-in-spotlight-widens-probe-into-mule-accounts-12517838#publisher=newsstand"
+            "url": "https://www.ndtvprofit.com/sports/list-of-records-created-in-high-scoring-india-vs-sri-lanka-pune-thriller-12518985#publisher=newsstand"
           }
         ],
-        "published": "Sun, 27 Dec 2026 16:49:08 +0530",
+        "published": "Sun, 27 Dec 2026 23:27:27 +0530",
         "sector": "General Markets",
         "sentiment": {
           "label": "Neutral",
@@ -1425,232 +1450,16 @@
         },
         "is_ai_related": false,
         "page": "stock_market",
-        "in_simple_words": "Not a big mover either way for general markets right now. Pune arrest in BoM cyber fraud case puts OTP security and mule accounts under scrutiny.",
+        "in_simple_words": "Not a big mover either way for general markets right now. India defeated Sri Lanka by 17 runs in the third and final T20I",
         "means_for_you": [
           "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
         ],
         "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
         "watch": "Nifty 50, Sensex"
-      },
-      {
-        "id": "d3bfb44c63",
-        "title": "West Bengal Will Provide Security For Sheikh Hasina Up To 'Zero Point': CM Suvendu Adhikari",
-        "summary": "Sheikh Hasina will return to Bangladesh via Bengal land crossing on Dec 28",
-        "link": "https://www.ndtvprofit.com/india/west-bengal-will-provide-security-for-sheikh-hasina-up-to-zero-point-cm-suvendu-adhikari-12517724#publisher=newsstand",
-        "source": "NDTV Profit Markets",
-        "sources": [
-          {
-            "name": "NDTV Profit Markets",
-            "url": "https://www.ndtvprofit.com/india/west-bengal-will-provide-security-for-sheikh-hasina-up-to-zero-point-cm-suvendu-adhikari-12517724#publisher=newsstand"
-          }
-        ],
-        "published": "Sun, 27 Dec 2026 16:28:35 +0530",
-        "sector": "General Markets",
-        "sentiment": {
-          "label": "Neutral",
-          "score": 0
-        },
-        "is_ai_related": false,
-        "page": "stock_market",
-        "in_simple_words": "Not a big mover either way for general markets right now. Sheikh Hasina will return to Bangladesh via Bengal land crossing on Dec 28",
-        "means_for_you": [
-          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
-        ],
-        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
-        "watch": "Nifty 50, Sensex"
-      },
-      {
-        "id": "d614c304d3",
-        "title": "Rs 40,000 Crore In Six Years: How Delhi-NCR Beat Mumbai As Godrej Properties' Biggest Market In Sales",
-        "summary": "Delhi-NCR overtakes Mumbai as Godrej Properties' biggest market, with Rs 40,160 crore in sales since April 2020.",
-        "link": "https://www.ndtvprofit.com/business/rs-40-000-crore-in-six-years-how-delhi-ncr-beat-mumbai-as-godrej-properties-biggest-market-in-sales-12517705#publisher=newsstand",
-        "source": "NDTV Profit Markets",
-        "sources": [
-          {
-            "name": "NDTV Profit Markets",
-            "url": "https://www.ndtvprofit.com/business/rs-40-000-crore-in-six-years-how-delhi-ncr-beat-mumbai-as-godrej-properties-biggest-market-in-sales-12517705#publisher=newsstand"
-          }
-        ],
-        "published": "Sun, 27 Dec 2026 16:24:57 +0530",
-        "sector": "General Markets",
-        "sentiment": {
-          "label": "Neutral",
-          "score": 0
-        },
-        "is_ai_related": false,
-        "page": "stock_market",
-        "in_simple_words": "Not a big mover either way for general markets right now. Delhi-NCR overtakes Mumbai as Godrej Properties' biggest market, with Rs 40,160 crore in sales since April 2020.",
-        "means_for_you": [
-          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
-        ],
-        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
-        "watch": "Nifty 50, Sensex"
-      },
-      {
-        "id": "71f3b371cd",
-        "title": "Salman Khan Unveils Monster Title Glimpse On Birthday; Check Release Date",
-        "summary": "The film is reportedly targeting a theatrical release on May 27, 2027.",
-        "link": "https://www.ndtvprofit.com/entertainment/salman-khan-unveils-monster-title-glimpse-on-birthday-check-release-date-12517658#publisher=newsstand",
-        "source": "NDTV Profit Markets",
-        "sources": [
-          {
-            "name": "NDTV Profit Markets",
-            "url": "https://www.ndtvprofit.com/entertainment/salman-khan-unveils-monster-title-glimpse-on-birthday-check-release-date-12517658#publisher=newsstand"
-          }
-        ],
-        "published": "Sun, 27 Dec 2026 15:54:32 +0530",
-        "sector": "General Markets",
-        "sentiment": {
-          "label": "Neutral",
-          "score": 0
-        },
-        "is_ai_related": false,
-        "page": "stock_market",
-        "in_simple_words": "Not a big mover either way for general markets right now. The film is reportedly targeting a theatrical release on May 27, 2027.",
-        "means_for_you": [
-          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
-        ],
-        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
-        "watch": "Nifty 50, Sensex"
-      },
-      {
-        "id": "0e0b68b49e",
-        "title": "'Tell Us Before You Come': DK Shivakumar To Virat Kohli After Karnataka 'Scare'",
-        "summary": "Shivakumar assured Kohli of full privacy on his next trip",
-        "link": "https://www.ndtvprofit.com/india/tell-us-before-you-come-dk-shivakumar-to-virat-kohli-after-karnataka-scare-12517698#publisher=newsstand",
-        "source": "NDTV Profit Markets",
-        "sources": [
-          {
-            "name": "NDTV Profit Markets",
-            "url": "https://www.ndtvprofit.com/india/tell-us-before-you-come-dk-shivakumar-to-virat-kohli-after-karnataka-scare-12517698#publisher=newsstand"
-          }
-        ],
-        "published": "Sun, 27 Dec 2026 15:30:55 +0530",
-        "sector": "General Markets",
-        "sentiment": {
-          "label": "Neutral",
-          "score": 0
-        },
-        "is_ai_related": false,
-        "page": "stock_market",
-        "in_simple_words": "Not a big mover either way for general markets right now. Shivakumar assured Kohli of full privacy on his next trip",
-        "means_for_you": [
-          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
-        ],
-        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
-        "watch": "Nifty 50, Sensex"
-      },
-      {
-        "id": "874a3c6c0b",
-        "title": "Love Bite Box Office Collection Day 9: Santhanam's Film Earns Rs 2.29 Crore, Crosses Rs 20 Crore In India",
-        "summary": "Love Bite Box Office Collection Day 9",
-        "link": "https://www.ndtvprofit.com/entertainment/love-bite-box-office-collection-day-9-santhanams-film-earns-rs-2-29-crore-crosses-rs-20-crore-in-india-12517617#publisher=newsstand",
-        "source": "NDTV Profit Markets",
-        "sources": [
-          {
-            "name": "NDTV Profit Markets",
-            "url": "https://www.ndtvprofit.com/entertainment/love-bite-box-office-collection-day-9-santhanams-film-earns-rs-2-29-crore-crosses-rs-20-crore-in-india-12517617#publisher=newsstand"
-          }
-        ],
-        "published": "Sun, 27 Dec 2026 15:24:47 +0530",
-        "sector": "General Markets",
-        "sentiment": {
-          "label": "Neutral",
-          "score": 0
-        },
-        "is_ai_related": false,
-        "page": "stock_market",
-        "in_simple_words": "Not a big mover either way for general markets right now. Love Bite Box Office Collection Day 9",
-        "means_for_you": [
-          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
-        ],
-        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
-        "watch": "Nifty 50, Sensex"
-      },
-      {
-        "id": "31c1bb9246",
-        "title": "Budget 2027-28: CII Pushes For Faster Tax Dispute Resolution, Simplified TDS Rates",
-        "summary": "CII seeks faster resolution of major tax disputes, proposing a 12-month deadline for the largest pending appeals.",
-        "link": "https://www.ndtvprofit.com/business/budget-2027-28-cii-pushes-for-faster-tax-dispute-resolution-simplified-tds-rates-12517578#publisher=newsstand",
-        "source": "NDTV Profit Markets",
-        "sources": [
-          {
-            "name": "NDTV Profit Markets",
-            "url": "https://www.ndtvprofit.com/business/budget-2027-28-cii-pushes-for-faster-tax-dispute-resolution-simplified-tds-rates-12517578#publisher=newsstand"
-          }
-        ],
-        "published": "Sun, 27 Dec 2026 15:09:02 +0530",
-        "sector": "PSU & Government",
-        "sentiment": {
-          "label": "Neutral",
-          "score": 0
-        },
-        "is_ai_related": false,
-        "page": "stock_market",
-        "in_simple_words": "Not a big mover either way for psu & government right now. CII seeks faster resolution of major tax disputes, proposing a 12-month deadline for the largest pending appeals.",
-        "means_for_you": [
-          "Keep an eye on PSU Bank Index, disinvestment-linked names — sentiment here is currently supportive."
-        ],
-        "why_matters": "PSU stocks react to government policy, budget allocations, and disinvestment news more than quarterly earnings alone.",
-        "watch": "PSU Bank Index, disinvestment-linked names"
-      },
-      {
-        "id": "3ac77c7f5d",
-        "title": "Cricketer Mohammed Shami Joins RLD In Presence Of Jayant Chaudhary At Native Village In Amroha",
-        "summary": "File image of Mohammed Shami",
-        "link": "https://www.ndtvprofit.com/india/cricketer-mohammed-shami-joins-rld-in-presence-of-jayant-chaudhary-at-native-village-in-amroha-12517610#publisher=newsstand",
-        "source": "NDTV Profit Markets",
-        "sources": [
-          {
-            "name": "NDTV Profit Markets",
-            "url": "https://www.ndtvprofit.com/india/cricketer-mohammed-shami-joins-rld-in-presence-of-jayant-chaudhary-at-native-village-in-amroha-12517610#publisher=newsstand"
-          }
-        ],
-        "published": "Sun, 27 Dec 2026 15:01:35 +0530",
-        "sector": "General Markets",
-        "sentiment": {
-          "label": "Neutral",
-          "score": 0
-        },
-        "is_ai_related": false,
-        "page": "stock_market",
-        "in_simple_words": "Not a big mover either way for general markets right now. File image of Mohammed Shami",
-        "means_for_you": [
-          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
-        ],
-        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
-        "watch": "Nifty 50, Sensex"
-      },
-      {
-        "id": "2bca060dfc",
-        "title": "Stock Markets This Week: Oil Prices, Foreign Investors' Trading Activity, IIP Data Likely Drivers, Say Analysts",
-        "summary": "Representational",
-        "link": "https://www.ndtvprofit.com/markets/stock-markets-this-week-oil-prices-foreign-investors-trading-activity-iip-data-likely-drivers-say-analysts-12517450#publisher=newsstand",
-        "source": "NDTV Profit Markets",
-        "sources": [
-          {
-            "name": "NDTV Profit Markets",
-            "url": "https://www.ndtvprofit.com/markets/stock-markets-this-week-oil-prices-foreign-investors-trading-activity-iip-data-likely-drivers-say-analysts-12517450#publisher=newsstand"
-          }
-        ],
-        "published": "Sun, 27 Dec 2026 14:52:56 +0530",
-        "sector": "Energy & Oil",
-        "sentiment": {
-          "label": "Neutral",
-          "score": 0
-        },
-        "is_ai_related": false,
-        "page": "stock_market",
-        "in_simple_words": "Not a big mover either way for energy & oil right now. Representational",
-        "means_for_you": [
-          "Keep an eye on Reliance Industries, ONGC, oil marketing companies — sentiment here is currently supportive."
-        ],
-        "why_matters": "This sector tracks Brent crude prices closely — rising crude squeezes margins and widens India's import bill; falling crude does the opposite.",
-        "watch": "Reliance Industries, ONGC, oil marketing companies"
       },
       {
         "id": "3703917361",
-        "title": "Gold And Silver Rate On December 27 Live: Where Is Gold The Costliest? Check City-Wise Prices In Mumbai, Hyderabad, Bengaluru, Kochi & More",
+        "title": "Gold And Silver Rate On December 27 Highlights: Where Is Gold The Costliest? Check City-Wise Prices In Mumbai, Hyderabad, Bengaluru, Kochi & More",
         "summary": "Gold, silver prices today LIVE",
         "link": "https://www.ndtvprofit.com/markets/gold-and-silver-rate-on-december-27-live-check-city-wise-18k-24k-22k-gold-prices-in-mumbai-hyderabad-bengaluru-kochi-delhi-12516689#publisher=newsstand",
         "source": "NDTV Profit Markets",
@@ -1660,7 +1469,7 @@
             "url": "https://www.ndtvprofit.com/markets/gold-and-silver-rate-on-december-27-live-check-city-wise-18k-24k-22k-gold-prices-in-mumbai-hyderabad-bengaluru-kochi-delhi-12516689#publisher=newsstand"
           }
         ],
-        "published": "Sun, 27 Dec 2026 14:40:05 +0530",
+        "published": "Sun, 27 Dec 2026 22:49:26 +0530",
         "sector": "General Markets",
         "sentiment": {
           "label": "Neutral",
@@ -1676,45 +1485,45 @@
         "watch": "Nifty 50, Sensex"
       },
       {
-        "id": "63e643e927",
-        "title": "Nifty 2027 Outlook: Survey Pegs Base Case At 28,500-30,500; Defence, AI, Banks Lead Top Bets",
-        "summary": "Nifty 2027 outlook",
-        "link": "https://www.ndtvprofit.com/markets/nifty-2027-outlook-survey-pegs-base-case-at-28-500-30-500-defence-ai-banks-lead-top-bets-12517582#publisher=newsstand",
+        "id": "f81d12e813",
+        "title": "Satya Nadella Warns AI Agents Could Become Insider Risks For Companies: 'Keep An Emergency Brake’",
+        "summary": "Microsoft is advocating for a \"zero-trust\" approach to AI deployment.",
+        "link": "https://www.ndtvprofit.com/technology/satya-nadella-warns-ai-agents-could-become-insider-risks-for-companies-keep-an-emergency-brake-12518890#publisher=newsstand",
         "source": "NDTV Profit Markets",
         "sources": [
           {
             "name": "NDTV Profit Markets",
-            "url": "https://www.ndtvprofit.com/markets/nifty-2027-outlook-survey-pegs-base-case-at-28-500-30-500-defence-ai-banks-lead-top-bets-12517582#publisher=newsstand"
+            "url": "https://www.ndtvprofit.com/technology/satya-nadella-warns-ai-agents-could-become-insider-risks-for-companies-keep-an-emergency-brake-12518890#publisher=newsstand"
           }
         ],
-        "published": "Sun, 27 Dec 2026 14:31:05 +0530",
-        "sector": "Banks & Money",
+        "published": "Sun, 27 Dec 2026 22:45:17 +0530",
+        "sector": "General Markets",
         "sentiment": {
           "label": "Neutral",
           "score": 0
         },
-        "is_ai_related": false,
+        "is_ai_related": true,
         "page": "stock_market",
-        "in_simple_words": "Not a big mover either way for banks & money right now. Nifty 2027 outlook",
+        "in_simple_words": "Not a big mover either way for general markets right now. Microsoft is advocating for a \"zero-trust\" approach to AI deployment.",
         "means_for_you": [
-          "Keep an eye on HDFC Bank, ICICI Bank, SBI, Bank Nifty — sentiment here is currently supportive."
+          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
         ],
-        "why_matters": "Banking is the single heaviest-weighted group in Nifty 50 and Sensex, so it tends to move the index before the index moves it. RBI repo-rate and NPA commentary especially affects NBFCs and housing finance names.",
-        "watch": "HDFC Bank, ICICI Bank, SBI, Bank Nifty"
+        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
+        "watch": "Nifty 50, Sensex"
       },
       {
-        "id": "65dfa367e5",
-        "title": "Reality Box Office Collection Day 2: Kiran Abbavaram's Film Earns Rs 6.75 Crore, Worldwide Collection Nears Rs 18 Crore",
-        "summary": "Reality Box Office Collection Day",
-        "link": "https://www.ndtvprofit.com/entertainment/reality-box-office-collection-day-2-kiran-abbavarams-film-earns-rs-6-75-crore-worldwide-collection-nears-rs-18-crore-12517408#publisher=newsstand",
+        "id": "afe9d85249",
+        "title": "100 Sixes In A Year At 15: Vaibhav Sooryavanshi Rewrites T20 History In Pune",
+        "summary": "Sooryavanshi scored blistering 66 off 25 deliveries",
+        "link": "https://www.ndtvprofit.com/sports/100-sixes-in-a-year-at-15-vaibhav-sooryavanshi-rewrites-t20-history-in-pune-12518907#publisher=newsstand",
         "source": "NDTV Profit Markets",
         "sources": [
           {
             "name": "NDTV Profit Markets",
-            "url": "https://www.ndtvprofit.com/entertainment/reality-box-office-collection-day-2-kiran-abbavarams-film-earns-rs-6-75-crore-worldwide-collection-nears-rs-18-crore-12517408#publisher=newsstand"
+            "url": "https://www.ndtvprofit.com/sports/100-sixes-in-a-year-at-15-vaibhav-sooryavanshi-rewrites-t20-history-in-pune-12518907#publisher=newsstand"
           }
         ],
-        "published": "Sun, 27 Dec 2026 14:07:54 +0530",
+        "published": "Sun, 27 Dec 2026 22:43:24 +0530",
         "sector": "General Markets",
         "sentiment": {
           "label": "Neutral",
@@ -1722,7 +1531,196 @@
         },
         "is_ai_related": false,
         "page": "stock_market",
-        "in_simple_words": "Not a big mover either way for general markets right now. Reality Box Office Collection Day",
+        "in_simple_words": "Not a big mover either way for general markets right now. Sooryavanshi scored blistering 66 off 25 deliveries",
+        "means_for_you": [
+          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
+        ],
+        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
+        "watch": "Nifty 50, Sensex"
+      },
+      {
+        "id": "482ef28588",
+        "title": "'A Scene Can Be Edited, Memories Can't': Stunt Performer On King's Goddess Durga Sequence Removal",
+        "summary": "Nabanita Choudhury shared an emotional post on Instagram after the King scene was removed.",
+        "link": "https://www.ndtvprofit.com/entertainment/a-scene-can-be-edited-but-memories-can-t-stunt-performe-nabanita-choudhury-on-king-s-goddess-durga-sequence-removal-12518876#publisher=newsstand",
+        "source": "NDTV Profit Markets",
+        "sources": [
+          {
+            "name": "NDTV Profit Markets",
+            "url": "https://www.ndtvprofit.com/entertainment/a-scene-can-be-edited-but-memories-can-t-stunt-performe-nabanita-choudhury-on-king-s-goddess-durga-sequence-removal-12518876#publisher=newsstand"
+          }
+        ],
+        "published": "Sun, 27 Dec 2026 22:36:34 +0530",
+        "sector": "General Markets",
+        "sentiment": {
+          "label": "Neutral",
+          "score": 0
+        },
+        "is_ai_related": false,
+        "page": "stock_market",
+        "in_simple_words": "Not a big mover either way for general markets right now. Nabanita Choudhury shared an emotional post on Instagram after the King scene was removed.",
+        "means_for_you": [
+          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
+        ],
+        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
+        "watch": "Nifty 50, Sensex"
+      },
+      {
+        "id": "1388db84e6",
+        "title": "What Good Is Tech If People Aren’t Better Off?’ Satya Nadella’s Five Lessons For The AI Era",
+        "summary": "Nadella's first lesson is to accelerate the transition from technological breakthroughs to real-world benefits.",
+        "link": "https://www.ndtvprofit.com/technology/what-good-is-tech-if-people-aren-t-better-off-satya-nadella-s-five-lessons-for-the-ai-era-12518844#publisher=newsstand",
+        "source": "NDTV Profit Markets",
+        "sources": [
+          {
+            "name": "NDTV Profit Markets",
+            "url": "https://www.ndtvprofit.com/technology/what-good-is-tech-if-people-aren-t-better-off-satya-nadella-s-five-lessons-for-the-ai-era-12518844#publisher=newsstand"
+          }
+        ],
+        "published": "Sun, 27 Dec 2026 22:12:03 +0530",
+        "sector": "General Markets",
+        "sentiment": {
+          "label": "Neutral",
+          "score": 0
+        },
+        "is_ai_related": true,
+        "page": "stock_market",
+        "in_simple_words": "Not a big mover either way for general markets right now. Nadella's first lesson is to accelerate the transition from technological breakthroughs to real-world benefits.",
+        "means_for_you": [
+          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
+        ],
+        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
+        "watch": "Nifty 50, Sensex"
+      },
+      {
+        "id": "b08fc72553",
+        "title": "'Good Thing He Left India': Chinmayi Sripaada Backs Virat Kohli After Kabini Incident, Dr. Shriram Nene 'Agrees'",
+        "summary": "Chinmayi Sripaada backs Virat Kohli and Anushka Sharma after their Kabini incident with fans.",
+        "link": "https://www.ndtvprofit.com/entertainment/good-thing-he-left-india-chinmayi-sripaada-backs-virat-kohli-after-kabini-incident-dr-shriram-nene-says-agree-12518777#publisher=newsstand",
+        "source": "NDTV Profit Markets",
+        "sources": [
+          {
+            "name": "NDTV Profit Markets",
+            "url": "https://www.ndtvprofit.com/entertainment/good-thing-he-left-india-chinmayi-sripaada-backs-virat-kohli-after-kabini-incident-dr-shriram-nene-says-agree-12518777#publisher=newsstand"
+          }
+        ],
+        "published": "Sun, 27 Dec 2026 22:06:46 +0530",
+        "sector": "General Markets",
+        "sentiment": {
+          "label": "Neutral",
+          "score": 0
+        },
+        "is_ai_related": false,
+        "page": "stock_market",
+        "in_simple_words": "Not a big mover either way for general markets right now. Chinmayi Sripaada backs Virat Kohli and Anushka Sharma after their Kabini incident with fans.",
+        "means_for_you": [
+          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
+        ],
+        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
+        "watch": "Nifty 50, Sensex"
+      },
+      {
+        "id": "58787bb6f4",
+        "title": "'AI Sequence Was Going, Then Bro Showed Up': Salman Khan's Monster Glimpse Gets Mixed Reactions",
+        "summary": "Monster is scheduled to release in theatres on May 27, 2027",
+        "link": "https://www.ndtvprofit.com/entertainment/ai-sequence-was-going-then-bro-showed-up-salman-khans-monster-glimpse-gets-mixed-reactions-12518556#publisher=newsstand",
+        "source": "NDTV Profit Markets",
+        "sources": [
+          {
+            "name": "NDTV Profit Markets",
+            "url": "https://www.ndtvprofit.com/entertainment/ai-sequence-was-going-then-bro-showed-up-salman-khans-monster-glimpse-gets-mixed-reactions-12518556#publisher=newsstand"
+          }
+        ],
+        "published": "Sun, 27 Dec 2026 22:01:56 +0530",
+        "sector": "General Markets",
+        "sentiment": {
+          "label": "Neutral",
+          "score": 0
+        },
+        "is_ai_related": false,
+        "page": "stock_market",
+        "in_simple_words": "Not a big mover either way for general markets right now. Monster is scheduled to release in theatres on May 27, 2027",
+        "means_for_you": [
+          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
+        ],
+        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
+        "watch": "Nifty 50, Sensex"
+      },
+      {
+        "id": "3f63fda0a9",
+        "title": "'Whoever Gets A Chance Should Take It': Laxman Utekar On Working With Shah Rukh Khan Amid King Controversy",
+        "summary": "Laxman Utekar recalls his experience of working with Shah Rukh Khan.",
+        "link": "https://www.ndtvprofit.com/entertainment/whoever-gets-a-chance-should-take-it-laxman-utekar-on-working-with-shah-rukh-khan-amid-king-controversy-12518413#publisher=newsstand",
+        "source": "NDTV Profit Markets",
+        "sources": [
+          {
+            "name": "NDTV Profit Markets",
+            "url": "https://www.ndtvprofit.com/entertainment/whoever-gets-a-chance-should-take-it-laxman-utekar-on-working-with-shah-rukh-khan-amid-king-controversy-12518413#publisher=newsstand"
+          }
+        ],
+        "published": "Sun, 27 Dec 2026 22:01:01 +0530",
+        "sector": "General Markets",
+        "sentiment": {
+          "label": "Neutral",
+          "score": 0
+        },
+        "is_ai_related": false,
+        "page": "stock_market",
+        "in_simple_words": "Not a big mover either way for general markets right now. Laxman Utekar recalls his experience of working with Shah Rukh Khan.",
+        "means_for_you": [
+          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
+        ],
+        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
+        "watch": "Nifty 50, Sensex"
+      },
+      {
+        "id": "73d45a4184",
+        "title": "COVID-19 Alert: 11 Lakh Cases Reported In Russia Under One Week; 564 Schools Shut",
+        "summary": "Russia has reported more than 11 lakh cases of COVID-19, influenza and other respiratory infections in a single week, prompting authorities to close 564 schools across 47 regions.",
+        "link": "https://www.ndtvprofit.com/world/covid-19-alert-11-lakh-cases-reported-in-russia-under-one-week-564-schools-shut-12518489#publisher=newsstand",
+        "source": "NDTV Profit Markets",
+        "sources": [
+          {
+            "name": "NDTV Profit Markets",
+            "url": "https://www.ndtvprofit.com/world/covid-19-alert-11-lakh-cases-reported-in-russia-under-one-week-564-schools-shut-12518489#publisher=newsstand"
+          }
+        ],
+        "published": "Sun, 27 Dec 2026 21:57:24 +0530",
+        "sector": "General Markets",
+        "sentiment": {
+          "label": "Neutral",
+          "score": 0
+        },
+        "is_ai_related": false,
+        "page": "stock_market",
+        "in_simple_words": "Not a big mover either way for general markets right now. Russia has reported more than 11 lakh cases of COVID-19, influenza and other respiratory infections in a single week, prompting authorities to close 564 schools across 47 regions.",
+        "means_for_you": [
+          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
+        ],
+        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
+        "watch": "Nifty 50, Sensex"
+      },
+      {
+        "id": "d39eff455d",
+        "title": "Who Is Manoj Jarange? Maratha Quota Activist Who Ended Nine-Day Hunger Strike",
+        "summary": "With Cooperation Minister Babasaheb Patil and Beed Collector Vivek Johnson looking on, Jarange declared the end of his hunger strike.",
+        "link": "https://www.ndtvprofit.com/india/who-is-manoj-jarange-maratha-quota-activist-who-ended-nine-day-hunger-strike-what-s-his-ultimatum-12518733#publisher=newsstand",
+        "source": "NDTV Profit Markets",
+        "sources": [
+          {
+            "name": "NDTV Profit Markets",
+            "url": "https://www.ndtvprofit.com/india/who-is-manoj-jarange-maratha-quota-activist-who-ended-nine-day-hunger-strike-what-s-his-ultimatum-12518733#publisher=newsstand"
+          }
+        ],
+        "published": "Sun, 27 Dec 2026 21:53:42 +0530",
+        "sector": "General Markets",
+        "sentiment": {
+          "label": "Neutral",
+          "score": 0
+        },
+        "is_ai_related": false,
+        "page": "stock_market",
+        "in_simple_words": "Not a big mover either way for general markets right now. With Cooperation Minister Babasaheb Patil and Beed Collector Vivek Johnson looking on, Jarange declared the end of his hunger strike.",
         "means_for_you": [
           "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
         ],
@@ -1759,31 +1757,58 @@
         "watch": "Nifty 50, Sensex"
       },
       {
-        "id": "7cf1b54227",
-        "title": "From Dharavi to COP31: Bringing local climate realities to the global conversation",
-        "summary": "Mumbai-based college student Vani Adani mapped surface heat across Dharavi and logged air quality at five sites, then presented the findings at the Children and Youth Pavilion at COP31 in Antalya, Turkey.",
-        "link": "https://yourstory.com/2026/12/from-dharavi-to-cop31-bringing-local-climate-realities-to-the-global-conversation",
+        "id": "f793baa96b",
+        "title": "How Envoura is building a recycling business beyond textiles",
+        "summary": "With an operational polyester textile-waste recycling facility in Gujarat that can process 25 tonnes a day, Envoura aims to build a portfolio of industrial ventures focused on material recovery.\n\n\n\nWith India's first-of-its-kind operational industrial-scale polyester textile-wast",
+        "link": "https://yourstory.com/2026/12/how-envoura-is-building-a-recycling-business-beyond-textiles",
         "source": "YourStory",
         "sources": [
           {
             "name": "YourStory",
-            "url": "https://yourstory.com/2026/12/from-dharavi-to-cop31-bringing-local-climate-realities-to-the-global-conversation"
+            "url": "https://yourstory.com/2026/12/how-envoura-is-building-a-recycling-business-beyond-textiles"
           }
         ],
-        "published": "Thu, 24 Dec 2026 14:19:09 GMT",
+        "published": "Thu, 24 Dec 2026 15:28:34 GMT",
         "sector": "General Markets",
         "sentiment": {
-          "label": "Neutral",
-          "score": 0
+          "label": "Bullish",
+          "score": 1
         },
         "is_ai_related": false,
         "page": "startups",
-        "in_simple_words": "Not a big mover either way for general markets right now. Mumbai-based college student Vani Adani mapped surface heat across Dharavi and logged air quality at five sites, then presented the findings at the Children and Youth Pavilion at COP31 in Antalya, Tur",
+        "in_simple_words": "This is good news for general markets — sentiment turned more positive. With an operational polyester textile-waste recycling facility in Gujarat that can process 25 tonnes a day, Envoura aims to build a portfolio of industrial ventures focused on material recovery.\n\n\n\nWi",
         "means_for_you": [
           "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
         ],
         "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
         "watch": "Nifty 50, Sensex"
+      },
+      {
+        "id": "044513b156",
+        "title": "India's retail sector eyes 10% growth in 2027 as smaller cities, AI and quick commerce drive expansion",
+        "summary": "India's retail sector is expected to accelerate to around 10% growth in 2027, supported by rising demand from smaller cities, the expansion of digital and quick commerce channels, and increased investment in retail infrastructure.",
+        "link": "https://yourstory.com/2026/12/indias-retail-sector-eyes-10-pc-growth-in-2027-as-smaller-cities-ai-and-quick-commerce-drive-expansion",
+        "source": "YourStory",
+        "sources": [
+          {
+            "name": "YourStory",
+            "url": "https://yourstory.com/2026/12/indias-retail-sector-eyes-10-pc-growth-in-2027-as-smaller-cities-ai-and-quick-commerce-drive-expansion"
+          }
+        ],
+        "published": "Fri, 25 Dec 2026 05:25:22 GMT",
+        "sector": "Real Estate/Housing",
+        "sentiment": {
+          "label": "Bullish",
+          "score": 2
+        },
+        "is_ai_related": true,
+        "page": "startups",
+        "in_simple_words": "This is good news for real estate/housing — sentiment turned more positive. India's retail sector is expected to accelerate to around 10% growth in 2027, supported by rising demand from smaller cities, the expansion of digital and quick commerce channels, and increased invest",
+        "means_for_you": [
+          "Keep an eye on Realty Index, DLF, cement and construction names — sentiment here is currently supportive."
+        ],
+        "why_matters": "Rate-sensitive sector — project financing costs move directly with RBI policy and bond yields.",
+        "watch": "Realty Index, DLF, cement and construction names"
       },
       {
         "id": "5eaf293a03",
@@ -1813,18 +1838,18 @@
         "watch": "Nifty 50, Sensex"
       },
       {
-        "id": "9b74e41fdb",
-        "title": "Several Rajasthan govt websites remain inaccessible amid suspected ransomware threat",
-        "summary": "Official websites of several district administrations, including Jaipur, Jodhpur, Ajmer, Udaipur, Kota, Bikaner, Alwar, Bhilwara and Sikar, were also down.",
-        "link": "https://yourstory.com/2026/12/-several-rajasthan-govt-websites-remain-inaccessible-amid-suspected-ransomware-threat",
+        "id": "3eddaa7fe4",
+        "title": "Immersion and scale: NMACC exhibition provokes visitors to re-think artistic experiences",
+        "summary": "In this photo essay from the Nita Mukesh Ambani Cultural Centre in Mumbai, we showcase artistic highlights from the ongoing exhibition.",
+        "link": "https://yourstory.com/2026/12/immersion-scale-nmacc-exhibition-art-photography",
         "source": "YourStory",
         "sources": [
           {
             "name": "YourStory",
-            "url": "https://yourstory.com/2026/12/-several-rajasthan-govt-websites-remain-inaccessible-amid-suspected-ransomware-threat"
+            "url": "https://yourstory.com/2026/12/immersion-scale-nmacc-exhibition-art-photography"
           }
         ],
-        "published": "Sat, 26 Dec 2026 06:45:21 GMT",
+        "published": "Sat, 26 Dec 2026 02:40:00 GMT",
         "sector": "General Markets",
         "sentiment": {
           "label": "Neutral",
@@ -1832,7 +1857,7 @@
         },
         "is_ai_related": false,
         "page": "startups",
-        "in_simple_words": "Not a big mover either way for general markets right now. Official websites of several district administrations, including Jaipur, Jodhpur, Ajmer, Udaipur, Kota, Bikaner, Alwar, Bhilwara and Sikar, were also down.",
+        "in_simple_words": "Not a big mover either way for general markets right now. In this photo essay from the Nita Mukesh Ambani Cultural Centre in Mumbai, we showcase artistic highlights from the ongoing exhibition.",
         "means_for_you": [
           "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
         ],
@@ -1840,26 +1865,26 @@
         "watch": "Nifty 50, Sensex"
       },
       {
-        "id": "32f45a1186",
-        "title": "India records 8% economic growth in 2026: PM Modi",
-        "summary": "The prime minister said the country's economy has moved forward at a rate of nearly 8% and the agricultural sector delivered an \"outstanding performance\".",
-        "link": "https://yourstory.com/2026/12/india-records-8-economic-growth-highest-agricultural-output-in-2026-pm-modi",
+        "id": "7cf1b54227",
+        "title": "From Dharavi to COP31: Bringing local climate realities to the global conversation",
+        "summary": "Mumbai-based college student Vani Adani mapped surface heat across Dharavi and logged air quality at five sites, then presented the findings at the Children and Youth Pavilion at COP31 in Antalya, Turkey.",
+        "link": "https://yourstory.com/2026/12/from-dharavi-to-cop31-bringing-local-climate-realities-to-the-global-conversation",
         "source": "YourStory",
         "sources": [
           {
             "name": "YourStory",
-            "url": "https://yourstory.com/2026/12/india-records-8-economic-growth-highest-agricultural-output-in-2026-pm-modi"
+            "url": "https://yourstory.com/2026/12/from-dharavi-to-cop31-bringing-local-climate-realities-to-the-global-conversation"
           }
         ],
-        "published": "Sun, 27 Dec 2026 09:58:48 GMT",
+        "published": "Thu, 24 Dec 2026 14:19:09 GMT",
         "sector": "General Markets",
         "sentiment": {
-          "label": "Bullish",
-          "score": 1
+          "label": "Neutral",
+          "score": 0
         },
         "is_ai_related": false,
         "page": "startups",
-        "in_simple_words": "This is good news for general markets — sentiment turned more positive. The prime minister said the country's economy has moved forward at a rate of nearly 8% and the agricultural sector delivered an \"outstanding performance\".",
+        "in_simple_words": "Not a big mover either way for general markets right now. Mumbai-based college student Vani Adani mapped surface heat across Dharavi and logged air quality at five sites, then presented the findings at the Children and Youth Pavilion at COP31 in Antalya, Tur",
         "means_for_you": [
           "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
         ],
@@ -1894,33 +1919,6 @@
         "watch": "Nifty 50, Sensex"
       },
       {
-        "id": "f793baa96b",
-        "title": "How Envoura is building a recycling business beyond textiles",
-        "summary": "With an operational polyester textile-waste recycling facility in Gujarat that can process 25 tonnes a day, Envoura aims to build a portfolio of industrial ventures focused on material recovery.\n\n\n\nWith India's first-of-its-kind operational industrial-scale polyester textile-wast",
-        "link": "https://yourstory.com/2026/12/how-envoura-is-building-a-recycling-business-beyond-textiles",
-        "source": "YourStory",
-        "sources": [
-          {
-            "name": "YourStory",
-            "url": "https://yourstory.com/2026/12/how-envoura-is-building-a-recycling-business-beyond-textiles"
-          }
-        ],
-        "published": "Thu, 24 Dec 2026 15:28:34 GMT",
-        "sector": "General Markets",
-        "sentiment": {
-          "label": "Bullish",
-          "score": 1
-        },
-        "is_ai_related": false,
-        "page": "startups",
-        "in_simple_words": "This is good news for general markets — sentiment turned more positive. With an operational polyester textile-waste recycling facility in Gujarat that can process 25 tonnes a day, Envoura aims to build a portfolio of industrial ventures focused on material recovery.\n\n\n\nWi",
-        "means_for_you": [
-          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
-        ],
-        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
-        "watch": "Nifty 50, Sensex"
-      },
-      {
         "id": "68fb6ef974",
         "title": "PhonePe's financials: what the numbers show beyond UPI scale",
         "summary": "PhonePe posts its first net profit of Rs 201.2 crore in H1 FY27 as merchant payments and lending grow ahead of its planned IPO.",
@@ -1948,31 +1946,31 @@
         "watch": "Nifty 50, Sensex"
       },
       {
-        "id": "bde23f2beb",
-        "title": "Flightradar24, but for Indian trains; \nBringing men into the family planning conversation",
-        "summary": "Launched on December 17, TrainRadar covers 12,411 train services and 8,414 railway stations across India at launch.",
-        "link": "https://yourstory.com/2026/12/flightradar24-but-for-indian-trains-bringing-men-into-the-family-planning-conversation",
+        "id": "fdce5b1fe6",
+        "title": "BoM cyber fraud: Couple arrested in Pune; cash, bank cards seized",
+        "summary": "According to police, cyber fraudsters allegedly siphoned off Rs 92.54 crore from the Bank of Maharashtra by tampering with its 'maker-checker' system and the OTP facility to gain unauthorised access to corporate customers’ accounts.",
+        "link": "https://yourstory.com/2026/12/bom-cyber-fraud-couple-arrested-in-pune-cash-bank-cards-seized-in-raids",
         "source": "YourStory",
         "sources": [
           {
             "name": "YourStory",
-            "url": "https://yourstory.com/2026/12/flightradar24-but-for-indian-trains-bringing-men-into-the-family-planning-conversation"
+            "url": "https://yourstory.com/2026/12/bom-cyber-fraud-couple-arrested-in-pune-cash-bank-cards-seized-in-raids"
           }
         ],
-        "published": "Fri, 25 Dec 2026 02:00:00 GMT",
-        "sector": "General Markets",
+        "published": "Sun, 27 Dec 2026 05:49:30 GMT",
+        "sector": "Banks & Money",
         "sentiment": {
-          "label": "Neutral",
-          "score": 0
+          "label": "Bullish",
+          "score": 2
         },
         "is_ai_related": false,
         "page": "startups",
-        "in_simple_words": "Not a big mover either way for general markets right now. Launched on December 17, TrainRadar covers 12,411 train services and 8,414 railway stations across India at launch.",
+        "in_simple_words": "This is good news for banks & money — sentiment turned more positive. According to police, cyber fraudsters allegedly siphoned off Rs 92.54 crore from the Bank of Maharashtra by tampering with its 'maker-checker' system and the OTP facility to gain unauthorised access t",
         "means_for_you": [
-          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
+          "Keep an eye on HDFC Bank, ICICI Bank, SBI, Bank Nifty — sentiment here is currently supportive."
         ],
-        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
-        "watch": "Nifty 50, Sensex"
+        "why_matters": "Banking is the single heaviest-weighted group in Nifty 50 and Sensex, so it tends to move the index before the index moves it. RBI repo-rate and NPA commentary especially affects NBFCs and housing finance names.",
+        "watch": "HDFC Bank, ICICI Bank, SBI, Bank Nifty"
       },
       {
         "id": "98a7b67acb",
@@ -2029,62 +2027,89 @@
         "watch": "Bharti Airtel, Reliance Jio (via RIL), Vodafone Idea"
       },
       {
-        "id": "044513b156",
-        "title": "India's retail sector eyes 10% growth in 2027 as smaller cities, AI and quick commerce drive expansion",
-        "summary": "India's retail sector is expected to accelerate to around 10% growth in 2027, supported by rising demand from smaller cities, the expansion of digital and quick commerce channels, and increased investment in retail infrastructure.",
-        "link": "https://yourstory.com/2026/12/indias-retail-sector-eyes-10-pc-growth-in-2027-as-smaller-cities-ai-and-quick-commerce-drive-expansion",
+        "id": "f07f950c4f",
+        "title": "AI-driven cyberattacks cut across sectors in 2026",
+        "summary": "Cybersecurity incidents dealt with by CERT-In stood at 10.75 lakh in the first half of 2026, compared with 29.44 lakh in the entire 2025, and 20.41 lakh in 2024.",
+        "link": "https://yourstory.com/2026/12/ai-driven-cyberattacks-cut-across-sectors-in-2026",
         "source": "YourStory",
         "sources": [
           {
             "name": "YourStory",
-            "url": "https://yourstory.com/2026/12/indias-retail-sector-eyes-10-pc-growth-in-2027-as-smaller-cities-ai-and-quick-commerce-drive-expansion"
+            "url": "https://yourstory.com/2026/12/ai-driven-cyberattacks-cut-across-sectors-in-2026"
           }
         ],
-        "published": "Fri, 25 Dec 2026 05:25:22 GMT",
-        "sector": "Real Estate/Housing",
+        "published": "Sun, 27 Dec 2026 08:19:48 GMT",
+        "sector": "General Markets",
         "sentiment": {
-          "label": "Bullish",
-          "score": 2
-        },
-        "is_ai_related": true,
-        "page": "startups",
-        "in_simple_words": "This is good news for real estate/housing — sentiment turned more positive. India's retail sector is expected to accelerate to around 10% growth in 2027, supported by rising demand from smaller cities, the expansion of digital and quick commerce channels, and increased invest",
-        "means_for_you": [
-          "Keep an eye on Realty Index, DLF, cement and construction names — sentiment here is currently supportive."
-        ],
-        "why_matters": "Rate-sensitive sector — project financing costs move directly with RBI policy and bond yields.",
-        "watch": "Realty Index, DLF, cement and construction names"
-      },
-      {
-        "id": "fdce5b1fe6",
-        "title": "BoM cyber fraud: Couple arrested in Pune; cash, bank cards seized",
-        "summary": "According to police, cyber fraudsters allegedly siphoned off Rs 92.54 crore from the Bank of Maharashtra by tampering with its 'maker-checker' system and the OTP facility to gain unauthorised access to corporate customers’ accounts.",
-        "link": "https://yourstory.com/2026/12/bom-cyber-fraud-couple-arrested-in-pune-cash-bank-cards-seized-in-raids",
-        "source": "YourStory",
-        "sources": [
-          {
-            "name": "YourStory",
-            "url": "https://yourstory.com/2026/12/bom-cyber-fraud-couple-arrested-in-pune-cash-bank-cards-seized-in-raids"
-          }
-        ],
-        "published": "Sun, 27 Dec 2026 05:49:30 GMT",
-        "sector": "Banks & Money",
-        "sentiment": {
-          "label": "Bullish",
-          "score": 2
+          "label": "Neutral",
+          "score": 0
         },
         "is_ai_related": false,
         "page": "startups",
-        "in_simple_words": "This is good news for banks & money — sentiment turned more positive. According to police, cyber fraudsters allegedly siphoned off Rs 92.54 crore from the Bank of Maharashtra by tampering with its 'maker-checker' system and the OTP facility to gain unauthorised access t",
+        "in_simple_words": "Not a big mover either way for general markets right now. Cybersecurity incidents dealt with by CERT-In stood at 10.75 lakh in the first half of 2026, compared with 29.44 lakh in the entire 2025, and 20.41 lakh in 2024.",
         "means_for_you": [
-          "Keep an eye on HDFC Bank, ICICI Bank, SBI, Bank Nifty — sentiment here is currently supportive."
+          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
         ],
-        "why_matters": "Banking is the single heaviest-weighted group in Nifty 50 and Sensex, so it tends to move the index before the index moves it. RBI repo-rate and NPA commentary especially affects NBFCs and housing finance names.",
-        "watch": "HDFC Bank, ICICI Bank, SBI, Bank Nifty"
+        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
+        "watch": "Nifty 50, Sensex"
+      },
+      {
+        "id": "32f45a1186",
+        "title": "India records 8% economic growth in 2026: PM Modi",
+        "summary": "The prime minister said the country's economy has moved forward at a rate of nearly 8% and the agricultural sector delivered an \"outstanding performance\".",
+        "link": "https://yourstory.com/2026/12/india-records-8-economic-growth-highest-agricultural-output-in-2026-pm-modi",
+        "source": "YourStory",
+        "sources": [
+          {
+            "name": "YourStory",
+            "url": "https://yourstory.com/2026/12/india-records-8-economic-growth-highest-agricultural-output-in-2026-pm-modi"
+          }
+        ],
+        "published": "Sun, 27 Dec 2026 09:58:48 GMT",
+        "sector": "General Markets",
+        "sentiment": {
+          "label": "Bullish",
+          "score": 1
+        },
+        "is_ai_related": false,
+        "page": "startups",
+        "in_simple_words": "This is good news for general markets — sentiment turned more positive. The prime minister said the country's economy has moved forward at a rate of nearly 8% and the agricultural sector delivered an \"outstanding performance\".",
+        "means_for_you": [
+          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
+        ],
+        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
+        "watch": "Nifty 50, Sensex"
+      },
+      {
+        "id": "77c3504db9",
+        "title": "FPIs pull out over Rs 1 lakh Cr from Indian equities in 2026",
+        "summary": "Expectations of an earnings recovery and a possible easing of global uncertainties are raising hopes of a return to net foreign inflows in 2027.",
+        "link": "https://yourstory.com/2026/12/fpis-pull-out-over-rs-1-lakh-cr-from-indian-equities-in-2026",
+        "source": "YourStory",
+        "sources": [
+          {
+            "name": "YourStory",
+            "url": "https://yourstory.com/2026/12/fpis-pull-out-over-rs-1-lakh-cr-from-indian-equities-in-2026"
+          }
+        ],
+        "published": "Sun, 27 Dec 2026 08:36:41 GMT",
+        "sector": "General Markets",
+        "sentiment": {
+          "label": "Bullish",
+          "score": 1
+        },
+        "is_ai_related": false,
+        "page": "startups",
+        "in_simple_words": "This is good news for general markets — sentiment turned more positive. Expectations of an earnings recovery and a possible easing of global uncertainties are raising hopes of a return to net foreign inflows in 2027.",
+        "means_for_you": [
+          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
+        ],
+        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
+        "watch": "Nifty 50, Sensex"
       },
       {
         "id": "5884107847",
-        "title": "(Weekly funding roundup Dec 19-26) VC inflow Indian startup dip on lower number of deals",
+        "title": "[Weekly funding roundup Dec 19-26] VC inflow Indian startup dip on lower number of deals",
         "summary": "Venture capital funding into Indian startups dipped this week due to lower number of transactions though investors showed strong interest in B2C startups.",
         "link": "https://yourstory.com/2026/12/weekly-funding-roundup-dec-19-26-vc-inflow-indian-startup-dip-on-lower-number-of-deals",
         "source": "YourStory",
@@ -2110,31 +2135,58 @@
         "watch": "Nifty 50, Sensex"
       },
       {
-        "id": "9091ed34af",
-        "title": "India’s next deeptech opportunity lies in industrial hubs like Rajkot, Coimbatore and Ludhiana: Ronnie Screwvala",
-        "summary": "In a LinkedIn post, upGrad co-founder and chairman Ronnie Screwvala wrote that India's next deep-tech giant will likely be built in the industrial estates of Rajkot, Coimbatore or Ludhiana. While software made India rich, hardware will make India powerful.",
-        "link": "https://yourstory.com/2026/12/india-next-deeptech-opportunity-rajkot-coimbatore-ludhiana-ronnie-screwvala",
-        "source": "YourStory",
+        "id": "56de7263b1",
+        "title": "Indian Startup IPO Tracker 2026",
+        "summary": "Dalal Street emerged as a founder’s paradise in 2025, with 18 Indian startups listing on the bourses and collectively mopping&#8230;",
+        "link": "https://inc42.com/features/indian-startup-ipo-tracker-2026/",
+        "source": "Inc42",
         "sources": [
           {
-            "name": "YourStory",
-            "url": "https://yourstory.com/2026/12/india-next-deeptech-opportunity-rajkot-coimbatore-ludhiana-ronnie-screwvala"
+            "name": "Inc42",
+            "url": "https://inc42.com/features/indian-startup-ipo-tracker-2026/"
           }
         ],
-        "published": "Fri, 25 Dec 2026 08:55:06 GMT",
-        "sector": "IT & Software",
+        "published": "Sun, 27 Dec 2026 15:41:54 +0000",
+        "sector": "General Markets",
         "sentiment": {
           "label": "Neutral",
           "score": 0
         },
         "is_ai_related": false,
         "page": "startups",
-        "in_simple_words": "Not a big mover either way for it & software right now. In a LinkedIn post, upGrad co-founder and chairman Ronnie Screwvala wrote that India's next deep-tech giant will likely be built in the industrial estates of Rajkot, Coimbatore or Ludhiana. While soft",
+        "in_simple_words": "Not a big mover either way for general markets right now. Dalal Street emerged as a founder’s paradise in 2025, with 18 Indian startups listing on the bourses and collectively mopping&#8230;",
         "means_for_you": [
-          "Keep an eye on TCS, Infosys, Wipro, HCLTech, Nifty IT — sentiment here is currently supportive."
+          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
         ],
-        "why_matters": "IT earns most revenue in dollars from US/Europe clients, so it reacts more to US demand signals and the rupee-dollar rate than domestic news.",
-        "watch": "TCS, Infosys, Wipro, HCLTech, Nifty IT"
+        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
+        "watch": "Nifty 50, Sensex"
+      },
+      {
+        "id": "e685d65406",
+        "title": "Startup IPOs In 2027: A Bigger Pipeline, But A Higher Bar",
+        "summary": "Hey, As 2026 comes to a close, India’s startup IPO story is turning into a more interesting chapter. After 18&#8230;",
+        "link": "https://inc42.com/features/startup-ipos-in-2027-a-bigger-pipeline-but-a-higher-bar/",
+        "source": "Inc42",
+        "sources": [
+          {
+            "name": "Inc42",
+            "url": "https://inc42.com/features/startup-ipos-in-2027-a-bigger-pipeline-but-a-higher-bar/"
+          }
+        ],
+        "published": "Sun, 27 Dec 2026 12:30:35 +0000",
+        "sector": "General Markets",
+        "sentiment": {
+          "label": "Neutral",
+          "score": 0
+        },
+        "is_ai_related": false,
+        "page": "startups",
+        "in_simple_words": "Not a big mover either way for general markets right now. Hey, As 2026 comes to a close, India’s startup IPO story is turning into a more interesting chapter. After 18&#8230;",
+        "means_for_you": [
+          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
+        ],
+        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
+        "watch": "Nifty 50, Sensex"
       },
       {
         "id": "629a770e87",
@@ -2487,60 +2539,6 @@
         ],
         "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
         "watch": "Nifty 50, Sensex"
-      },
-      {
-        "id": "e57f5f1303",
-        "title": "From Traya To Yu Foods— Indian Startups Raised About $184.7 Mn This Week",
-        "summary": "Indian startup funding activity slowed down further in the fourth week of December. Homegrown new-age tech companies cumulatively raised $184.7&#8230;",
-        "link": "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/",
-        "source": "Inc42",
-        "sources": [
-          {
-            "name": "Inc42",
-            "url": "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/"
-          }
-        ],
-        "published": "Sat, 26 Dec 2026 03:30:11 +0000",
-        "sector": "General Markets",
-        "sentiment": {
-          "label": "Neutral",
-          "score": 0
-        },
-        "is_ai_related": false,
-        "page": "startups",
-        "in_simple_words": "Not a big mover either way for general markets right now. Indian startup funding activity slowed down further in the fourth week of December. Homegrown new-age tech companies cumulatively raised $184.7&#8230;",
-        "means_for_you": [
-          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
-        ],
-        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
-        "watch": "Nifty 50, Sensex"
-      },
-      {
-        "id": "b005751931",
-        "title": "Mainrōse Gets Unilever Ventures’ Backing To Take Its Fragrance Bet Beyond Mists",
-        "summary": "A favourite fragrance need not stop at perfume. It can extend to the body wash or lotion a consumer reaches&#8230;",
-        "link": "https://inc42.com/buzz/mainrose-gets-unilever-ventures-backing-to-take-its-fragrance-bet-beyond-mists/",
-        "source": "Inc42",
-        "sources": [
-          {
-            "name": "Inc42",
-            "url": "https://inc42.com/buzz/mainrose-gets-unilever-ventures-backing-to-take-its-fragrance-bet-beyond-mists/"
-          }
-        ],
-        "published": "Fri, 25 Dec 2026 14:45:51 +0000",
-        "sector": "General Markets",
-        "sentiment": {
-          "label": "Neutral",
-          "score": 0
-        },
-        "is_ai_related": false,
-        "page": "startups",
-        "in_simple_words": "Not a big mover either way for general markets right now. A favourite fragrance need not stop at perfume. It can extend to the body wash or lotion a consumer reaches&#8230;",
-        "means_for_you": [
-          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
-        ],
-        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
-        "watch": "Nifty 50, Sensex"
       }
     ],
     "pe_ib": [
@@ -2713,6 +2711,60 @@
         "watch": "HDFC Bank, ICICI Bank, SBI, Bank Nifty"
       },
       {
+        "id": "7bd5bc9fda",
+        "title": "YES Bank stock in focus on Monday over fundraising plan: Board to meet soon to explore preferential allotment for funds",
+        "summary": "YES Bank shares have gained over 11 per cent in a month. The lender’s board will meet on December 30 to consider a fundraising proposal",
+        "link": "https://www.livemint.com/market/stock-market-news/yes-bank-fundraising-plan-board-to-meet-soon-to-explore-preferential-allotment-other-routes-to-raise-funds-11798380224632.html",
+        "source": "LiveMint Markets",
+        "sources": [
+          {
+            "name": "LiveMint Markets",
+            "url": "https://www.livemint.com/market/stock-market-news/yes-bank-fundraising-plan-board-to-meet-soon-to-explore-preferential-allotment-other-routes-to-raise-funds-11798380224632.html"
+          }
+        ],
+        "published": "Sun, 27 Dec 2026 20:04:02 +0530",
+        "sector": "Banks & Money",
+        "sentiment": {
+          "label": "Bullish",
+          "score": 1
+        },
+        "is_ai_related": false,
+        "page": "stock_market",
+        "in_simple_words": "This is good news for banks & money — sentiment turned more positive. YES Bank shares have gained over 11 per cent in a month. The lender’s board will meet on December 30 to consider a fundraising proposal",
+        "means_for_you": [
+          "Keep an eye on HDFC Bank, ICICI Bank, SBI, Bank Nifty — sentiment here is currently supportive."
+        ],
+        "why_matters": "Banking is the single heaviest-weighted group in Nifty 50 and Sensex, so it tends to move the index before the index moves it. RBI repo-rate and NPA commentary especially affects NBFCs and housing finance names.",
+        "watch": "HDFC Bank, ICICI Bank, SBI, Bank Nifty"
+      },
+      {
+        "id": "6458fb231a",
+        "title": "IndusInd Bank shares jump 17% in 2026, set to end 2-year slump; what's driving recovery and how much upside ahead?",
+        "summary": "IndusInd Bank shares have rebounded 17.5% in 2026 after declines in 2024 and 2025, supported by stronger profitability and improving asset quality. The bank returned to profit in the September quarter, while brokerages remain cautiously optimistic about its longer-term recovery.",
+        "link": "https://www.livemint.com/market/stock-market-news/indusind-bank-shares-jump-17-in-2026-set-to-end-2-year-slump-whats-driving-recovery-and-how-much-upside-ahead-11798374136677.html",
+        "source": "LiveMint Markets",
+        "sources": [
+          {
+            "name": "LiveMint Markets",
+            "url": "https://www.livemint.com/market/stock-market-news/indusind-bank-shares-jump-17-in-2026-set-to-end-2-year-slump-whats-driving-recovery-and-how-much-upside-ahead-11798374136677.html"
+          }
+        ],
+        "published": "Sun, 27 Dec 2026 19:30:13 +0530",
+        "sector": "Banks & Money",
+        "sentiment": {
+          "label": "Bullish",
+          "score": 3
+        },
+        "is_ai_related": false,
+        "page": "stock_market",
+        "in_simple_words": "This is good news for banks & money — sentiment turned more positive. IndusInd Bank shares have rebounded 17.5% in 2026 after declines in 2024 and 2025, supported by stronger profitability and improving asset quality. The bank returned to profit in the September quarter",
+        "means_for_you": [
+          "Keep an eye on HDFC Bank, ICICI Bank, SBI, Bank Nifty — sentiment here is currently supportive."
+        ],
+        "why_matters": "Banking is the single heaviest-weighted group in Nifty 50 and Sensex, so it tends to move the index before the index moves it. RBI repo-rate and NPA commentary especially affects NBFCs and housing finance names.",
+        "watch": "HDFC Bank, ICICI Bank, SBI, Bank Nifty"
+      },
+      {
         "id": "18e54541a6",
         "title": "Small cap stock to buy: Why HDFC Securities sees up to 30% returns - check share, target price",
         "summary": "Smallcap stock to buy: HDFC Securities has upgraded this retail stock to ‘buy’, seeing nearly 30 per cent upside in the stock. The brokerage expects the smallcap retailer to gain market share as competition eases.",
@@ -2740,46 +2792,18 @@
         "watch": "HDFC Bank, ICICI Bank, SBI, Bank Nifty"
       },
       {
-        "id": "732cebfa84",
-        "title": "Stocks to buy under  ₹100: Paisalo Digital, Inox Wind, Ujjivan Small Finance Bank by Sumeet Bagadia | Targets, stoploss",
-        "summary": "Stock market prediction: Sumeet Bagadia of Choice Broking believes the Nifty 50 index must reclaim the 25,450 to 25,500 levels on a closing basis for improvement in Dalal Street bias",
-        "link": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-under-rs-100-paisalo-digital-inox-wind-ujjivan-small-finance-bank-by-sumeet-bagadia-targets-stoploss-11798347146519.html",
-        "source": "LiveMint Markets",
-        "sources": [
-          {
-            "name": "LiveMint Markets",
-            "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-under-rs-100-paisalo-digital-inox-wind-ujjivan-small-finance-bank-by-sumeet-bagadia-targets-stoploss-11798347146519.html"
-          }
-        ],
-        "published": "Sun, 27 Dec 2026 10:43:38 +0530",
-        "sector": "Banks & Money",
-        "sentiment": {
-          "label": "Bearish",
-          "score": -1
-        },
-        "is_ai_related": false,
-        "page": "stock_market",
-        "in_simple_words": "This is a caution sign for banks & money — sentiment turned more negative. Stock market prediction: Sumeet Bagadia of Choice Broking believes the Nifty 50 index must reclaim the 25,450 to 25,500 levels on a closing basis for improvement in Dalal Street bias",
-        "means_for_you": [
-          "HDFC Bank, ICICI Bank, SBI, Bank Nifty may see near-term pressure.",
-          "Worth watching before adding fresh positions."
-        ],
-        "why_matters": "Banking is the single heaviest-weighted group in Nifty 50 and Sensex, so it tends to move the index before the index moves it. RBI repo-rate and NPA commentary especially affects NBFCs and housing finance names.",
-        "watch": "HDFC Bank, ICICI Bank, SBI, Bank Nifty"
-      },
-      {
-        "id": "63e643e927",
-        "title": "Nifty 2027 Outlook: Survey Pegs Base Case At 28,500-30,500; Defence, AI, Banks Lead Top Bets",
-        "summary": "Nifty 2027 outlook",
-        "link": "https://www.ndtvprofit.com/markets/nifty-2027-outlook-survey-pegs-base-case-at-28-500-30-500-defence-ai-banks-lead-top-bets-12517582#publisher=newsstand",
+        "id": "118b7a5674",
+        "title": "Stocks To Watch Today: SBI, Infosys, Bank of Baroda, Waaree Renewable Tech, Bharat Forge, NTPC Green, Eternal & More",
+        "summary": "Here's a look at stocks that are likely to be in focus during the trading session on Monday.",
+        "link": "https://www.ndtvprofit.com/markets/stocks-to-watch-today-sbi-infosys-bank-of-baroda-waaree-renewable-technologies-bharat-forge-ntpc-green-eternal-more-12519041#publisher=newsstand",
         "source": "NDTV Profit Markets",
         "sources": [
           {
             "name": "NDTV Profit Markets",
-            "url": "https://www.ndtvprofit.com/markets/nifty-2027-outlook-survey-pegs-base-case-at-28-500-30-500-defence-ai-banks-lead-top-bets-12517582#publisher=newsstand"
+            "url": "https://www.ndtvprofit.com/markets/stocks-to-watch-today-sbi-infosys-bank-of-baroda-waaree-renewable-technologies-bharat-forge-ntpc-green-eternal-more-12519041#publisher=newsstand"
           }
         ],
-        "published": "Sun, 27 Dec 2026 14:31:05 +0530",
+        "published": "Mon, 28 Dec 2026 00:00:01 +0530",
         "sector": "Banks & Money",
         "sentiment": {
           "label": "Neutral",
@@ -2787,37 +2811,9 @@
         },
         "is_ai_related": false,
         "page": "stock_market",
-        "in_simple_words": "Not a big mover either way for banks & money right now. Nifty 2027 outlook",
+        "in_simple_words": "Not a big mover either way for banks & money right now. Here's a look at stocks that are likely to be in focus during the trading session on Monday.",
         "means_for_you": [
           "Keep an eye on HDFC Bank, ICICI Bank, SBI, Bank Nifty — sentiment here is currently supportive."
-        ],
-        "why_matters": "Banking is the single heaviest-weighted group in Nifty 50 and Sensex, so it tends to move the index before the index moves it. RBI repo-rate and NPA commentary especially affects NBFCs and housing finance names.",
-        "watch": "HDFC Bank, ICICI Bank, SBI, Bank Nifty"
-      },
-      {
-        "id": "a064b968fa",
-        "title": "Gold Crashes, Copper Holds: How To Play Commodities Amid The Rate Hike Cycle In 2027?",
-        "summary": "Axis Mutual Fund recommends a measured, staggered allocation to gold, citing central bank demand, geopolitical uncertainty and the possibility of a more favourable US interest rate environment.",
-        "link": "https://www.ndtvprofit.com/markets/gold-crashes-copper-holds-how-to-play-commodities-amid-the-rate-hike-cycle-in-2027-12517539#publisher=newsstand",
-        "source": "NDTV Profit Markets",
-        "sources": [
-          {
-            "name": "NDTV Profit Markets",
-            "url": "https://www.ndtvprofit.com/markets/gold-crashes-copper-holds-how-to-play-commodities-amid-the-rate-hike-cycle-in-2027-12517539#publisher=newsstand"
-          }
-        ],
-        "published": "Sun, 27 Dec 2026 14:11:42 +0530",
-        "sector": "Banks & Money",
-        "sentiment": {
-          "label": "Bearish",
-          "score": -1
-        },
-        "is_ai_related": false,
-        "page": "stock_market",
-        "in_simple_words": "This is a caution sign for banks & money — sentiment turned more negative. Axis Mutual Fund recommends a measured, staggered allocation to gold, citing central bank demand, geopolitical uncertainty and the possibility of a more favourable US interest rate environment.",
-        "means_for_you": [
-          "HDFC Bank, ICICI Bank, SBI, Bank Nifty may see near-term pressure.",
-          "Worth watching before adding fresh positions."
         ],
         "why_matters": "Banking is the single heaviest-weighted group in Nifty 50 and Sensex, so it tends to move the index before the index moves it. RBI repo-rate and NPA commentary especially affects NBFCs and housing finance names.",
         "watch": "HDFC Bank, ICICI Bank, SBI, Bank Nifty"
@@ -2879,6 +2875,33 @@
         "watch": "Reliance Industries, ONGC, oil marketing companies"
       },
       {
+        "id": "5f9118b7fb",
+        "title": "PSU dividend stocks: ONGC, PFC, Coal India, NMDC — high yield or rising payouts, what matters more?",
+        "summary": "ONGC and PFC have raised dividend payouts, while Coal India has kept its payout steady. Should investors chase high dividend yields or look for stocks with rising payouts?",
+        "link": "https://www.livemint.com/market/stock-market-news/psu-dividend-stocks-ongc-pfc-coal-india-nmdc-high-yield-or-rising-payouts-what-matters-more-11798376414263.html",
+        "source": "LiveMint Markets",
+        "sources": [
+          {
+            "name": "LiveMint Markets",
+            "url": "https://www.livemint.com/market/stock-market-news/psu-dividend-stocks-ongc-pfc-coal-india-nmdc-high-yield-or-rising-payouts-what-matters-more-11798376414263.html"
+          }
+        ],
+        "published": "Sun, 27 Dec 2026 19:03:16 +0530",
+        "sector": "Energy & Oil",
+        "sentiment": {
+          "label": "Neutral",
+          "score": 0
+        },
+        "is_ai_related": false,
+        "page": "stock_market",
+        "in_simple_words": "Not a big mover either way for energy & oil right now. ONGC and PFC have raised dividend payouts, while Coal India has kept its payout steady. Should investors chase high dividend yields or look for stocks with rising payouts?",
+        "means_for_you": [
+          "Keep an eye on Reliance Industries, ONGC, oil marketing companies — sentiment here is currently supportive."
+        ],
+        "why_matters": "This sector tracks Brent crude prices closely — rising crude squeezes margins and widens India's import bill; falling crude does the opposite.",
+        "watch": "Reliance Industries, ONGC, oil marketing companies"
+      },
+      {
         "id": "31e9c0054b",
         "title": "Indian Oil dividend record date this week: Maharatna PSU to reward investors - Check amount, timeline and other details",
         "summary": "Indian Oil Corporation declared an interim dividend of  ₹3 per share for FY2026–27, with December 30, 2026, set as the record date. Payment is due within 30 days of declaration. The shares closed 0.48% higher at  ₹146.70 on December 24.",
@@ -2926,60 +2949,6 @@
         "is_ai_related": false,
         "page": "stock_market",
         "in_simple_words": "Not a big mover either way for energy & oil right now. Stock market this week: US Fed minutes, India’s IIP data and crude oil prices will be in focus in the final trading week of 2026.\\ FII flows and monthly auto sales numbers will also guide market senti",
-        "means_for_you": [
-          "Keep an eye on Reliance Industries, ONGC, oil marketing companies — sentiment here is currently supportive."
-        ],
-        "why_matters": "This sector tracks Brent crude prices closely — rising crude squeezes margins and widens India's import bill; falling crude does the opposite.",
-        "watch": "Reliance Industries, ONGC, oil marketing companies"
-      },
-      {
-        "id": "3cd03beaa2",
-        "title": "10 high dividend yield stocks for 2027: Coal India, REC, PTL Enterprises, Indian Oil and others to watch | List",
-        "summary": "Investors tracking potential dividend income in 2027 may consider the ten stocks featured, among them Taparia Tools, Coal India, REC and Indian Oil.&amp;nbsp;",
-        "link": "https://www.livemint.com/market/stock-market-news/10-high-dividend-yield-stocks-for-2027-coal-india-rec-ptl-enterprises-indian-oil-and-others-to-watch-list-11798349094508.html",
-        "source": "LiveMint Markets",
-        "sources": [
-          {
-            "name": "LiveMint Markets",
-            "url": "https://www.livemint.com/market/stock-market-news/10-high-dividend-yield-stocks-for-2027-coal-india-rec-ptl-enterprises-indian-oil-and-others-to-watch-list-11798349094508.html"
-          }
-        ],
-        "published": "Sun, 27 Dec 2026 11:31:51 +0530",
-        "sector": "Energy & Oil",
-        "sentiment": {
-          "label": "Bullish",
-          "score": 2
-        },
-        "is_ai_related": false,
-        "page": "stock_market",
-        "in_simple_words": "This is good news for energy & oil — sentiment turned more positive. Investors tracking potential dividend income in 2027 may consider the ten stocks featured, among them Taparia Tools, Coal India, REC and Indian Oil.&amp;nbsp;",
-        "means_for_you": [
-          "Keep an eye on Reliance Industries, ONGC, oil marketing companies — sentiment here is currently supportive."
-        ],
-        "why_matters": "This sector tracks Brent crude prices closely — rising crude squeezes margins and widens India's import bill; falling crude does the opposite.",
-        "watch": "Reliance Industries, ONGC, oil marketing companies"
-      },
-      {
-        "id": "2bca060dfc",
-        "title": "Stock Markets This Week: Oil Prices, Foreign Investors' Trading Activity, IIP Data Likely Drivers, Say Analysts",
-        "summary": "Representational",
-        "link": "https://www.ndtvprofit.com/markets/stock-markets-this-week-oil-prices-foreign-investors-trading-activity-iip-data-likely-drivers-say-analysts-12517450#publisher=newsstand",
-        "source": "NDTV Profit Markets",
-        "sources": [
-          {
-            "name": "NDTV Profit Markets",
-            "url": "https://www.ndtvprofit.com/markets/stock-markets-this-week-oil-prices-foreign-investors-trading-activity-iip-data-likely-drivers-say-analysts-12517450#publisher=newsstand"
-          }
-        ],
-        "published": "Sun, 27 Dec 2026 14:52:56 +0530",
-        "sector": "Energy & Oil",
-        "sentiment": {
-          "label": "Neutral",
-          "score": 0
-        },
-        "is_ai_related": false,
-        "page": "stock_market",
-        "in_simple_words": "Not a big mover either way for energy & oil right now. Representational",
         "means_for_you": [
           "Keep an eye on Reliance Industries, ONGC, oil marketing companies — sentiment here is currently supportive."
         ],
@@ -3451,6 +3420,114 @@
         "watch": "Nifty 50, Sensex"
       },
       {
+        "id": "4f9c09b76c",
+        "title": "Not the US, Korea or Taiwan: Bulgaria's SOFIX surges 95% to become the world's best-performing stock index",
+        "summary": "Bulgaria’s SOFIX index surged about 95% in 2026, making it the world’s top-performing major equity benchmark. Euro adoption, improving market access, rising domestic participation, takeover deals and expectations of future institutional investment helped fuel the rally.",
+        "link": "https://www.livemint.com/market/stock-market-news/not-the-us-korea-or-taiwan-bulgarias-sofix-surges-95-to-become-the-worlds-best-performing-stock-index-11798384110484.html",
+        "source": "LiveMint Markets",
+        "sources": [
+          {
+            "name": "LiveMint Markets",
+            "url": "https://www.livemint.com/market/stock-market-news/not-the-us-korea-or-taiwan-bulgarias-sofix-surges-95-to-become-the-worlds-best-performing-stock-index-11798384110484.html"
+          }
+        ],
+        "published": "Sun, 27 Dec 2026 21:22:09 +0530",
+        "sector": "General Markets",
+        "sentiment": {
+          "label": "Bullish",
+          "score": 3
+        },
+        "is_ai_related": false,
+        "page": "stock_market",
+        "in_simple_words": "This is good news for general markets — sentiment turned more positive. Bulgaria’s SOFIX index surged about 95% in 2026, making it the world’s top-performing major equity benchmark. Euro adoption, improving market access, rising domestic participation, takeover deals and",
+        "means_for_you": [
+          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
+        ],
+        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
+        "watch": "Nifty 50, Sensex"
+      },
+      {
+        "id": "ff43a25304",
+        "title": "US Stock Market: Fed minutes in focus as Wall Street bets on another rate hike in January; what should investors expect?",
+        "summary": "US Stock Market: Fed minutes in focus as Wall Street bets on another rate hike in January 2027; what should investors expect?",
+        "link": "https://www.livemint.com/market/stock-market-news/us-stock-market-fed-minutes-in-focus-as-wall-street-bets-on-another-rate-hike-in-january-what-should-investors-expect-11798383398244.html",
+        "source": "LiveMint Markets",
+        "sources": [
+          {
+            "name": "LiveMint Markets",
+            "url": "https://www.livemint.com/market/stock-market-news/us-stock-market-fed-minutes-in-focus-as-wall-street-bets-on-another-rate-hike-in-january-what-should-investors-expect-11798383398244.html"
+          }
+        ],
+        "published": "Sun, 27 Dec 2026 20:56:17 +0530",
+        "sector": "General Markets",
+        "sentiment": {
+          "label": "Neutral",
+          "score": 0
+        },
+        "is_ai_related": false,
+        "page": "stock_market",
+        "in_simple_words": "Not a big mover either way for general markets right now. US Stock Market: Fed minutes in focus as Wall Street bets on another rate hike in January 2027; what should investors expect?",
+        "means_for_you": [
+          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
+        ],
+        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
+        "watch": "Nifty 50, Sensex"
+      },
+      {
+        "id": "01d5714023",
+        "title": "Wall St Week Ahead-Investors eye Fed minutes to close out volatile US stocks year",
+        "summary": "USA-STOCKS/WEEKAHEAD (REPEAT, SCHEDULED COLUMN):RPT-Wall St Week Ahead-Investors eye Fed minutes to close out volatile US stocks year",
+        "link": "https://www.livemint.com/market/wall-st-week-ahead-investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year-11798380076788.html",
+        "source": "LiveMint Markets",
+        "sources": [
+          {
+            "name": "LiveMint Markets",
+            "url": "https://www.livemint.com/market/wall-st-week-ahead-investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year-11798380076788.html"
+          }
+        ],
+        "published": "Sun, 27 Dec 2026 19:31:16 +0530",
+        "sector": "General Markets",
+        "sentiment": {
+          "label": "Neutral",
+          "score": 0
+        },
+        "is_ai_related": false,
+        "page": "stock_market",
+        "in_simple_words": "Not a big mover either way for general markets right now. USA-STOCKS/WEEKAHEAD (REPEAT, SCHEDULED COLUMN):RPT-Wall St Week Ahead-Investors eye Fed minutes to close out volatile US stocks year",
+        "means_for_you": [
+          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
+        ],
+        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
+        "watch": "Nifty 50, Sensex"
+      },
+      {
+        "id": "837f0b611a",
+        "title": "Anthropic spooked Indian IT's investors. Now it and OpenAI are part of the fix as AI eats into core business",
+        "summary": "Anthropic's AI tools rattled Indian IT investors in 2026. Now, OpenAI and Anthropic partnerships are helping the $315-billion industry navigate disruption and find new growth.",
+        "link": "https://www.livemint.com/market/anthropic-spooked-indian-its-investors-now-it-and-openai-are-part-of-the-fix-as-ai-eats-into-core-business-11798375099915.html",
+        "source": "LiveMint Markets",
+        "sources": [
+          {
+            "name": "LiveMint Markets",
+            "url": "https://www.livemint.com/market/anthropic-spooked-indian-its-investors-now-it-and-openai-are-part-of-the-fix-as-ai-eats-into-core-business-11798375099915.html"
+          }
+        ],
+        "published": "Sun, 27 Dec 2026 18:47:45 +0530",
+        "sector": "General Markets",
+        "sentiment": {
+          "label": "Bullish",
+          "score": 1
+        },
+        "is_ai_related": true,
+        "page": "stock_market",
+        "in_simple_words": "This is good news for general markets — sentiment turned more positive. Anthropic's AI tools rattled Indian IT investors in 2026. Now, OpenAI and Anthropic partnerships are helping the $315-billion industry navigate disruption and find new growth.",
+        "means_for_you": [
+          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
+        ],
+        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
+        "watch": "Nifty 50, Sensex"
+      },
+      {
         "id": "db21f06e49",
         "title": "Eternal stock in focus on Monday after hitting  ₹500 cr order milestone across Blinkit, Zomato, District on Christmas",
         "summary": "Eternal shares will remain in focus on Monday, December 28, after it recorded net order value above  ₹500 crore across Blinkit, District and Zomato on Christmas Day, with more than one crore customers placing orders.&amp;nbsp;",
@@ -3533,26 +3610,26 @@
         "watch": "Nifty 50, Sensex"
       },
       {
-        "id": "3ef0720dd0",
-        "title": "Gold, silver price prediction forecast 2027: Experts forecast rates for New Year as bullion rises before 2026 ends",
-        "summary": "Gold and silver rose on Thursday as the US dollar weakened, though their weekly performance was mixed: gold gained 0.31%, while silver fell 0.80%.&amp;nbsp;",
-        "link": "https://www.livemint.com/market/commodities/gold-silver-price-forecast-bullion-rises-ahead-of-new-year-will-precious-metals-shine-brighter-in-2027-experts-view-11798345915117.html",
-        "source": "LiveMint Markets",
+        "id": "152088b269",
+        "title": "India vs Sri Lanka: List Of Records Created In High-Scoring Pune Thriller",
+        "summary": "India defeated Sri Lanka by 17 runs in the third and final T20I",
+        "link": "https://www.ndtvprofit.com/sports/list-of-records-created-in-high-scoring-india-vs-sri-lanka-pune-thriller-12518985#publisher=newsstand",
+        "source": "NDTV Profit Markets",
         "sources": [
           {
-            "name": "LiveMint Markets",
-            "url": "https://www.livemint.com/market/commodities/gold-silver-price-forecast-bullion-rises-ahead-of-new-year-will-precious-metals-shine-brighter-in-2027-experts-view-11798345915117.html"
+            "name": "NDTV Profit Markets",
+            "url": "https://www.ndtvprofit.com/sports/list-of-records-created-in-high-scoring-india-vs-sri-lanka-pune-thriller-12518985#publisher=newsstand"
           }
         ],
-        "published": "Sun, 27 Dec 2026 10:31:47 +0530",
+        "published": "Sun, 27 Dec 2026 23:27:27 +0530",
         "sector": "General Markets",
         "sentiment": {
-          "label": "Bullish",
-          "score": 2
+          "label": "Neutral",
+          "score": 0
         },
         "is_ai_related": false,
         "page": "stock_market",
-        "in_simple_words": "This is good news for general markets — sentiment turned more positive. Gold and silver rose on Thursday as the US dollar weakened, though their weekly performance was mixed: gold gained 0.31%, while silver fell 0.80%.&amp;nbsp;",
+        "in_simple_words": "Not a big mover either way for general markets right now. India defeated Sri Lanka by 17 runs in the third and final T20I",
         "means_for_you": [
           "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
         ],
@@ -3560,45 +3637,18 @@
         "watch": "Nifty 50, Sensex"
       },
       {
-        "id": "a8c3e3b509",
-        "title": "US markets today: NVIDIA, Meta to Tesla — how Magnificent seven stocks performed in 2026 amid AI scrutiny",
-        "summary": "US markets today: Apple emerged as the group's best performer, gaining around 27.6% in 2026, followed by Amazon and Meta Platforms.",
-        "link": "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-meta-to-tesla-how-magnificent-seven-stocks-performed-in-2026-amid-ai-scrutiny-11798294896688.html",
-        "source": "LiveMint Markets",
+        "id": "1f96fe01f9",
+        "title": "Cosmic Tug-of-War NASA's Hubble Catches Young Star Pull A Planet's Air Into Itself In Rare Magnetic Siphoning",
+        "summary": "Researchers are now using Hubble to search other planetary systems for similar signs of atmospheric loss.",
+        "link": "https://www.ndtvprofit.com/science/nasa-s-hubble-watches-young-star-pull-a-planet-s-atmosphere-into-itself-in-rare-magnetic-siphoning-12518961#publisher=newsstand",
+        "source": "NDTV Profit Markets",
         "sources": [
           {
-            "name": "LiveMint Markets",
-            "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-meta-to-tesla-how-magnificent-seven-stocks-performed-in-2026-amid-ai-scrutiny-11798294896688.html"
+            "name": "NDTV Profit Markets",
+            "url": "https://www.ndtvprofit.com/science/nasa-s-hubble-watches-young-star-pull-a-planet-s-atmosphere-into-itself-in-rare-magnetic-siphoning-12518961#publisher=newsstand"
           }
         ],
-        "published": "Sun, 27 Dec 2026 10:17:13 +0530",
-        "sector": "General Markets",
-        "sentiment": {
-          "label": "Bullish",
-          "score": 1
-        },
-        "is_ai_related": true,
-        "page": "stock_market",
-        "in_simple_words": "This is good news for general markets — sentiment turned more positive. US markets today: Apple emerged as the group's best performer, gaining around 27.6% in 2026, followed by Amazon and Meta Platforms.",
-        "means_for_you": [
-          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
-        ],
-        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
-        "watch": "Nifty 50, Sensex"
-      },
-      {
-        "id": "ecc1048497",
-        "title": "Best 3 stocks to buy: Ganesh Dongre of Anand Rathi recommends PNB, Reliance, Ashok Leyland shares | Target, stop-loss",
-        "summary": "Stock market view: Ganesh Dongre of Anand Rathi is expecting a near-term consolidation on Dalal Street",
-        "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-ganesh-dongre-of-anand-rathi-recommends-pnb-reliance-ashok-leyland-shares-target-stoploss-11798344253466.html",
-        "source": "LiveMint Markets",
-        "sources": [
-          {
-            "name": "LiveMint Markets",
-            "url": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-ganesh-dongre-of-anand-rathi-recommends-pnb-reliance-ashok-leyland-shares-target-stoploss-11798344253466.html"
-          }
-        ],
-        "published": "Sun, 27 Dec 2026 10:02:58 +0530",
+        "published": "Sun, 27 Dec 2026 23:12:17 +0530",
         "sector": "General Markets",
         "sentiment": {
           "label": "Bearish",
@@ -3606,7 +3656,7 @@
         },
         "is_ai_related": false,
         "page": "stock_market",
-        "in_simple_words": "This is a caution sign for general markets — sentiment turned more negative. Stock market view: Ganesh Dongre of Anand Rathi is expecting a near-term consolidation on Dalal Street",
+        "in_simple_words": "This is a caution sign for general markets — sentiment turned more negative. Researchers are now using Hubble to search other planetary systems for similar signs of atmospheric loss.",
         "means_for_you": [
           "Nifty 50, Sensex may see near-term pressure.",
           "Worth watching before adding fresh positions."
@@ -3615,99 +3665,18 @@
         "watch": "Nifty 50, Sensex"
       },
       {
-        "id": "8a7dc25080",
-        "title": "BoM Cyber Fraud: Pune Arrest Brings 'Maker-Checker', OTP Risks In Spotlight, Widens Probe Into Mule Accounts",
-        "summary": "Pune arrest in BoM cyber fraud case puts OTP security and mule accounts under scrutiny.",
-        "link": "https://www.ndtvprofit.com/india/bom-cyber-fraud-pune-arrest-brings-maker-checker-otp-risks-in-spotlight-widens-probe-into-mule-accounts-12517838#publisher=newsstand",
+        "id": "452f4b01f1",
+        "title": "$1 Trillion Export Push: PM Modi Sets Three Priorities For States To Maximise District-Level FTA Gains",
+        "summary": "Modi asks states to raise export value, diversify products and explore new markets, with district-level strategies and dedicated support for businesses to maximise opportunities under India's free trade agreements.",
+        "link": "https://www.ndtvprofit.com/india/1-trillion-export-push-pm-modi-sets-three-priorities-for-states-to-maximise-district-level-fta-gains-12518984#publisher=newsstand",
         "source": "NDTV Profit Markets",
         "sources": [
           {
             "name": "NDTV Profit Markets",
-            "url": "https://www.ndtvprofit.com/india/bom-cyber-fraud-pune-arrest-brings-maker-checker-otp-risks-in-spotlight-widens-probe-into-mule-accounts-12517838#publisher=newsstand"
+            "url": "https://www.ndtvprofit.com/india/1-trillion-export-push-pm-modi-sets-three-priorities-for-states-to-maximise-district-level-fta-gains-12518984#publisher=newsstand"
           }
         ],
-        "published": "Sun, 27 Dec 2026 16:49:08 +0530",
-        "sector": "General Markets",
-        "sentiment": {
-          "label": "Neutral",
-          "score": 0
-        },
-        "is_ai_related": false,
-        "page": "stock_market",
-        "in_simple_words": "Not a big mover either way for general markets right now. Pune arrest in BoM cyber fraud case puts OTP security and mule accounts under scrutiny.",
-        "means_for_you": [
-          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
-        ],
-        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
-        "watch": "Nifty 50, Sensex"
-      },
-      {
-        "id": "d3bfb44c63",
-        "title": "West Bengal Will Provide Security For Sheikh Hasina Up To 'Zero Point': CM Suvendu Adhikari",
-        "summary": "Sheikh Hasina will return to Bangladesh via Bengal land crossing on Dec 28",
-        "link": "https://www.ndtvprofit.com/india/west-bengal-will-provide-security-for-sheikh-hasina-up-to-zero-point-cm-suvendu-adhikari-12517724#publisher=newsstand",
-        "source": "NDTV Profit Markets",
-        "sources": [
-          {
-            "name": "NDTV Profit Markets",
-            "url": "https://www.ndtvprofit.com/india/west-bengal-will-provide-security-for-sheikh-hasina-up-to-zero-point-cm-suvendu-adhikari-12517724#publisher=newsstand"
-          }
-        ],
-        "published": "Sun, 27 Dec 2026 16:28:35 +0530",
-        "sector": "General Markets",
-        "sentiment": {
-          "label": "Neutral",
-          "score": 0
-        },
-        "is_ai_related": false,
-        "page": "stock_market",
-        "in_simple_words": "Not a big mover either way for general markets right now. Sheikh Hasina will return to Bangladesh via Bengal land crossing on Dec 28",
-        "means_for_you": [
-          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
-        ],
-        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
-        "watch": "Nifty 50, Sensex"
-      },
-      {
-        "id": "d614c304d3",
-        "title": "Rs 40,000 Crore In Six Years: How Delhi-NCR Beat Mumbai As Godrej Properties' Biggest Market In Sales",
-        "summary": "Delhi-NCR overtakes Mumbai as Godrej Properties' biggest market, with Rs 40,160 crore in sales since April 2020.",
-        "link": "https://www.ndtvprofit.com/business/rs-40-000-crore-in-six-years-how-delhi-ncr-beat-mumbai-as-godrej-properties-biggest-market-in-sales-12517705#publisher=newsstand",
-        "source": "NDTV Profit Markets",
-        "sources": [
-          {
-            "name": "NDTV Profit Markets",
-            "url": "https://www.ndtvprofit.com/business/rs-40-000-crore-in-six-years-how-delhi-ncr-beat-mumbai-as-godrej-properties-biggest-market-in-sales-12517705#publisher=newsstand"
-          }
-        ],
-        "published": "Sun, 27 Dec 2026 16:24:57 +0530",
-        "sector": "General Markets",
-        "sentiment": {
-          "label": "Neutral",
-          "score": 0
-        },
-        "is_ai_related": false,
-        "page": "stock_market",
-        "in_simple_words": "Not a big mover either way for general markets right now. Delhi-NCR overtakes Mumbai as Godrej Properties' biggest market, with Rs 40,160 crore in sales since April 2020.",
-        "means_for_you": [
-          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
-        ],
-        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
-        "watch": "Nifty 50, Sensex"
-      },
-      {
-        "id": "fc4c966369",
-        "title": "India Vs Sri Lanka 3rd T20I Live Streaming: When And Where To Watch IND Vs SL Match?",
-        "summary": "Sri Lanka will aim to end the series on a winning note after losing the first two T20Is against India. Here's everything you need to know about the final match.",
-        "link": "https://www.ndtvprofit.com/sports/india-vs-sri-lanka-3rd-t20i-live-streaming-when-and-where-to-watch-ind-vs-sl-match-12513383#publisher=newsstand",
-        "source": "NDTV Profit Markets",
-        "sources": [
-          {
-            "name": "NDTV Profit Markets",
-            "url": "https://www.ndtvprofit.com/sports/india-vs-sri-lanka-3rd-t20i-live-streaming-when-and-where-to-watch-ind-vs-sl-match-12513383#publisher=newsstand"
-          }
-        ],
-        "published": "Sun, 27 Dec 2026 16:00:01 +0530",
+        "published": "Sun, 27 Dec 2026 23:10:25 +0530",
         "sector": "General Markets",
         "sentiment": {
           "label": "Bullish",
@@ -3715,142 +3684,7 @@
         },
         "is_ai_related": false,
         "page": "stock_market",
-        "in_simple_words": "This is good news for general markets — sentiment turned more positive. Sri Lanka will aim to end the series on a winning note after losing the first two T20Is against India. Here's everything you need to know about the final match.",
-        "means_for_you": [
-          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
-        ],
-        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
-        "watch": "Nifty 50, Sensex"
-      },
-      {
-        "id": "71f3b371cd",
-        "title": "Salman Khan Unveils Monster Title Glimpse On Birthday; Check Release Date",
-        "summary": "The film is reportedly targeting a theatrical release on May 27, 2027.",
-        "link": "https://www.ndtvprofit.com/entertainment/salman-khan-unveils-monster-title-glimpse-on-birthday-check-release-date-12517658#publisher=newsstand",
-        "source": "NDTV Profit Markets",
-        "sources": [
-          {
-            "name": "NDTV Profit Markets",
-            "url": "https://www.ndtvprofit.com/entertainment/salman-khan-unveils-monster-title-glimpse-on-birthday-check-release-date-12517658#publisher=newsstand"
-          }
-        ],
-        "published": "Sun, 27 Dec 2026 15:54:32 +0530",
-        "sector": "General Markets",
-        "sentiment": {
-          "label": "Neutral",
-          "score": 0
-        },
-        "is_ai_related": false,
-        "page": "stock_market",
-        "in_simple_words": "Not a big mover either way for general markets right now. The film is reportedly targeting a theatrical release on May 27, 2027.",
-        "means_for_you": [
-          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
-        ],
-        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
-        "watch": "Nifty 50, Sensex"
-      },
-      {
-        "id": "c524d3a060",
-        "title": "Idupu Kayitham Box Office Collection Day 16: Priyadarshi-Naga Durga Starrer Sees 1.8% Rise On Saturday, Check Earnings",
-        "summary": "Idupu Kayitham released in theatres on December 11, 2026.",
-        "link": "https://www.ndtvprofit.com/entertainment/idupu-kayitham-box-office-collection-day-16-priyadarshi-naga-durga-starrer-sees-1-8-rise-on-saturday-check-earnings-12517640#publisher=newsstand",
-        "source": "NDTV Profit Markets",
-        "sources": [
-          {
-            "name": "NDTV Profit Markets",
-            "url": "https://www.ndtvprofit.com/entertainment/idupu-kayitham-box-office-collection-day-16-priyadarshi-naga-durga-starrer-sees-1-8-rise-on-saturday-check-earnings-12517640#publisher=newsstand"
-          }
-        ],
-        "published": "Sun, 27 Dec 2026 15:50:01 +0530",
-        "sector": "General Markets",
-        "sentiment": {
-          "label": "Bullish",
-          "score": 1
-        },
-        "is_ai_related": false,
-        "page": "stock_market",
-        "in_simple_words": "This is good news for general markets — sentiment turned more positive. Idupu Kayitham released in theatres on December 11, 2026.",
-        "means_for_you": [
-          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
-        ],
-        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
-        "watch": "Nifty 50, Sensex"
-      },
-      {
-        "id": "0e0b68b49e",
-        "title": "'Tell Us Before You Come': DK Shivakumar To Virat Kohli After Karnataka 'Scare'",
-        "summary": "Shivakumar assured Kohli of full privacy on his next trip",
-        "link": "https://www.ndtvprofit.com/india/tell-us-before-you-come-dk-shivakumar-to-virat-kohli-after-karnataka-scare-12517698#publisher=newsstand",
-        "source": "NDTV Profit Markets",
-        "sources": [
-          {
-            "name": "NDTV Profit Markets",
-            "url": "https://www.ndtvprofit.com/india/tell-us-before-you-come-dk-shivakumar-to-virat-kohli-after-karnataka-scare-12517698#publisher=newsstand"
-          }
-        ],
-        "published": "Sun, 27 Dec 2026 15:30:55 +0530",
-        "sector": "General Markets",
-        "sentiment": {
-          "label": "Neutral",
-          "score": 0
-        },
-        "is_ai_related": false,
-        "page": "stock_market",
-        "in_simple_words": "Not a big mover either way for general markets right now. Shivakumar assured Kohli of full privacy on his next trip",
-        "means_for_you": [
-          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
-        ],
-        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
-        "watch": "Nifty 50, Sensex"
-      },
-      {
-        "id": "874a3c6c0b",
-        "title": "Love Bite Box Office Collection Day 9: Santhanam's Film Earns Rs 2.29 Crore, Crosses Rs 20 Crore In India",
-        "summary": "Love Bite Box Office Collection Day 9",
-        "link": "https://www.ndtvprofit.com/entertainment/love-bite-box-office-collection-day-9-santhanams-film-earns-rs-2-29-crore-crosses-rs-20-crore-in-india-12517617#publisher=newsstand",
-        "source": "NDTV Profit Markets",
-        "sources": [
-          {
-            "name": "NDTV Profit Markets",
-            "url": "https://www.ndtvprofit.com/entertainment/love-bite-box-office-collection-day-9-santhanams-film-earns-rs-2-29-crore-crosses-rs-20-crore-in-india-12517617#publisher=newsstand"
-          }
-        ],
-        "published": "Sun, 27 Dec 2026 15:24:47 +0530",
-        "sector": "General Markets",
-        "sentiment": {
-          "label": "Neutral",
-          "score": 0
-        },
-        "is_ai_related": false,
-        "page": "stock_market",
-        "in_simple_words": "Not a big mover either way for general markets right now. Love Bite Box Office Collection Day 9",
-        "means_for_you": [
-          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
-        ],
-        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
-        "watch": "Nifty 50, Sensex"
-      },
-      {
-        "id": "3ac77c7f5d",
-        "title": "Cricketer Mohammed Shami Joins RLD In Presence Of Jayant Chaudhary At Native Village In Amroha",
-        "summary": "File image of Mohammed Shami",
-        "link": "https://www.ndtvprofit.com/india/cricketer-mohammed-shami-joins-rld-in-presence-of-jayant-chaudhary-at-native-village-in-amroha-12517610#publisher=newsstand",
-        "source": "NDTV Profit Markets",
-        "sources": [
-          {
-            "name": "NDTV Profit Markets",
-            "url": "https://www.ndtvprofit.com/india/cricketer-mohammed-shami-joins-rld-in-presence-of-jayant-chaudhary-at-native-village-in-amroha-12517610#publisher=newsstand"
-          }
-        ],
-        "published": "Sun, 27 Dec 2026 15:01:35 +0530",
-        "sector": "General Markets",
-        "sentiment": {
-          "label": "Neutral",
-          "score": 0
-        },
-        "is_ai_related": false,
-        "page": "stock_market",
-        "in_simple_words": "Not a big mover either way for general markets right now. File image of Mohammed Shami",
+        "in_simple_words": "This is good news for general markets — sentiment turned more positive. Modi asks states to raise export value, diversify products and explore new markets, with district-level strategies and dedicated support for businesses to maximise opportunities under India's free tra",
         "means_for_you": [
           "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
         ],
@@ -3859,7 +3693,7 @@
       },
       {
         "id": "3703917361",
-        "title": "Gold And Silver Rate On December 27 Live: Where Is Gold The Costliest? Check City-Wise Prices In Mumbai, Hyderabad, Bengaluru, Kochi & More",
+        "title": "Gold And Silver Rate On December 27 Highlights: Where Is Gold The Costliest? Check City-Wise Prices In Mumbai, Hyderabad, Bengaluru, Kochi & More",
         "summary": "Gold, silver prices today LIVE",
         "link": "https://www.ndtvprofit.com/markets/gold-and-silver-rate-on-december-27-live-check-city-wise-18k-24k-22k-gold-prices-in-mumbai-hyderabad-bengaluru-kochi-delhi-12516689#publisher=newsstand",
         "source": "NDTV Profit Markets",
@@ -3869,7 +3703,7 @@
             "url": "https://www.ndtvprofit.com/markets/gold-and-silver-rate-on-december-27-live-check-city-wise-18k-24k-22k-gold-prices-in-mumbai-hyderabad-bengaluru-kochi-delhi-12516689#publisher=newsstand"
           }
         ],
-        "published": "Sun, 27 Dec 2026 14:40:05 +0530",
+        "published": "Sun, 27 Dec 2026 22:49:26 +0530",
         "sector": "General Markets",
         "sentiment": {
           "label": "Neutral",
@@ -3885,18 +3719,45 @@
         "watch": "Nifty 50, Sensex"
       },
       {
-        "id": "65dfa367e5",
-        "title": "Reality Box Office Collection Day 2: Kiran Abbavaram's Film Earns Rs 6.75 Crore, Worldwide Collection Nears Rs 18 Crore",
-        "summary": "Reality Box Office Collection Day",
-        "link": "https://www.ndtvprofit.com/entertainment/reality-box-office-collection-day-2-kiran-abbavarams-film-earns-rs-6-75-crore-worldwide-collection-nears-rs-18-crore-12517408#publisher=newsstand",
+        "id": "f81d12e813",
+        "title": "Satya Nadella Warns AI Agents Could Become Insider Risks For Companies: 'Keep An Emergency Brake’",
+        "summary": "Microsoft is advocating for a \"zero-trust\" approach to AI deployment.",
+        "link": "https://www.ndtvprofit.com/technology/satya-nadella-warns-ai-agents-could-become-insider-risks-for-companies-keep-an-emergency-brake-12518890#publisher=newsstand",
         "source": "NDTV Profit Markets",
         "sources": [
           {
             "name": "NDTV Profit Markets",
-            "url": "https://www.ndtvprofit.com/entertainment/reality-box-office-collection-day-2-kiran-abbavarams-film-earns-rs-6-75-crore-worldwide-collection-nears-rs-18-crore-12517408#publisher=newsstand"
+            "url": "https://www.ndtvprofit.com/technology/satya-nadella-warns-ai-agents-could-become-insider-risks-for-companies-keep-an-emergency-brake-12518890#publisher=newsstand"
           }
         ],
-        "published": "Sun, 27 Dec 2026 14:07:54 +0530",
+        "published": "Sun, 27 Dec 2026 22:45:17 +0530",
+        "sector": "General Markets",
+        "sentiment": {
+          "label": "Neutral",
+          "score": 0
+        },
+        "is_ai_related": true,
+        "page": "stock_market",
+        "in_simple_words": "Not a big mover either way for general markets right now. Microsoft is advocating for a \"zero-trust\" approach to AI deployment.",
+        "means_for_you": [
+          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
+        ],
+        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
+        "watch": "Nifty 50, Sensex"
+      },
+      {
+        "id": "afe9d85249",
+        "title": "100 Sixes In A Year At 15: Vaibhav Sooryavanshi Rewrites T20 History In Pune",
+        "summary": "Sooryavanshi scored blistering 66 off 25 deliveries",
+        "link": "https://www.ndtvprofit.com/sports/100-sixes-in-a-year-at-15-vaibhav-sooryavanshi-rewrites-t20-history-in-pune-12518907#publisher=newsstand",
+        "source": "NDTV Profit Markets",
+        "sources": [
+          {
+            "name": "NDTV Profit Markets",
+            "url": "https://www.ndtvprofit.com/sports/100-sixes-in-a-year-at-15-vaibhav-sooryavanshi-rewrites-t20-history-in-pune-12518907#publisher=newsstand"
+          }
+        ],
+        "published": "Sun, 27 Dec 2026 22:43:24 +0530",
         "sector": "General Markets",
         "sentiment": {
           "label": "Neutral",
@@ -3904,7 +3765,196 @@
         },
         "is_ai_related": false,
         "page": "stock_market",
-        "in_simple_words": "Not a big mover either way for general markets right now. Reality Box Office Collection Day",
+        "in_simple_words": "Not a big mover either way for general markets right now. Sooryavanshi scored blistering 66 off 25 deliveries",
+        "means_for_you": [
+          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
+        ],
+        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
+        "watch": "Nifty 50, Sensex"
+      },
+      {
+        "id": "482ef28588",
+        "title": "'A Scene Can Be Edited, Memories Can't': Stunt Performer On King's Goddess Durga Sequence Removal",
+        "summary": "Nabanita Choudhury shared an emotional post on Instagram after the King scene was removed.",
+        "link": "https://www.ndtvprofit.com/entertainment/a-scene-can-be-edited-but-memories-can-t-stunt-performe-nabanita-choudhury-on-king-s-goddess-durga-sequence-removal-12518876#publisher=newsstand",
+        "source": "NDTV Profit Markets",
+        "sources": [
+          {
+            "name": "NDTV Profit Markets",
+            "url": "https://www.ndtvprofit.com/entertainment/a-scene-can-be-edited-but-memories-can-t-stunt-performe-nabanita-choudhury-on-king-s-goddess-durga-sequence-removal-12518876#publisher=newsstand"
+          }
+        ],
+        "published": "Sun, 27 Dec 2026 22:36:34 +0530",
+        "sector": "General Markets",
+        "sentiment": {
+          "label": "Neutral",
+          "score": 0
+        },
+        "is_ai_related": false,
+        "page": "stock_market",
+        "in_simple_words": "Not a big mover either way for general markets right now. Nabanita Choudhury shared an emotional post on Instagram after the King scene was removed.",
+        "means_for_you": [
+          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
+        ],
+        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
+        "watch": "Nifty 50, Sensex"
+      },
+      {
+        "id": "1388db84e6",
+        "title": "What Good Is Tech If People Aren’t Better Off?’ Satya Nadella’s Five Lessons For The AI Era",
+        "summary": "Nadella's first lesson is to accelerate the transition from technological breakthroughs to real-world benefits.",
+        "link": "https://www.ndtvprofit.com/technology/what-good-is-tech-if-people-aren-t-better-off-satya-nadella-s-five-lessons-for-the-ai-era-12518844#publisher=newsstand",
+        "source": "NDTV Profit Markets",
+        "sources": [
+          {
+            "name": "NDTV Profit Markets",
+            "url": "https://www.ndtvprofit.com/technology/what-good-is-tech-if-people-aren-t-better-off-satya-nadella-s-five-lessons-for-the-ai-era-12518844#publisher=newsstand"
+          }
+        ],
+        "published": "Sun, 27 Dec 2026 22:12:03 +0530",
+        "sector": "General Markets",
+        "sentiment": {
+          "label": "Neutral",
+          "score": 0
+        },
+        "is_ai_related": true,
+        "page": "stock_market",
+        "in_simple_words": "Not a big mover either way for general markets right now. Nadella's first lesson is to accelerate the transition from technological breakthroughs to real-world benefits.",
+        "means_for_you": [
+          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
+        ],
+        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
+        "watch": "Nifty 50, Sensex"
+      },
+      {
+        "id": "b08fc72553",
+        "title": "'Good Thing He Left India': Chinmayi Sripaada Backs Virat Kohli After Kabini Incident, Dr. Shriram Nene 'Agrees'",
+        "summary": "Chinmayi Sripaada backs Virat Kohli and Anushka Sharma after their Kabini incident with fans.",
+        "link": "https://www.ndtvprofit.com/entertainment/good-thing-he-left-india-chinmayi-sripaada-backs-virat-kohli-after-kabini-incident-dr-shriram-nene-says-agree-12518777#publisher=newsstand",
+        "source": "NDTV Profit Markets",
+        "sources": [
+          {
+            "name": "NDTV Profit Markets",
+            "url": "https://www.ndtvprofit.com/entertainment/good-thing-he-left-india-chinmayi-sripaada-backs-virat-kohli-after-kabini-incident-dr-shriram-nene-says-agree-12518777#publisher=newsstand"
+          }
+        ],
+        "published": "Sun, 27 Dec 2026 22:06:46 +0530",
+        "sector": "General Markets",
+        "sentiment": {
+          "label": "Neutral",
+          "score": 0
+        },
+        "is_ai_related": false,
+        "page": "stock_market",
+        "in_simple_words": "Not a big mover either way for general markets right now. Chinmayi Sripaada backs Virat Kohli and Anushka Sharma after their Kabini incident with fans.",
+        "means_for_you": [
+          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
+        ],
+        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
+        "watch": "Nifty 50, Sensex"
+      },
+      {
+        "id": "58787bb6f4",
+        "title": "'AI Sequence Was Going, Then Bro Showed Up': Salman Khan's Monster Glimpse Gets Mixed Reactions",
+        "summary": "Monster is scheduled to release in theatres on May 27, 2027",
+        "link": "https://www.ndtvprofit.com/entertainment/ai-sequence-was-going-then-bro-showed-up-salman-khans-monster-glimpse-gets-mixed-reactions-12518556#publisher=newsstand",
+        "source": "NDTV Profit Markets",
+        "sources": [
+          {
+            "name": "NDTV Profit Markets",
+            "url": "https://www.ndtvprofit.com/entertainment/ai-sequence-was-going-then-bro-showed-up-salman-khans-monster-glimpse-gets-mixed-reactions-12518556#publisher=newsstand"
+          }
+        ],
+        "published": "Sun, 27 Dec 2026 22:01:56 +0530",
+        "sector": "General Markets",
+        "sentiment": {
+          "label": "Neutral",
+          "score": 0
+        },
+        "is_ai_related": false,
+        "page": "stock_market",
+        "in_simple_words": "Not a big mover either way for general markets right now. Monster is scheduled to release in theatres on May 27, 2027",
+        "means_for_you": [
+          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
+        ],
+        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
+        "watch": "Nifty 50, Sensex"
+      },
+      {
+        "id": "3f63fda0a9",
+        "title": "'Whoever Gets A Chance Should Take It': Laxman Utekar On Working With Shah Rukh Khan Amid King Controversy",
+        "summary": "Laxman Utekar recalls his experience of working with Shah Rukh Khan.",
+        "link": "https://www.ndtvprofit.com/entertainment/whoever-gets-a-chance-should-take-it-laxman-utekar-on-working-with-shah-rukh-khan-amid-king-controversy-12518413#publisher=newsstand",
+        "source": "NDTV Profit Markets",
+        "sources": [
+          {
+            "name": "NDTV Profit Markets",
+            "url": "https://www.ndtvprofit.com/entertainment/whoever-gets-a-chance-should-take-it-laxman-utekar-on-working-with-shah-rukh-khan-amid-king-controversy-12518413#publisher=newsstand"
+          }
+        ],
+        "published": "Sun, 27 Dec 2026 22:01:01 +0530",
+        "sector": "General Markets",
+        "sentiment": {
+          "label": "Neutral",
+          "score": 0
+        },
+        "is_ai_related": false,
+        "page": "stock_market",
+        "in_simple_words": "Not a big mover either way for general markets right now. Laxman Utekar recalls his experience of working with Shah Rukh Khan.",
+        "means_for_you": [
+          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
+        ],
+        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
+        "watch": "Nifty 50, Sensex"
+      },
+      {
+        "id": "73d45a4184",
+        "title": "COVID-19 Alert: 11 Lakh Cases Reported In Russia Under One Week; 564 Schools Shut",
+        "summary": "Russia has reported more than 11 lakh cases of COVID-19, influenza and other respiratory infections in a single week, prompting authorities to close 564 schools across 47 regions.",
+        "link": "https://www.ndtvprofit.com/world/covid-19-alert-11-lakh-cases-reported-in-russia-under-one-week-564-schools-shut-12518489#publisher=newsstand",
+        "source": "NDTV Profit Markets",
+        "sources": [
+          {
+            "name": "NDTV Profit Markets",
+            "url": "https://www.ndtvprofit.com/world/covid-19-alert-11-lakh-cases-reported-in-russia-under-one-week-564-schools-shut-12518489#publisher=newsstand"
+          }
+        ],
+        "published": "Sun, 27 Dec 2026 21:57:24 +0530",
+        "sector": "General Markets",
+        "sentiment": {
+          "label": "Neutral",
+          "score": 0
+        },
+        "is_ai_related": false,
+        "page": "stock_market",
+        "in_simple_words": "Not a big mover either way for general markets right now. Russia has reported more than 11 lakh cases of COVID-19, influenza and other respiratory infections in a single week, prompting authorities to close 564 schools across 47 regions.",
+        "means_for_you": [
+          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
+        ],
+        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
+        "watch": "Nifty 50, Sensex"
+      },
+      {
+        "id": "d39eff455d",
+        "title": "Who Is Manoj Jarange? Maratha Quota Activist Who Ended Nine-Day Hunger Strike",
+        "summary": "With Cooperation Minister Babasaheb Patil and Beed Collector Vivek Johnson looking on, Jarange declared the end of his hunger strike.",
+        "link": "https://www.ndtvprofit.com/india/who-is-manoj-jarange-maratha-quota-activist-who-ended-nine-day-hunger-strike-what-s-his-ultimatum-12518733#publisher=newsstand",
+        "source": "NDTV Profit Markets",
+        "sources": [
+          {
+            "name": "NDTV Profit Markets",
+            "url": "https://www.ndtvprofit.com/india/who-is-manoj-jarange-maratha-quota-activist-who-ended-nine-day-hunger-strike-what-s-his-ultimatum-12518733#publisher=newsstand"
+          }
+        ],
+        "published": "Sun, 27 Dec 2026 21:53:42 +0530",
+        "sector": "General Markets",
+        "sentiment": {
+          "label": "Neutral",
+          "score": 0
+        },
+        "is_ai_related": false,
+        "page": "stock_market",
+        "in_simple_words": "Not a big mover either way for general markets right now. With Cooperation Minister Babasaheb Patil and Beed Collector Vivek Johnson looking on, Jarange declared the end of his hunger strike.",
         "means_for_you": [
           "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
         ],
@@ -4049,26 +4099,53 @@
         "watch": "Nifty 50, Sensex, USD-INR, India VIX"
       },
       {
-        "id": "21f5e95a2c",
-        "title": "FPIs turn cautious after record November buying; what will drive 2027 flows as Nifty falls 3.2% in 2026?",
-        "summary": "Foreign investors turned cautious in December after record November buying. US rate concerns, a strong dollar and elevated oil prices weighed on sentiment, while analysts see potential for inflows in 2027, depending partly on global rates and AI investment trends.",
-        "link": "https://www.livemint.com/market/stock-market-news/fpis-turn-cautious-after-record-november-buying-what-will-drive-2027-flows-as-nifty-falls-3-2-in-2026-11798352460156.html",
+        "id": "eb218fb238",
+        "title": "US stock markets this week: Wall Street ends 2nd straight week in green - Will Santa rally extend another week?",
+        "summary": "US stocks posted a second consecutive weekly gain, with the Dow up 1.95%, the S&amp;amp;P 500 1.78% and the Nasdaq 1.20%. Investors will watch Federal Reserve minutes and year-end trading to see whether the Santa rally continues, alongside developments in US-China trade policy.",
+        "link": "https://www.livemint.com/market/stock-market-news/us-stock-markets-this-week-wall-street-ends-2nd-straight-week-in-green-will-santa-rally-extend-another-week-11798376249416.html",
         "source": "LiveMint Markets",
         "sources": [
           {
             "name": "LiveMint Markets",
-            "url": "https://www.livemint.com/market/stock-market-news/fpis-turn-cautious-after-record-november-buying-what-will-drive-2027-flows-as-nifty-falls-3-2-in-2026-11798352460156.html"
+            "url": "https://www.livemint.com/market/stock-market-news/us-stock-markets-this-week-wall-street-ends-2nd-straight-week-in-green-will-santa-rally-extend-another-week-11798376249416.html"
           }
         ],
-        "published": "Sun, 27 Dec 2026 13:08:41 +0530",
+        "published": "Sun, 27 Dec 2026 19:10:50 +0530",
+        "sector": "Global & Macro",
+        "sentiment": {
+          "label": "Bullish",
+          "score": 3
+        },
+        "is_ai_related": false,
+        "page": "stock_market",
+        "in_simple_words": "This is good news for global & macro — sentiment turned more positive. US stocks posted a second consecutive weekly gain, with the Dow up 1.95%, the S&amp;amp;P 500 1.78% and the Nasdaq 1.20%. Investors will watch Federal Reserve minutes and year-end trading to see wheth",
+        "means_for_you": [
+          "Keep an eye on Nifty 50, Sensex, USD-INR, India VIX — sentiment here is currently supportive."
+        ],
+        "why_matters": "Macro-level news — US Fed decisions, FII/DII flows, rupee moves — usually sets the tone for the whole market rather than one sector.",
+        "watch": "Nifty 50, Sensex, USD-INR, India VIX"
+      },
+      {
+        "id": "dcfe033b74",
+        "title": "Trade Setup For Dec 28: Bulls On Back Foot As Nifty Faces Heat Below 25,400; Check Key Levels",
+        "summary": "Nifty closed with a bearish candlestick formation below the crucial support of 25,400, indicating near-term weakness. The index now faces a higher probability of retracing towards the 24,800 zone",
+        "link": "https://www.ndtvprofit.com/markets/trade-setup-for-dec-28-bulls-on-back-foot-as-nifty-faces-heat-below-25-400-check-key-levels-12519017#publisher=newsstand",
+        "source": "NDTV Profit Markets",
+        "sources": [
+          {
+            "name": "NDTV Profit Markets",
+            "url": "https://www.ndtvprofit.com/markets/trade-setup-for-dec-28-bulls-on-back-foot-as-nifty-faces-heat-below-25-400-check-key-levels-12519017#publisher=newsstand"
+          }
+        ],
+        "published": "Sun, 27 Dec 2026 23:23:27 +0530",
         "sector": "Global & Macro",
         "sentiment": {
           "label": "Bearish",
-          "score": -1
+          "score": -2
         },
-        "is_ai_related": true,
+        "is_ai_related": false,
         "page": "stock_market",
-        "in_simple_words": "This is a caution sign for global & macro — sentiment turned more negative. Foreign investors turned cautious in December after record November buying. US rate concerns, a strong dollar and elevated oil prices weighed on sentiment, while analysts see potential for inflows in",
+        "in_simple_words": "This is a caution sign for global & macro — sentiment turned more negative. Nifty closed with a bearish candlestick formation below the crucial support of 25,400, indicating near-term weakness. The index now faces a higher probability of retracing towards the 24,800 zone",
         "means_for_you": [
           "Nifty 50, Sensex, USD-INR, India VIX may see near-term pressure.",
           "Worth watching before adding fresh positions."
@@ -4133,33 +4210,6 @@
         ],
         "why_matters": "Pharma is largely export-driven (US generics), so it reacts sharply to USFDA plant approvals or warning letters — usually stock-specific, not index-wide.",
         "watch": "Sun Pharma, Cipla, Dr Reddy's, Nifty Pharma"
-      },
-      {
-        "id": "a2f6409816",
-        "title": "Nifty Pharma stocks on a high-dose rally! Laurus Labs, Gland Pharma and 6 others rally up to 163%; what’s next in 2027?",
-        "summary": "Nifty Pharma surged 38.5% in 2026, led by Laurus Labs, Divi’s Laboratories and Gland Pharma. Gains were supported by resilient domestic demand, improving US generics profitability and opportunities from supply-chain shifts and weight-loss drugs.",
-        "link": "https://www.livemint.com/market/stock-market-news/nifty-pharma-stocks-on-a-high-dose-rally-laurus-labs-gland-pharma-and-6-others-rally-up-to-163-what-s-next-in-2027-11798361026015.html",
-        "source": "LiveMint Markets",
-        "sources": [
-          {
-            "name": "LiveMint Markets",
-            "url": "https://www.livemint.com/market/stock-market-news/nifty-pharma-stocks-on-a-high-dose-rally-laurus-labs-gland-pharma-and-6-others-rally-up-to-163-what-s-next-in-2027-11798361026015.html"
-          }
-        ],
-        "published": "Sun, 27 Dec 2026 14:55:14 +0530",
-        "sector": "Medicine & Pharma",
-        "sentiment": {
-          "label": "Bullish",
-          "score": 3
-        },
-        "is_ai_related": false,
-        "page": "stock_market",
-        "in_simple_words": "This is good news for medicine & pharma — sentiment turned more positive. Nifty Pharma surged 38.5% in 2026, led by Laurus Labs, Divi’s Laboratories and Gland Pharma. Gains were supported by resilient domestic demand, improving US generics profitability and opportunities fr",
-        "means_for_you": [
-          "Keep an eye on Sun Pharma, Cipla, Dr Reddy's, Nifty Pharma — sentiment here is currently supportive."
-        ],
-        "why_matters": "Pharma is largely export-driven (US generics), so it reacts sharply to USFDA plant approvals or warning letters — usually stock-specific, not index-wide.",
-        "watch": "Sun Pharma, Cipla, Dr Reddy's, Nifty Pharma"
       }
     ],
     "FMCG": [
@@ -4218,33 +4268,6 @@
         ],
         "why_matters": "Rate-sensitive sector — project financing costs move directly with RBI policy and bond yields.",
         "watch": "Realty Index, DLF, cement and construction names"
-      },
-      {
-        "id": "b308604a16",
-        "title": "Stocks to watch tomorrow Monday, 28 December: Why RailTel, Data Patterns, SpiceJet, CIAN Agro, other shares are in focus",
-        "summary": "Stocks to watch tomorrow Monday, 28 December: CIAN Agro, Bharat Forge, BEML, Data Patterns and SpiceJet will be in focus when the market opens on Monday. RailTel, PG Electroplast and JK Cement will also be on investors’ radar after their weekend announcements",
-        "link": "https://www.livemint.com/market/stock-market-news/stocks-to-watch-tomorrow-monday-28-december-why-railtel-data-patterns-spicejet-cian-agro-other-stocks-in-focus-11798358411642.html",
-        "source": "LiveMint Markets",
-        "sources": [
-          {
-            "name": "LiveMint Markets",
-            "url": "https://www.livemint.com/market/stock-market-news/stocks-to-watch-tomorrow-monday-28-december-why-railtel-data-patterns-spicejet-cian-agro-other-stocks-in-focus-11798358411642.html"
-          }
-        ],
-        "published": "Sun, 27 Dec 2026 14:05:44 +0530",
-        "sector": "Real Estate/Housing",
-        "sentiment": {
-          "label": "Neutral",
-          "score": 0
-        },
-        "is_ai_related": false,
-        "page": "stock_market",
-        "in_simple_words": "Not a big mover either way for real estate/housing right now. Stocks to watch tomorrow Monday, 28 December: CIAN Agro, Bharat Forge, BEML, Data Patterns and SpiceJet will be in focus when the market opens on Monday. RailTel, PG Electroplast and JK Cement will al",
-        "means_for_you": [
-          "Keep an eye on Realty Index, DLF, cement and construction names — sentiment here is currently supportive."
-        ],
-        "why_matters": "Rate-sensitive sector — project financing costs move directly with RBI policy and bond yields.",
-        "watch": "Realty Index, DLF, cement and construction names"
       }
     ],
     "Metals & Mining": [
@@ -4274,35 +4297,6 @@
         ],
         "why_matters": "Metals move with global commodity cycles and China demand more than domestic headlines.",
         "watch": "Tata Steel, JSW Steel, Hindalco, Nifty Metal"
-      }
-    ],
-    "PSU & Government": [
-      {
-        "id": "31c1bb9246",
-        "title": "Budget 2027-28: CII Pushes For Faster Tax Dispute Resolution, Simplified TDS Rates",
-        "summary": "CII seeks faster resolution of major tax disputes, proposing a 12-month deadline for the largest pending appeals.",
-        "link": "https://www.ndtvprofit.com/business/budget-2027-28-cii-pushes-for-faster-tax-dispute-resolution-simplified-tds-rates-12517578#publisher=newsstand",
-        "source": "NDTV Profit Markets",
-        "sources": [
-          {
-            "name": "NDTV Profit Markets",
-            "url": "https://www.ndtvprofit.com/business/budget-2027-28-cii-pushes-for-faster-tax-dispute-resolution-simplified-tds-rates-12517578#publisher=newsstand"
-          }
-        ],
-        "published": "Sun, 27 Dec 2026 15:09:02 +0530",
-        "sector": "PSU & Government",
-        "sentiment": {
-          "label": "Neutral",
-          "score": 0
-        },
-        "is_ai_related": false,
-        "page": "stock_market",
-        "in_simple_words": "Not a big mover either way for psu & government right now. CII seeks faster resolution of major tax disputes, proposing a 12-month deadline for the largest pending appeals.",
-        "means_for_you": [
-          "Keep an eye on PSU Bank Index, disinvestment-linked names — sentiment here is currently supportive."
-        ],
-        "why_matters": "PSU stocks react to government policy, budget allocations, and disinvestment news more than quarterly earnings alone.",
-        "watch": "PSU Bank Index, disinvestment-linked names"
       }
     ]
   },
@@ -4362,46 +4356,18 @@
       "watch": "Reliance Industries, ONGC, oil marketing companies"
     },
     {
-      "id": "21f5e95a2c",
-      "title": "FPIs turn cautious after record November buying; what will drive 2027 flows as Nifty falls 3.2% in 2026?",
-      "summary": "Foreign investors turned cautious in December after record November buying. US rate concerns, a strong dollar and elevated oil prices weighed on sentiment, while analysts see potential for inflows in 2027, depending partly on global rates and AI investment trends.",
-      "link": "https://www.livemint.com/market/stock-market-news/fpis-turn-cautious-after-record-november-buying-what-will-drive-2027-flows-as-nifty-falls-3-2-in-2026-11798352460156.html",
+      "id": "837f0b611a",
+      "title": "Anthropic spooked Indian IT's investors. Now it and OpenAI are part of the fix as AI eats into core business",
+      "summary": "Anthropic's AI tools rattled Indian IT investors in 2026. Now, OpenAI and Anthropic partnerships are helping the $315-billion industry navigate disruption and find new growth.",
+      "link": "https://www.livemint.com/market/anthropic-spooked-indian-its-investors-now-it-and-openai-are-part-of-the-fix-as-ai-eats-into-core-business-11798375099915.html",
       "source": "LiveMint Markets",
       "sources": [
         {
           "name": "LiveMint Markets",
-          "url": "https://www.livemint.com/market/stock-market-news/fpis-turn-cautious-after-record-november-buying-what-will-drive-2027-flows-as-nifty-falls-3-2-in-2026-11798352460156.html"
+          "url": "https://www.livemint.com/market/anthropic-spooked-indian-its-investors-now-it-and-openai-are-part-of-the-fix-as-ai-eats-into-core-business-11798375099915.html"
         }
       ],
-      "published": "Sun, 27 Dec 2026 13:08:41 +0530",
-      "sector": "Global & Macro",
-      "sentiment": {
-        "label": "Bearish",
-        "score": -1
-      },
-      "is_ai_related": true,
-      "page": "stock_market",
-      "in_simple_words": "This is a caution sign for global & macro — sentiment turned more negative. Foreign investors turned cautious in December after record November buying. US rate concerns, a strong dollar and elevated oil prices weighed on sentiment, while analysts see potential for inflows in",
-      "means_for_you": [
-        "Nifty 50, Sensex, USD-INR, India VIX may see near-term pressure.",
-        "Worth watching before adding fresh positions."
-      ],
-      "why_matters": "Macro-level news — US Fed decisions, FII/DII flows, rupee moves — usually sets the tone for the whole market rather than one sector.",
-      "watch": "Nifty 50, Sensex, USD-INR, India VIX"
-    },
-    {
-      "id": "a8c3e3b509",
-      "title": "US markets today: NVIDIA, Meta to Tesla — how Magnificent seven stocks performed in 2026 amid AI scrutiny",
-      "summary": "US markets today: Apple emerged as the group's best performer, gaining around 27.6% in 2026, followed by Amazon and Meta Platforms.",
-      "link": "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-meta-to-tesla-how-magnificent-seven-stocks-performed-in-2026-amid-ai-scrutiny-11798294896688.html",
-      "source": "LiveMint Markets",
-      "sources": [
-        {
-          "name": "LiveMint Markets",
-          "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-meta-to-tesla-how-magnificent-seven-stocks-performed-in-2026-amid-ai-scrutiny-11798294896688.html"
-        }
-      ],
-      "published": "Sun, 27 Dec 2026 10:17:13 +0530",
+      "published": "Sun, 27 Dec 2026 18:47:45 +0530",
       "sector": "General Markets",
       "sentiment": {
         "label": "Bullish",
@@ -4409,7 +4375,61 @@
       },
       "is_ai_related": true,
       "page": "stock_market",
-      "in_simple_words": "This is good news for general markets — sentiment turned more positive. US markets today: Apple emerged as the group's best performer, gaining around 27.6% in 2026, followed by Amazon and Meta Platforms.",
+      "in_simple_words": "This is good news for general markets — sentiment turned more positive. Anthropic's AI tools rattled Indian IT investors in 2026. Now, OpenAI and Anthropic partnerships are helping the $315-billion industry navigate disruption and find new growth.",
+      "means_for_you": [
+        "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
+      ],
+      "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
+      "watch": "Nifty 50, Sensex"
+    },
+    {
+      "id": "f81d12e813",
+      "title": "Satya Nadella Warns AI Agents Could Become Insider Risks For Companies: 'Keep An Emergency Brake’",
+      "summary": "Microsoft is advocating for a \"zero-trust\" approach to AI deployment.",
+      "link": "https://www.ndtvprofit.com/technology/satya-nadella-warns-ai-agents-could-become-insider-risks-for-companies-keep-an-emergency-brake-12518890#publisher=newsstand",
+      "source": "NDTV Profit Markets",
+      "sources": [
+        {
+          "name": "NDTV Profit Markets",
+          "url": "https://www.ndtvprofit.com/technology/satya-nadella-warns-ai-agents-could-become-insider-risks-for-companies-keep-an-emergency-brake-12518890#publisher=newsstand"
+        }
+      ],
+      "published": "Sun, 27 Dec 2026 22:45:17 +0530",
+      "sector": "General Markets",
+      "sentiment": {
+        "label": "Neutral",
+        "score": 0
+      },
+      "is_ai_related": true,
+      "page": "stock_market",
+      "in_simple_words": "Not a big mover either way for general markets right now. Microsoft is advocating for a \"zero-trust\" approach to AI deployment.",
+      "means_for_you": [
+        "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
+      ],
+      "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
+      "watch": "Nifty 50, Sensex"
+    },
+    {
+      "id": "1388db84e6",
+      "title": "What Good Is Tech If People Aren’t Better Off?’ Satya Nadella’s Five Lessons For The AI Era",
+      "summary": "Nadella's first lesson is to accelerate the transition from technological breakthroughs to real-world benefits.",
+      "link": "https://www.ndtvprofit.com/technology/what-good-is-tech-if-people-aren-t-better-off-satya-nadella-s-five-lessons-for-the-ai-era-12518844#publisher=newsstand",
+      "source": "NDTV Profit Markets",
+      "sources": [
+        {
+          "name": "NDTV Profit Markets",
+          "url": "https://www.ndtvprofit.com/technology/what-good-is-tech-if-people-aren-t-better-off-satya-nadella-s-five-lessons-for-the-ai-era-12518844#publisher=newsstand"
+        }
+      ],
+      "published": "Sun, 27 Dec 2026 22:12:03 +0530",
+      "sector": "General Markets",
+      "sentiment": {
+        "label": "Neutral",
+        "score": 0
+      },
+      "is_ai_related": true,
+      "page": "stock_market",
+      "in_simple_words": "Not a big mover either way for general markets right now. Nadella's first lesson is to accelerate the transition from technological breakthroughs to real-world benefits.",
       "means_for_you": [
         "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
       ],
@@ -4549,8 +4569,8 @@
       "headline": "D-Street's defence darlings! These 8 stocks rally up to 400% returns in 2026",
       "why": [
         "D-Street's defence darlings! These 8 stocks rally up to 400% returns in 2026",
-        "Nifty Pharma stocks on a high-dose rally! Laurus Labs, Gland Pharma and 6 others rally up to 163%; what’s next in 2027?",
-        "4 penny stocks plunge up to 71% in six months. Do you own any?"
+        "Not the US, Korea or Taiwan: Bulgaria's SOFIX surges 95% to become the world's best-performing stock index",
+        "IndusInd Bank shares jump 17% in 2026, set to end 2-year slump; what's driving recovery and how much upside ahead?"
       ],
       "numbers": "NIFTY -0.96%",
       "analysis": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
