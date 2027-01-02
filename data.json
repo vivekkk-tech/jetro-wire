@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2027-01-01T21:13:23.501379+00:00",
-  "edition_date": "Friday, January 01, 2027",
+  "generated_at_utc": "2027-01-02T02:31:25.115765+00:00",
+  "edition_date": "Saturday, January 02, 2027",
   "sector_performance": {
     "Banks & Money": {
       "pct": 0.29,
@@ -98,33 +98,6 @@
         ],
         "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
         "watch": "Nifty 50, Sensex"
-      },
-      {
-        "id": "462f4c57f7",
-        "title": "Syncom Formulations (India) shares jump 10% after two-day losing streak. What's driving the pharma stock higher?",
-        "summary": "Syncom Formulations shares rose nearly 10% in Friday trading, reaching  ₹31.68 and heading toward a break in a two-session losing streak. The company reported Q2FY27 revenue growth of 13.23% and net profit growth of 60.54%, alongside improved operating profit and margins.",
-        "link": "https://www.livemint.com/market/stock-market-news/syncom-formulations-india-shares-jump-10-after-two-day-losing-streak-whats-driving-the-pharma-stock-higher-11798794792806.html",
-        "source": "LiveMint Markets",
-        "sources": [
-          {
-            "name": "LiveMint Markets",
-            "url": "https://www.livemint.com/market/stock-market-news/syncom-formulations-india-shares-jump-10-after-two-day-losing-streak-whats-driving-the-pharma-stock-higher-11798794792806.html"
-          }
-        ],
-        "published": "Fri, 01 Jan 2027 15:14:47 +0530",
-        "sector": "Medicine & Pharma",
-        "sentiment": {
-          "label": "Bullish",
-          "score": 3
-        },
-        "is_ai_related": false,
-        "page": "stock_market",
-        "in_simple_words": "This is good news for medicine & pharma — sentiment turned more positive. Syncom Formulations shares rose nearly 10% in Friday trading, reaching  ₹31.68 and heading toward a break in a two-session losing streak. The company reported Q2FY27 revenue growth of 13.23% and net p",
-        "means_for_you": [
-          "Keep an eye on Sun Pharma, Cipla, Dr Reddy's, Nifty Pharma — sentiment here is currently supportive."
-        ],
-        "why_matters": "Pharma is largely export-driven (US generics), so it reacts sharply to USFDA plant approvals or warning letters — usually stock-specific, not index-wide.",
-        "watch": "Sun Pharma, Cipla, Dr Reddy's, Nifty Pharma"
       },
       {
         "id": "23e46d89f5",
@@ -374,6 +347,33 @@
         ],
         "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
         "watch": "Nifty 50, Sensex"
+      },
+      {
+        "id": "eef363dcca",
+        "title": "Iran War Live Updates: US-Israel Strike Iran, Trump Warns Of Retaliation Against Energy Infrastructure",
+        "summary": "US President Donald Trump warns Iran against targeting regional energy infrastructure as fresh military strikes raise fears of a wider Middle East conflict.",
+        "link": "https://www.ndtvprofit.com/world/iran-war-live-updates-us-strikes-iran-trump-warns-of-retaliation-against-energy-infrastructure-12540313#publisher=newsstand",
+        "source": "NDTV Profit Markets",
+        "sources": [
+          {
+            "name": "NDTV Profit Markets",
+            "url": "https://www.ndtvprofit.com/world/iran-war-live-updates-us-strikes-iran-trump-warns-of-retaliation-against-energy-infrastructure-12540313#publisher=newsstand"
+          }
+        ],
+        "published": "Sat, 02 Jan 2027 07:02:36 +0530",
+        "sector": "Real Estate/Housing",
+        "sentiment": {
+          "label": "Bullish",
+          "score": 2
+        },
+        "is_ai_related": false,
+        "page": "stock_market",
+        "in_simple_words": "This is good news for real estate/housing — sentiment turned more positive. US President Donald Trump warns Iran against targeting regional energy infrastructure as fresh military strikes raise fears of a wider Middle East conflict.",
+        "means_for_you": [
+          "Keep an eye on Realty Index, DLF, cement and construction names — sentiment here is currently supportive."
+        ],
+        "why_matters": "Rate-sensitive sector — project financing costs move directly with RBI policy and bond yields.",
+        "watch": "Realty Index, DLF, cement and construction names"
       },
       {
         "id": "633b383b54",
@@ -730,58 +730,85 @@
         "watch": "HDFC Bank, ICICI Bank, SBI, Bank Nifty"
       },
       {
-        "id": "072b96c182",
-        "title": "December Auto Sales Updates: Hero MotoCorp Total Sales Up 19%, Tata Motors PV Dispatches Rise 20% YoY",
-        "summary": "December Auto Sales",
-        "link": "https://www.ndtvprofit.com/business/december-auto-sales-live-updates-mahindra-ather-hero-motocorp-bajaj-auto-tata-motors-toyota-eicher-motors-ashok-leyland-hyundai-12536809#publisher=newsstand",
+        "id": "c7a2900b0a",
+        "title": "Democrats Say They Will Try To Curb Trump's Escalation In Iran",
+        "summary": "US President Donald Trump warns Iran against targeting regional energy infrastructure as fresh military strikes raise fears of a wider Middle East conflict.",
+        "link": "https://www.ndtvprofit.com/world/iran-war-live-updates-us-strikes-iran-trump-warns-of-retaliation-against-energy-infrastructure-12540310#publisher=newsstand",
         "source": "NDTV Profit Markets",
         "sources": [
           {
             "name": "NDTV Profit Markets",
-            "url": "https://www.ndtvprofit.com/business/december-auto-sales-live-updates-mahindra-ather-hero-motocorp-bajaj-auto-tata-motors-toyota-eicher-motors-ashok-leyland-hyundai-12536809#publisher=newsstand"
+            "url": "https://www.ndtvprofit.com/world/iran-war-live-updates-us-strikes-iran-trump-warns-of-retaliation-against-energy-infrastructure-12540310#publisher=newsstand"
           }
         ],
-        "published": "Fri, 01 Jan 2027 23:04:10 +0530",
-        "sector": "Cars & Vehicles",
+        "published": "Sat, 02 Jan 2027 06:51:56 +0530",
+        "sector": "Real Estate/Housing",
         "sentiment": {
           "label": "Bullish",
           "score": 1
         },
         "is_ai_related": false,
         "page": "stock_market",
-        "in_simple_words": "This is good news for cars & vehicles — sentiment turned more positive. December Auto Sales",
+        "in_simple_words": "This is good news for real estate/housing — sentiment turned more positive. US President Donald Trump warns Iran against targeting regional energy infrastructure as fresh military strikes raise fears of a wider Middle East conflict.",
         "means_for_you": [
-          "Keep an eye on Maruti Suzuki, Tata Motors, M&M, Bajaj Auto — sentiment here is currently supportive."
+          "Keep an eye on Realty Index, DLF, cement and construction names — sentiment here is currently supportive."
         ],
-        "why_matters": "Auto sales are a live read on consumer demand — rural monsoon strength, urban spend, and financing costs all show up here first.",
-        "watch": "Maruti Suzuki, Tata Motors, M&M, Bajaj Auto"
+        "why_matters": "Rate-sensitive sector — project financing costs move directly with RBI policy and bond yields.",
+        "watch": "Realty Index, DLF, cement and construction names"
       },
       {
-        "id": "2d344c6416",
-        "title": "Union Bank Of India Officials Arrested In Rs 1-Crore Bribery Case: What CBI Raid Found",
-        "summary": "CBI recovers Rs 10 lakh in coordinated trap operation across Chandigarh, Zirakpur and Panchkula; three bank officials arrested over alleged demand to close vigilance case.",
-        "link": "https://www.ndtvprofit.com/business/union-bank-of-india-officials-arrested-in-rs-1-crore-bribery-case-what-cbi-raid-found-12539693#publisher=newsstand",
+        "id": "8f0353aa12",
+        "title": "King Box Office Collection Day 9: SRK's Film Sees 42% Jump. Will It Get Weekend Boost? Check Earnings",
+        "summary": "King released on December 24.",
+        "link": "https://www.ndtvprofit.com/entertainment/king-box-office-collection-day-9-srks-film-sees-42-jump-will-it-get-weekend-boost-check-earnings-12540298#publisher=newsstand",
         "source": "NDTV Profit Markets",
         "sources": [
           {
             "name": "NDTV Profit Markets",
-            "url": "https://www.ndtvprofit.com/business/union-bank-of-india-officials-arrested-in-rs-1-crore-bribery-case-what-cbi-raid-found-12539693#publisher=newsstand"
+            "url": "https://www.ndtvprofit.com/entertainment/king-box-office-collection-day-9-srks-film-sees-42-jump-will-it-get-weekend-boost-check-earnings-12540298#publisher=newsstand"
           }
         ],
-        "published": "Fri, 01 Jan 2027 22:49:47 +0530",
-        "sector": "Banks & Money",
+        "published": "Sat, 02 Jan 2027 06:40:15 +0530",
+        "sector": "General Markets",
         "sentiment": {
           "label": "Bullish",
           "score": 1
         },
         "is_ai_related": false,
         "page": "stock_market",
-        "in_simple_words": "This is good news for banks & money — sentiment turned more positive. CBI recovers Rs 10 lakh in coordinated trap operation across Chandigarh, Zirakpur and Panchkula; three bank officials arrested over alleged demand to close vigilance case.",
+        "in_simple_words": "This is good news for general markets — sentiment turned more positive. King released on December 24.",
         "means_for_you": [
-          "Keep an eye on HDFC Bank, ICICI Bank, SBI, Bank Nifty — sentiment here is currently supportive."
+          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
         ],
-        "why_matters": "Banking is the single heaviest-weighted group in Nifty 50 and Sensex, so it tends to move the index before the index moves it. RBI repo-rate and NPA commentary especially affects NBFCs and housing finance names.",
-        "watch": "HDFC Bank, ICICI Bank, SBI, Bank Nifty"
+        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
+        "watch": "Nifty 50, Sensex"
+      },
+      {
+        "id": "a1ad972e9b",
+        "title": "US, Israel Launch Fresh Strikes Against Iran",
+        "summary": "Iranian state media reported explosions in many places across the country, including in Tehran.",
+        "link": "https://www.ndtvprofit.com/world/us-israel-launch-fresh-strikes-against-iran-explosions-heard-around-the-country-12540174#publisher=newsstand",
+        "source": "NDTV Profit Markets",
+        "sources": [
+          {
+            "name": "NDTV Profit Markets",
+            "url": "https://www.ndtvprofit.com/world/us-israel-launch-fresh-strikes-against-iran-explosions-heard-around-the-country-12540174#publisher=newsstand"
+          }
+        ],
+        "published": "Sat, 02 Jan 2027 05:21:07 +0530",
+        "sector": "General Markets",
+        "sentiment": {
+          "label": "Bullish",
+          "score": 1
+        },
+        "is_ai_related": false,
+        "page": "stock_market",
+        "in_simple_words": "This is good news for general markets — sentiment turned more positive. Iranian state media reported explosions in many places across the country, including in Tehran.",
+        "means_for_you": [
+          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
+        ],
+        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
+        "watch": "Nifty 50, Sensex"
       },
       {
         "id": "0619672f60",
@@ -1243,6 +1270,60 @@
         "watch": "Realty Index, DLF, cement and construction names"
       },
       {
+        "id": "04dbe5c435",
+        "title": "The Iran war reignites. Markets face a rocky start to 2027.",
+        "summary": "Investors had already begun pricing in the possibility of renewed hostilities on Thursday.",
+        "link": "https://www.livemint.com/market/stock-market-news/the-iran-war-reignites-markets-face-a-rocky-start-to-2027-11798855097578.html",
+        "source": "LiveMint Markets",
+        "sources": [
+          {
+            "name": "LiveMint Markets",
+            "url": "https://www.livemint.com/market/stock-market-news/the-iran-war-reignites-markets-face-a-rocky-start-to-2027-11798855097578.html"
+          }
+        ],
+        "published": "Sat, 02 Jan 2027 07:30:44 +0530",
+        "sector": "General Markets",
+        "sentiment": {
+          "label": "Neutral",
+          "score": 0
+        },
+        "is_ai_related": false,
+        "page": "stock_market",
+        "in_simple_words": "Not a big mover either way for general markets right now. Investors had already begun pricing in the possibility of renewed hostilities on Thursday.",
+        "means_for_you": [
+          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
+        ],
+        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
+        "watch": "Nifty 50, Sensex"
+      },
+      {
+        "id": "c7fd256d1f",
+        "title": "Five defence stocks to watch ahead of Budget 2027",
+        "summary": "Last year, defence stocks fell across the board as the Budget delivered a smaller-than-expected increase in spending, offered no fresh procurement announcements and raised taxes on futures and options trading. What will this year bring?",
+        "link": "https://www.livemint.com/market/stock-market-news/defence-stocks-india-defence-stocks-budget-2027-11798806985236.html",
+        "source": "LiveMint Markets",
+        "sources": [
+          {
+            "name": "LiveMint Markets",
+            "url": "https://www.livemint.com/market/stock-market-news/defence-stocks-india-defence-stocks-budget-2027-11798806985236.html"
+          }
+        ],
+        "published": "Sat, 02 Jan 2027 07:00:03 +0530",
+        "sector": "Real Estate/Housing",
+        "sentiment": {
+          "label": "Neutral",
+          "score": 0
+        },
+        "is_ai_related": false,
+        "page": "stock_market",
+        "in_simple_words": "Not a big mover either way for real estate/housing right now. Last year, defence stocks fell across the board as the Budget delivered a smaller-than-expected increase in spending, offered no fresh procurement announcements and raised taxes on futures and options",
+        "means_for_you": [
+          "Keep an eye on Realty Index, DLF, cement and construction names — sentiment here is currently supportive."
+        ],
+        "why_matters": "Rate-sensitive sector — project financing costs move directly with RBI policy and bond yields.",
+        "watch": "Realty Index, DLF, cement and construction names"
+      },
+      {
         "id": "71983d5949",
         "title": "Petronet LNG invokes force majeure: Qatar supply uncertainty raises concerns over India's gas imports",
         "summary": "The development raises fresh concerns over India's natural gas supply outlook as the disruption of shipping through the Strait of Hormuz and damage to Qatar's LNG production infrastructure continue to affect cargo movements from the Gulf.",
@@ -1297,18 +1378,18 @@
         "watch": "Nifty 50, Sensex, USD-INR, India VIX"
       },
       {
-        "id": "f70a0fde6f",
-        "title": "Waaree Energies vs Acme Solar vs Vikram Solar: Best solar stock to buy? Govt notifies PM Surya Sarovar Yojana (PM-SSY)",
-        "summary": "Waaree Energies vs Acme Solar vs Vikram Solar: Experts believe solar stocks are expected to benefit after the rollout of PM Surya Sarovar Yojana by the GoI",
-        "link": "https://www.livemint.com/market/stock-market-news/waaree-energies-vs-acme-solar-vs-vikram-solar-best-solar-stock-to-buy-govt-notifies-pm-surya-sarovar-yojana-pmssy-11798791874743.html",
-        "source": "LiveMint Markets",
+        "id": "14104bdb51",
+        "title": "Ramayana Box Office Collection: How Malayalam, Tamil, Telugu And Kannada Versions Contributed To Film's Success",
+        "summary": "Ramayana released on November 5.",
+        "link": "https://www.ndtvprofit.com/entertainment/ramayana-box-office-collection-how-malayalam-tamil-telugu-and-kannada-versions-contributed-to-films-success-12540325#publisher=newsstand",
+        "source": "NDTV Profit Markets",
         "sources": [
           {
-            "name": "LiveMint Markets",
-            "url": "https://www.livemint.com/market/stock-market-news/waaree-energies-vs-acme-solar-vs-vikram-solar-best-solar-stock-to-buy-govt-notifies-pm-surya-sarovar-yojana-pmssy-11798791874743.html"
+            "name": "NDTV Profit Markets",
+            "url": "https://www.ndtvprofit.com/entertainment/ramayana-box-office-collection-how-malayalam-tamil-telugu-and-kannada-versions-contributed-to-films-success-12540325#publisher=newsstand"
           }
         ],
-        "published": "Fri, 01 Jan 2027 15:22:44 +0530",
+        "published": "Sat, 02 Jan 2027 06:56:19 +0530",
         "sector": "General Markets",
         "sentiment": {
           "label": "Neutral",
@@ -1316,7 +1397,61 @@
         },
         "is_ai_related": false,
         "page": "stock_market",
-        "in_simple_words": "Not a big mover either way for general markets right now. Waaree Energies vs Acme Solar vs Vikram Solar: Experts believe solar stocks are expected to benefit after the rollout of PM Surya Sarovar Yojana by the GoI",
+        "in_simple_words": "Not a big mover either way for general markets right now. Ramayana released on November 5.",
+        "means_for_you": [
+          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
+        ],
+        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
+        "watch": "Nifty 50, Sensex"
+      },
+      {
+        "id": "a1ebef2ec9",
+        "title": "Trump Threatens To 'Obliterate' Iran's Energy Infrastructure After Fresh Strikes",
+        "summary": "Donald Trump file image.",
+        "link": "https://www.ndtvprofit.com/world/trump-threatens-to-obliterate-irans-energy-infrastructure-if-regional-supplies-are-hit-12540283#publisher=newsstand",
+        "source": "NDTV Profit Markets",
+        "sources": [
+          {
+            "name": "NDTV Profit Markets",
+            "url": "https://www.ndtvprofit.com/world/trump-threatens-to-obliterate-irans-energy-infrastructure-if-regional-supplies-are-hit-12540283#publisher=newsstand"
+          }
+        ],
+        "published": "Sat, 02 Jan 2027 06:53:42 +0530",
+        "sector": "Real Estate/Housing",
+        "sentiment": {
+          "label": "Neutral",
+          "score": 0
+        },
+        "is_ai_related": false,
+        "page": "stock_market",
+        "in_simple_words": "Not a big mover either way for real estate/housing right now. Donald Trump file image.",
+        "means_for_you": [
+          "Keep an eye on Realty Index, DLF, cement and construction names — sentiment here is currently supportive."
+        ],
+        "why_matters": "Rate-sensitive sector — project financing costs move directly with RBI policy and bond yields.",
+        "watch": "Realty Index, DLF, cement and construction names"
+      },
+      {
+        "id": "3165da25f8",
+        "title": "Blasts Heard In Dubai After US, Israel Launch Fresh Strikes On Iran",
+        "summary": "Dubai is on alert",
+        "link": "https://www.ndtvprofit.com/business/uae-attacked-blasts-heard-in-dubai-after-us-israel-launch-fresh-strikes-on-iran-12540273#publisher=newsstand",
+        "source": "NDTV Profit Markets",
+        "sources": [
+          {
+            "name": "NDTV Profit Markets",
+            "url": "https://www.ndtvprofit.com/business/uae-attacked-blasts-heard-in-dubai-after-us-israel-launch-fresh-strikes-on-iran-12540273#publisher=newsstand"
+          }
+        ],
+        "published": "Sat, 02 Jan 2027 06:23:34 +0530",
+        "sector": "General Markets",
+        "sentiment": {
+          "label": "Neutral",
+          "score": 0
+        },
+        "is_ai_related": false,
+        "page": "stock_market",
+        "in_simple_words": "Not a big mover either way for general markets right now. Dubai is on alert",
         "means_for_you": [
           "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
         ],
@@ -1349,6 +1484,33 @@
         ],
         "why_matters": "Rate-sensitive sector — project financing costs move directly with RBI policy and bond yields.",
         "watch": "Realty Index, DLF, cement and construction names"
+      },
+      {
+        "id": "7bcbf08942",
+        "title": "Rs 1,498 Crore Invested Without Disclosures: How FPI QSF Closed SEBI Case For Rs 27.62 Lakh",
+        "summary": "Sebi alleged delayed portfolio segregation reporting and investments worth Rs 1,497.78 crore without beneficial ownership disclosures; QSF settled the case without admitting or denying the allegations.",
+        "link": "https://www.ndtvprofit.com/markets/rs-1-498-crore-invested-without-disclosures-how-fpi-qsf-closed-sebi-case-for-rs-27-62-lakh-12539859#publisher=newsstand",
+        "source": "NDTV Profit Markets",
+        "sources": [
+          {
+            "name": "NDTV Profit Markets",
+            "url": "https://www.ndtvprofit.com/markets/rs-1-498-crore-invested-without-disclosures-how-fpi-qsf-closed-sebi-case-for-rs-27-62-lakh-12539859#publisher=newsstand"
+          }
+        ],
+        "published": "Fri, 01 Jan 2027 23:38:44 +0530",
+        "sector": "General Markets",
+        "sentiment": {
+          "label": "Neutral",
+          "score": 0
+        },
+        "is_ai_related": false,
+        "page": "stock_market",
+        "in_simple_words": "Not a big mover either way for general markets right now. Sebi alleged delayed portfolio segregation reporting and investments worth Rs 1,497.78 crore without beneficial ownership disclosures; QSF settled the case without admitting or denying the allegations",
+        "means_for_you": [
+          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
+        ],
+        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
+        "watch": "Nifty 50, Sensex"
       },
       {
         "id": "79f37e1d0f",
@@ -1484,198 +1646,9 @@
         ],
         "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
         "watch": "Nifty 50, Sensex"
-      },
-      {
-        "id": "af9965963b",
-        "title": "DA Hike: Assam Govt Raises Dearness Allowance To 63%, Arrears From July 2026",
-        "summary": "The revised rate will be paid along with the January 2027 salary and pension in February.",
-        "link": "https://www.ndtvprofit.com/personal-finance/da-hike-assam-govt-raises-dearness-allowance-to-63-arrears-from-july-2026-12539829#publisher=newsstand",
-        "source": "NDTV Profit Markets",
-        "sources": [
-          {
-            "name": "NDTV Profit Markets",
-            "url": "https://www.ndtvprofit.com/personal-finance/da-hike-assam-govt-raises-dearness-allowance-to-63-arrears-from-july-2026-12539829#publisher=newsstand"
-          }
-        ],
-        "published": "Fri, 01 Jan 2027 23:23:02 +0530",
-        "sector": "General Markets",
-        "sentiment": {
-          "label": "Neutral",
-          "score": 0
-        },
-        "is_ai_related": false,
-        "page": "stock_market",
-        "in_simple_words": "Not a big mover either way for general markets right now. The revised rate will be paid along with the January 2027 salary and pension in February.",
-        "means_for_you": [
-          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
-        ],
-        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
-        "watch": "Nifty 50, Sensex"
-      },
-      {
-        "id": "a78d622b5c",
-        "title": "Budget 2027 Expectations Updates: What Taxpayers, Investors And Industry Want From FM Nirmala Sitharaman",
-        "summary": "Follow this space for the latest developments, reactions and updates ahead of the Union Budget 2027.",
-        "link": "https://www.ndtvprofit.com/business/budget-2027-expectations-live-updates-what-taxpayers-investors-and-industry-want-from-finance-minister-nirmala-sitharaman-12536893#publisher=newsstand",
-        "source": "NDTV Profit Markets",
-        "sources": [
-          {
-            "name": "NDTV Profit Markets",
-            "url": "https://www.ndtvprofit.com/business/budget-2027-expectations-live-updates-what-taxpayers-investors-and-industry-want-from-finance-minister-nirmala-sitharaman-12536893#publisher=newsstand"
-          }
-        ],
-        "published": "Fri, 01 Jan 2027 23:03:27 +0530",
-        "sector": "PSU & Government",
-        "sentiment": {
-          "label": "Neutral",
-          "score": 0
-        },
-        "is_ai_related": false,
-        "page": "stock_market",
-        "in_simple_words": "Not a big mover either way for psu & government right now. Follow this space for the latest developments, reactions and updates ahead of the Union Budget 2027.",
-        "means_for_you": [
-          "Keep an eye on PSU Bank Index, disinvestment-linked names — sentiment here is currently supportive."
-        ],
-        "why_matters": "PSU stocks react to government policy, budget allocations, and disinvestment news more than quarterly earnings alone.",
-        "watch": "PSU Bank Index, disinvestment-linked names"
-      },
-      {
-        "id": "8066584c4e",
-        "title": "Vaishno Devi Footfall Hits 14-Year High Of 96.6 Lakh In 2026, Sharpest Surge Since 2012",
-        "summary": "Mata Vaishno Devi shrine",
-        "link": "https://www.ndtvprofit.com/india/vaishno-devi-footfall-hits-14-year-high-of-96-6-lakh-in-2026-sharpest-surge-since-2012-12539767#publisher=newsstand",
-        "source": "NDTV Profit Markets",
-        "sources": [
-          {
-            "name": "NDTV Profit Markets",
-            "url": "https://www.ndtvprofit.com/india/vaishno-devi-footfall-hits-14-year-high-of-96-6-lakh-in-2026-sharpest-surge-since-2012-12539767#publisher=newsstand"
-          }
-        ],
-        "published": "Fri, 01 Jan 2027 23:03:06 +0530",
-        "sector": "General Markets",
-        "sentiment": {
-          "label": "Neutral",
-          "score": 0
-        },
-        "is_ai_related": false,
-        "page": "stock_market",
-        "in_simple_words": "Not a big mover either way for general markets right now. Mata Vaishno Devi shrine",
-        "means_for_you": [
-          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
-        ],
-        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
-        "watch": "Nifty 50, Sensex"
-      },
-      {
-        "id": "ccb8a9ab5d",
-        "title": "YES Bank To Seek Shareholder Nod On Jan 23 For SMBC Board Control: What's On EGM Agenda?",
-        "summary": "YES Bank seeks shareholder approval for SMBC's proposed board control and capital infusion.",
-        "link": "https://www.ndtvprofit.com/business/yes-bank-egm-on-jan-23-shareholders-to-vote-on-smbc-majority-board-control-and-rs-53-180-crore-capital-boost-12539771#publisher=newsstand",
-        "source": "NDTV Profit Markets",
-        "sources": [
-          {
-            "name": "NDTV Profit Markets",
-            "url": "https://www.ndtvprofit.com/business/yes-bank-egm-on-jan-23-shareholders-to-vote-on-smbc-majority-board-control-and-rs-53-180-crore-capital-boost-12539771#publisher=newsstand"
-          }
-        ],
-        "published": "Fri, 01 Jan 2027 22:55:59 +0530",
-        "sector": "Banks & Money",
-        "sentiment": {
-          "label": "Neutral",
-          "score": 0
-        },
-        "is_ai_related": false,
-        "page": "stock_market",
-        "in_simple_words": "Not a big mover either way for banks & money right now. YES Bank seeks shareholder approval for SMBC's proposed board control and capital infusion.",
-        "means_for_you": [
-          "Keep an eye on HDFC Bank, ICICI Bank, SBI, Bank Nifty — sentiment here is currently supportive."
-        ],
-        "why_matters": "Banking is the single heaviest-weighted group in Nifty 50 and Sensex, so it tends to move the index before the index moves it. RBI repo-rate and NPA commentary especially affects NBFCs and housing finance names.",
-        "watch": "HDFC Bank, ICICI Bank, SBI, Bank Nifty"
-      },
-      {
-        "id": "3deea88e2f",
-        "title": "'Do You Love Me Like A Dog': Netizens React To Alia's Bhow Bhow Chiki Laka' Song From Love & War",
-        "summary": "The film marks another collaboration between Bhansali and Alia after Gangubai Kathiawadi.",
-        "link": "https://www.ndtvprofit.com/entertainment/alia-bhatt-vicky-kaushal-love-and-war-song-do-you-love-me-like-a-dog-bhow-bhow-chiki-laka-video-12539733#publisher=newsstand",
-        "source": "NDTV Profit Markets",
-        "sources": [
-          {
-            "name": "NDTV Profit Markets",
-            "url": "https://www.ndtvprofit.com/entertainment/alia-bhatt-vicky-kaushal-love-and-war-song-do-you-love-me-like-a-dog-bhow-bhow-chiki-laka-video-12539733#publisher=newsstand"
-          }
-        ],
-        "published": "Fri, 01 Jan 2027 22:48:23 +0530",
-        "sector": "General Markets",
-        "sentiment": {
-          "label": "Neutral",
-          "score": 0
-        },
-        "is_ai_related": false,
-        "page": "stock_market",
-        "in_simple_words": "Not a big mover either way for general markets right now. The film marks another collaboration between Bhansali and Alia after Gangubai Kathiawadi.",
-        "means_for_you": [
-          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
-        ],
-        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
-        "watch": "Nifty 50, Sensex"
       }
     ],
     "startups": [
-      {
-        "id": "2d017902d7",
-        "title": "Before agents act, build the guardrails: Lessons from Hexalog and Xane AI",
-        "summary": "At DevSparks Delhi, leaders from Hexalog and Xane AI explained how data, rules, and human checkpoints decide whether autonomous systems can be trusted with real-world consequences.",
-        "link": "https://yourstory.com/2026/12/agents-build-guardrails-lessons-hexalog-xane-ai",
-        "source": "YourStory",
-        "sources": [
-          {
-            "name": "YourStory",
-            "url": "https://yourstory.com/2026/12/agents-build-guardrails-lessons-hexalog-xane-ai"
-          }
-        ],
-        "published": "Wed, 30 Dec 2026 13:07:30 GMT",
-        "sector": "General Markets",
-        "sentiment": {
-          "label": "Neutral",
-          "score": 0
-        },
-        "is_ai_related": true,
-        "page": "startups",
-        "in_simple_words": "Not a big mover either way for general markets right now. At DevSparks Delhi, leaders from Hexalog and Xane AI explained how data, rules, and human checkpoints decide whether autonomous systems can be trusted with real-world consequences.",
-        "means_for_you": [
-          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
-        ],
-        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
-        "watch": "Nifty 50, Sensex"
-      },
-      {
-        "id": "8cc03c9d6d",
-        "title": "Small investments, big goals: How to make SIPs work for your financial future",
-        "summary": "From understanding compounding and rupee cost averaging to using SIP calculators and choosing mutual funds, here's how to turn regular investments into a long-term wealth-building strategy.\n\n\n\n\n\nAlthough large goals can often be reached without having to make large initial invest",
-        "link": "https://yourstory.com/2026/12/small-investments-big-goals-how-to-make-sips-work-for-your-financial-future",
-        "source": "YourStory",
-        "sources": [
-          {
-            "name": "YourStory",
-            "url": "https://yourstory.com/2026/12/small-investments-big-goals-how-to-make-sips-work-for-your-financial-future"
-          }
-        ],
-        "published": "Thu, 31 Dec 2026 09:50:37 GMT",
-        "sector": "Global & Macro",
-        "sentiment": {
-          "label": "Neutral",
-          "score": 0
-        },
-        "is_ai_related": false,
-        "page": "startups",
-        "in_simple_words": "Not a big mover either way for global & macro right now. From understanding compounding and rupee cost averaging to using SIP calculators and choosing mutual funds, here's how to turn regular investments into a long-term wealth-building strategy.\n\n\n\n\n\nAltho",
-        "means_for_you": [
-          "Keep an eye on Nifty 50, Sensex, USD-INR, India VIX — sentiment here is currently supportive."
-        ],
-        "why_matters": "Macro-level news — US Fed decisions, FII/DII flows, rupee moves — usually sets the tone for the whole market rather than one sector.",
-        "watch": "Nifty 50, Sensex, USD-INR, India VIX"
-      },
       {
         "id": "d9e6386bee",
         "title": "Why Zingbus skips over 300 bus services on New Year's Eve",
@@ -1704,107 +1677,26 @@
         "watch": "Nifty 50, Sensex"
       },
       {
-        "id": "938ce6a723",
-        "title": "Jio Payments Bank reports cyber incident involving vendor system; no material impact on company",
-        "summary": "Banks increasingly come under cyber attacks\n\nThe cyber incident was identified on December 19 and Jio Payments has undertaken all corrective measures\n\nJio Financial Services Ltd (JFSL) on Wednesday said its subsidiary Jio Payments Bank has reported a cyber incident involving one ",
-        "link": "https://yourstory.com/2026/12/jio-payments-bank-reports-cyber-incident-involving-vendor-system-no-material-impact-on-company",
+        "id": "2d017902d7",
+        "title": "Before agents act, build the guardrails: Lessons from Hexalog and Xane AI",
+        "summary": "At DevSparks Delhi, leaders from Hexalog and Xane AI explained how data, rules, and human checkpoints decide whether autonomous systems can be trusted with real-world consequences.",
+        "link": "https://yourstory.com/2026/12/agents-build-guardrails-lessons-hexalog-xane-ai",
         "source": "YourStory",
         "sources": [
           {
             "name": "YourStory",
-            "url": "https://yourstory.com/2026/12/jio-payments-bank-reports-cyber-incident-involving-vendor-system-no-material-impact-on-company"
+            "url": "https://yourstory.com/2026/12/agents-build-guardrails-lessons-hexalog-xane-ai"
           }
         ],
-        "published": "Wed, 30 Dec 2026 10:47:30 GMT",
-        "sector": "Banks & Money",
-        "sentiment": {
-          "label": "Neutral",
-          "score": 0
-        },
-        "is_ai_related": false,
-        "page": "startups",
-        "in_simple_words": "Not a big mover either way for banks & money right now. Banks increasingly come under cyber attacks\n\nThe cyber incident was identified on December 19 and Jio Payments has undertaken all corrective measures\n\nJio Financial Services Ltd (JFSL) on Wednesday sa",
-        "means_for_you": [
-          "Keep an eye on HDFC Bank, ICICI Bank, SBI, Bank Nifty — sentiment here is currently supportive."
-        ],
-        "why_matters": "Banking is the single heaviest-weighted group in Nifty 50 and Sensex, so it tends to move the index before the index moves it. RBI repo-rate and NPA commentary especially affects NBFCs and housing finance names.",
-        "watch": "HDFC Bank, ICICI Bank, SBI, Bank Nifty"
-      },
-      {
-        "id": "d5f52241ca",
-        "title": "Connection, community: How multi-city art exhibitions strengthen the creative economy",
-        "summary": "In this photo essay series, we feature highlights from IAF 2026 in Bengaluru, and artist insights.",
-        "link": "https://yourstory.com/2026/12/connection-community-art-exhibitions-creative-economy-photography",
-        "source": "YourStory",
-        "sources": [
-          {
-            "name": "YourStory",
-            "url": "https://yourstory.com/2026/12/connection-community-art-exhibitions-creative-economy-photography"
-          }
-        ],
-        "published": "Thu, 31 Dec 2026 07:05:23 GMT",
+        "published": "Wed, 30 Dec 2026 13:07:30 GMT",
         "sector": "General Markets",
         "sentiment": {
           "label": "Neutral",
           "score": 0
         },
-        "is_ai_related": false,
+        "is_ai_related": true,
         "page": "startups",
-        "in_simple_words": "Not a big mover either way for general markets right now. In this photo essay series, we feature highlights from IAF 2026 in Bengaluru, and artist insights.",
-        "means_for_you": [
-          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
-        ],
-        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
-        "watch": "Nifty 50, Sensex"
-      },
-      {
-        "id": "70c8f229e6",
-        "title": "Nexus Ventures, Qualcomm-backed MoveInSync files IPO papers",
-        "summary": "MoveInSync is in the corporate mobility space\nThe IPO of MoveInSync will be a combination of fresh issues of shares and offer for sale\n\nAI-driven workplace commute solutions provider MoveInSync Technology Solutions Ltd, backed by Nexus Ventures, BVP India Holdings and Qualcomm, h",
-        "link": "https://yourstory.com/2026/12/nexus-ventures-qualcomm-backed-moveinsync-files-ipo-papers",
-        "source": "YourStory",
-        "sources": [
-          {
-            "name": "YourStory",
-            "url": "https://yourstory.com/2026/12/nexus-ventures-qualcomm-backed-moveinsync-files-ipo-papers"
-          }
-        ],
-        "published": "Wed, 30 Dec 2026 10:47:15 GMT",
-        "sector": "General Markets",
-        "sentiment": {
-          "label": "Neutral",
-          "score": 0
-        },
-        "is_ai_related": false,
-        "page": "startups",
-        "in_simple_words": "Not a big mover either way for general markets right now. MoveInSync is in the corporate mobility space\nThe IPO of MoveInSync will be a combination of fresh issues of shares and offer for sale\n\nAI-driven workplace commute solutions provider MoveInSync Techno",
-        "means_for_you": [
-          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
-        ],
-        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
-        "watch": "Nifty 50, Sensex"
-      },
-      {
-        "id": "d9b9a7588d",
-        "title": "Quick commerce, food delivery platforms clock record orders as India rings in 2027",
-        "summary": "Consumers across the country ordered food, groceries and other essentials to celebrate the arrival of 2027.",
-        "link": "https://yourstory.com/2027/01/quick-commerce-food-delivery-platforms-clock-record-orders-as-india-rings-in-2027",
-        "source": "YourStory",
-        "sources": [
-          {
-            "name": "YourStory",
-            "url": "https://yourstory.com/2027/01/quick-commerce-food-delivery-platforms-clock-record-orders-as-india-rings-in-2027"
-          }
-        ],
-        "published": "Fri, 01 Jan 2027 11:13:44 GMT",
-        "sector": "General Markets",
-        "sentiment": {
-          "label": "Neutral",
-          "score": 0
-        },
-        "is_ai_related": false,
-        "page": "startups",
-        "in_simple_words": "Not a big mover either way for general markets right now. Consumers across the country ordered food, groceries and other essentials to celebrate the arrival of 2027.",
+        "in_simple_words": "Not a big mover either way for general markets right now. At DevSparks Delhi, leaders from Hexalog and Xane AI explained how data, rules, and human checkpoints decide whether autonomous systems can be trusted with real-world consequences.",
         "means_for_you": [
           "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
         ],
@@ -1839,33 +1731,6 @@
         "watch": "Nifty 50, Sensex"
       },
       {
-        "id": "e9140984d4",
-        "title": "Adani bets Rs 2.5 lakh cr on  nuclear power, commits $100B to AI data centres",
-        "summary": "The group plans to make five 'generational bets' to strengthen India's strategic capabilities, identifying energy, infrastructure and artificial intelligence as the new currency of national power.",
-        "link": "https://yourstory.com/2027/01/adani-bets-rs-25-lakh-cr-on--nuclear-power-commits-100b-to-ai-data-centres",
-        "source": "YourStory",
-        "sources": [
-          {
-            "name": "YourStory",
-            "url": "https://yourstory.com/2027/01/adani-bets-rs-25-lakh-cr-on--nuclear-power-commits-100b-to-ai-data-centres"
-          }
-        ],
-        "published": "Fri, 01 Jan 2027 09:27:22 GMT",
-        "sector": "Real Estate/Housing",
-        "sentiment": {
-          "label": "Neutral",
-          "score": 0
-        },
-        "is_ai_related": true,
-        "page": "startups",
-        "in_simple_words": "Not a big mover either way for real estate/housing right now. The group plans to make five 'generational bets' to strengthen India's strategic capabilities, identifying energy, infrastructure and artificial intelligence as the new currency of national power.",
-        "means_for_you": [
-          "Keep an eye on Realty Index, DLF, cement and construction names — sentiment here is currently supportive."
-        ],
-        "why_matters": "Rate-sensitive sector — project financing costs move directly with RBI policy and bond yields.",
-        "watch": "Realty Index, DLF, cement and construction names"
-      },
-      {
         "id": "1653dbf772",
         "title": "AI could upend cybersecurity; online world will never be the same again, says Ashwini Vaishnaw",
         "summary": "Electronics and Information Technology Minister Vaishnaw said increasingly powerful AI models were creating a new category of cyber threats that could expose weaknesses in existing security mechanisms, making it necessary to rethink the architecture of digital systems.",
@@ -1893,32 +1758,139 @@
         "watch": "Nifty 50, Sensex"
       },
       {
-        "id": "87cd957dd3",
-        "title": "Stock markets begin first trading session of 2027 on bearish note amid sharp rally in oil prices",
-        "summary": "The 30-share BSE Sensex declined 281.76 points to 81,967.43 during early trade. The 50-share NSE Nifty dropped 108.70 points to 25,201.20.",
-        "link": "https://yourstory.com/2027/01/stock-markets-begin-first-trading-session-of-2027-on-bearish-note",
+        "id": "d5f52241ca",
+        "title": "Connection, community: How multi-city art exhibitions strengthen the creative economy",
+        "summary": "In this photo essay series, we feature highlights from IAF 2026 in Bengaluru, and artist insights.",
+        "link": "https://yourstory.com/2026/12/connection-community-art-exhibitions-creative-economy-photography",
         "source": "YourStory",
         "sources": [
           {
             "name": "YourStory",
-            "url": "https://yourstory.com/2027/01/stock-markets-begin-first-trading-session-of-2027-on-bearish-note"
+            "url": "https://yourstory.com/2026/12/connection-community-art-exhibitions-creative-economy-photography"
           }
         ],
-        "published": "Fri, 01 Jan 2027 06:13:08 GMT",
-        "sector": "Global & Macro",
+        "published": "Thu, 31 Dec 2026 07:05:23 GMT",
+        "sector": "General Markets",
         "sentiment": {
-          "label": "Bearish",
-          "score": -2
+          "label": "Neutral",
+          "score": 0
         },
         "is_ai_related": false,
         "page": "startups",
-        "in_simple_words": "This is a caution sign for global & macro — sentiment turned more negative. The 30-share BSE Sensex declined 281.76 points to 81,967.43 during early trade. The 50-share NSE Nifty dropped 108.70 points to 25,201.20.",
+        "in_simple_words": "Not a big mover either way for general markets right now. In this photo essay series, we feature highlights from IAF 2026 in Bengaluru, and artist insights.",
         "means_for_you": [
-          "Nifty 50, Sensex, USD-INR, India VIX may see near-term pressure.",
-          "Worth watching before adding fresh positions."
+          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
+        ],
+        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
+        "watch": "Nifty 50, Sensex"
+      },
+      {
+        "id": "836cb0567a",
+        "title": "How KNMA’s art exhibitions plant new perspectives on the environment",
+        "summary": "In this photo essay series, we feature highlights from two exhibitions at Kiran Nadar Museum of Art in New Delhi.",
+        "link": "https://yourstory.com/2026/12/art-exhibition-kiran-nadar-museum-creativity-environment-photography",
+        "source": "YourStory",
+        "sources": [
+          {
+            "name": "YourStory",
+            "url": "https://yourstory.com/2026/12/art-exhibition-kiran-nadar-museum-creativity-environment-photography"
+          }
+        ],
+        "published": "Sat, 02 Jan 2027 02:00:00 GMT",
+        "sector": "General Markets",
+        "sentiment": {
+          "label": "Neutral",
+          "score": 0
+        },
+        "is_ai_related": false,
+        "page": "startups",
+        "in_simple_words": "Not a big mover either way for general markets right now. In this photo essay series, we feature highlights from two exhibitions at Kiran Nadar Museum of Art in New Delhi.",
+        "means_for_you": [
+          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
+        ],
+        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
+        "watch": "Nifty 50, Sensex"
+      },
+      {
+        "id": "d9b9a7588d",
+        "title": "Quick commerce, food delivery platforms clock record orders as India rings in 2027",
+        "summary": "Consumers across the country ordered food, groceries and other essentials to celebrate the arrival of 2027.",
+        "link": "https://yourstory.com/2027/01/quick-commerce-food-delivery-platforms-clock-record-orders-as-india-rings-in-2027",
+        "source": "YourStory",
+        "sources": [
+          {
+            "name": "YourStory",
+            "url": "https://yourstory.com/2027/01/quick-commerce-food-delivery-platforms-clock-record-orders-as-india-rings-in-2027"
+          }
+        ],
+        "published": "Fri, 01 Jan 2027 11:13:44 GMT",
+        "sector": "General Markets",
+        "sentiment": {
+          "label": "Neutral",
+          "score": 0
+        },
+        "is_ai_related": false,
+        "page": "startups",
+        "in_simple_words": "Not a big mover either way for general markets right now. Consumers across the country ordered food, groceries and other essentials to celebrate the arrival of 2027.",
+        "means_for_you": [
+          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
+        ],
+        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
+        "watch": "Nifty 50, Sensex"
+      },
+      {
+        "id": "8cc03c9d6d",
+        "title": "Small investments, big goals: How to make SIPs work for your financial future",
+        "summary": "From understanding compounding and rupee cost averaging to using SIP calculators and choosing mutual funds, here's how to turn regular investments into a long-term wealth-building strategy.\n\n\n\n\n\nAlthough large goals can often be reached without having to make large initial invest",
+        "link": "https://yourstory.com/2026/12/small-investments-big-goals-how-to-make-sips-work-for-your-financial-future",
+        "source": "YourStory",
+        "sources": [
+          {
+            "name": "YourStory",
+            "url": "https://yourstory.com/2026/12/small-investments-big-goals-how-to-make-sips-work-for-your-financial-future"
+          }
+        ],
+        "published": "Thu, 31 Dec 2026 09:50:37 GMT",
+        "sector": "Global & Macro",
+        "sentiment": {
+          "label": "Neutral",
+          "score": 0
+        },
+        "is_ai_related": false,
+        "page": "startups",
+        "in_simple_words": "Not a big mover either way for global & macro right now. From understanding compounding and rupee cost averaging to using SIP calculators and choosing mutual funds, here's how to turn regular investments into a long-term wealth-building strategy.\n\n\n\n\n\nAltho",
+        "means_for_you": [
+          "Keep an eye on Nifty 50, Sensex, USD-INR, India VIX — sentiment here is currently supportive."
         ],
         "why_matters": "Macro-level news — US Fed decisions, FII/DII flows, rupee moves — usually sets the tone for the whole market rather than one sector.",
         "watch": "Nifty 50, Sensex, USD-INR, India VIX"
+      },
+      {
+        "id": "938ce6a723",
+        "title": "Jio Payments Bank reports cyber incident involving vendor system; no material impact on company",
+        "summary": "Banks increasingly come under cyber attacks\n\nThe cyber incident was identified on December 19 and Jio Payments has undertaken all corrective measures\n\nJio Financial Services Ltd (JFSL) on Wednesday said its subsidiary Jio Payments Bank has reported a cyber incident involving one ",
+        "link": "https://yourstory.com/2026/12/jio-payments-bank-reports-cyber-incident-involving-vendor-system-no-material-impact-on-company",
+        "source": "YourStory",
+        "sources": [
+          {
+            "name": "YourStory",
+            "url": "https://yourstory.com/2026/12/jio-payments-bank-reports-cyber-incident-involving-vendor-system-no-material-impact-on-company"
+          }
+        ],
+        "published": "Wed, 30 Dec 2026 10:47:30 GMT",
+        "sector": "Banks & Money",
+        "sentiment": {
+          "label": "Neutral",
+          "score": 0
+        },
+        "is_ai_related": false,
+        "page": "startups",
+        "in_simple_words": "Not a big mover either way for banks & money right now. Banks increasingly come under cyber attacks\n\nThe cyber incident was identified on December 19 and Jio Payments has undertaken all corrective measures\n\nJio Financial Services Ltd (JFSL) on Wednesday sa",
+        "means_for_you": [
+          "Keep an eye on HDFC Bank, ICICI Bank, SBI, Bank Nifty — sentiment here is currently supportive."
+        ],
+        "why_matters": "Banking is the single heaviest-weighted group in Nifty 50 and Sensex, so it tends to move the index before the index moves it. RBI repo-rate and NPA commentary especially affects NBFCs and housing finance names.",
+        "watch": "HDFC Bank, ICICI Bank, SBI, Bank Nifty"
       },
       {
         "id": "3b78685e61",
@@ -1975,6 +1947,60 @@
         "watch": "Nifty 50, Sensex"
       },
       {
+        "id": "e9140984d4",
+        "title": "Adani bets Rs 2.5 lakh cr on  nuclear power, commits $100B to AI data centres",
+        "summary": "The group plans to make five 'generational bets' to strengthen India's strategic capabilities, identifying energy, infrastructure and artificial intelligence as the new currency of national power.",
+        "link": "https://yourstory.com/2027/01/adani-bets-rs-25-lakh-cr-on--nuclear-power-commits-100b-to-ai-data-centres",
+        "source": "YourStory",
+        "sources": [
+          {
+            "name": "YourStory",
+            "url": "https://yourstory.com/2027/01/adani-bets-rs-25-lakh-cr-on--nuclear-power-commits-100b-to-ai-data-centres"
+          }
+        ],
+        "published": "Fri, 01 Jan 2027 09:27:22 GMT",
+        "sector": "Real Estate/Housing",
+        "sentiment": {
+          "label": "Neutral",
+          "score": 0
+        },
+        "is_ai_related": true,
+        "page": "startups",
+        "in_simple_words": "Not a big mover either way for real estate/housing right now. The group plans to make five 'generational bets' to strengthen India's strategic capabilities, identifying energy, infrastructure and artificial intelligence as the new currency of national power.",
+        "means_for_you": [
+          "Keep an eye on Realty Index, DLF, cement and construction names — sentiment here is currently supportive."
+        ],
+        "why_matters": "Rate-sensitive sector — project financing costs move directly with RBI policy and bond yields.",
+        "watch": "Realty Index, DLF, cement and construction names"
+      },
+      {
+        "id": "3f2552a96a",
+        "title": "Japan’s SMBC to take control of YES Bank in $7.5B deal",
+        "summary": "The deal expected to strengthen ties between India and Japan\n\nThis transaction is expected to increase the pro forma net worth of Yes Bank to Rs 1.2 lakh crore from Rs 53.268 crore and positions it as fifth largest private sector bank\n\nIn the biggest-ever banking deal, Japanese f",
+        "link": "https://yourstory.com/2026/12/japans-smbc-to-become-yes-bank-promoter-by-acquiring-62-pc-stake-to-infuse-rs-53180-cr",
+        "source": "YourStory",
+        "sources": [
+          {
+            "name": "YourStory",
+            "url": "https://yourstory.com/2026/12/japans-smbc-to-become-yes-bank-promoter-by-acquiring-62-pc-stake-to-infuse-rs-53180-cr"
+          }
+        ],
+        "published": "Wed, 30 Dec 2026 11:30:06 GMT",
+        "sector": "Banks & Money",
+        "sentiment": {
+          "label": "Neutral",
+          "score": 0
+        },
+        "is_ai_related": false,
+        "page": "startups",
+        "in_simple_words": "Not a big mover either way for banks & money right now. The deal expected to strengthen ties between India and Japan\n\nThis transaction is expected to increase the pro forma net worth of Yes Bank to Rs 1.2 lakh crore from Rs 53.268 crore and positions it as",
+        "means_for_you": [
+          "Keep an eye on HDFC Bank, ICICI Bank, SBI, Bank Nifty — sentiment here is currently supportive."
+        ],
+        "why_matters": "Banking is the single heaviest-weighted group in Nifty 50 and Sensex, so it tends to move the index before the index moves it. RBI repo-rate and NPA commentary especially affects NBFCs and housing finance names.",
+        "watch": "HDFC Bank, ICICI Bank, SBI, Bank Nifty"
+      },
+      {
         "id": "0ae3f37e17",
         "title": "Flipkart retains Sriram Venkataraman as group CFO",
         "summary": "Walmart-owned Flipkart has reversed its earlier decision to part ways with Sriram Venkataraman, with the executive set to continue as the group's chief financial officer (CFO), according to a Moneycontrol report.\nThe development was communicated to employees through an internal e",
@@ -2002,18 +2028,18 @@
         "watch": "Nifty 50, Sensex"
       },
       {
-        "id": "3d567fca52",
-        "title": "Zoho hit by data breach, customer logins unaffected",
-        "summary": "Zoho has disclosed a customer data breach after two employee accounts were compromised. Customer login credentials and application data remain unaffected.",
-        "link": "https://yourstory.com/2026/12/zoho-customer-data-breach",
+        "id": "1fa3d99e54",
+        "title": "Snap to pay up to $500M in US child safety settlement",
+        "summary": "Snap Inc, the parent company of Snapchat, has agreed to pay up to $500 million to settle claims brought by US state authorities over allegations concerning the platform's impact on children and teenagers.\n\nUnder the agreement announced on December 30, the company will initially p",
+        "link": "https://yourstory.com/2026/12/snapchat-agrees-pay-up-to-500-million-us-child-safety-settlement",
         "source": "YourStory",
         "sources": [
           {
             "name": "YourStory",
-            "url": "https://yourstory.com/2026/12/zoho-customer-data-breach"
+            "url": "https://yourstory.com/2026/12/snapchat-agrees-pay-up-to-500-million-us-child-safety-settlement"
           }
         ],
-        "published": "Thu, 31 Dec 2026 04:00:18 GMT",
+        "published": "Thu, 31 Dec 2026 05:50:05 GMT",
         "sector": "General Markets",
         "sentiment": {
           "label": "Neutral",
@@ -2021,7 +2047,7 @@
         },
         "is_ai_related": false,
         "page": "startups",
-        "in_simple_words": "Not a big mover either way for general markets right now. Zoho has disclosed a customer data breach after two employee accounts were compromised. Customer login credentials and application data remain unaffected.",
+        "in_simple_words": "Not a big mover either way for general markets right now. Snap Inc, the parent company of Snapchat, has agreed to pay up to $500 million to settle claims brought by US state authorities over allegations concerning the platform's impact on children and teenag",
         "means_for_you": [
           "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
         ],
@@ -2520,15 +2546,15 @@
         "watch": "Nifty 50, Sensex"
       },
       {
-        "id": "3a8290ff00",
-        "title": "Elon Musk's $953.2 Billion Year-End Tally Nearly Matches Walmart's Market Cap-Here's What Drove The 31% Surge",
+        "id": "91227323e4",
+        "title": "Elon Musk's $953.2 Billion Year-End Net Worth Nearly Matches Walmart's Market Cap: What Drove The 31% Surge",
         "summary": "SpaceX's record-breaking IPO played a major role in Musk's wealth surge, taking his estimated fortune to $953.2 billion.",
-        "link": "https://www.ndtvprofit.com/world/elon-musk-s-953-2-billion-year-end-tally-nearly-matches-walmart-s-market-cap-here-s-what-drove-the-31-surge-12539833#publisher=newsstand",
+        "link": "https://www.ndtvprofit.com/markets/elon-musk-s-953-2-billion-year-end-tally-nearly-matches-walmart-s-market-cap-here-s-what-drove-the-31-surge-12539833#publisher=newsstand",
         "source": "NDTV Profit Markets",
         "sources": [
           {
             "name": "NDTV Profit Markets",
-            "url": "https://www.ndtvprofit.com/world/elon-musk-s-953-2-billion-year-end-tally-nearly-matches-walmart-s-market-cap-here-s-what-drove-the-31-surge-12539833#publisher=newsstand"
+            "url": "https://www.ndtvprofit.com/markets/elon-musk-s-953-2-billion-year-end-tally-nearly-matches-walmart-s-market-cap-here-s-what-drove-the-31-surge-12539833#publisher=newsstand"
           }
         ],
         "published": "Fri, 01 Jan 2027 23:31:12 +0530",
@@ -2540,33 +2566,6 @@
         "is_ai_related": false,
         "page": "pe_ib",
         "in_simple_words": "This is good news for general markets — sentiment turned more positive. SpaceX's record-breaking IPO played a major role in Musk's wealth surge, taking his estimated fortune to $953.2 billion.",
-        "means_for_you": [
-          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
-        ],
-        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
-        "watch": "Nifty 50, Sensex"
-      },
-      {
-        "id": "8651c10c2c",
-        "title": "Chartered Speed Files Preliminary Papers With SEBI For Rs 600 Crore IPO",
-        "summary": "Chartered Speed reported revenue from operations of Rs 755 crore in FY26.",
-        "link": "https://www.ndtvprofit.com/markets/chartered-speed-files-preliminary-papers-with-sebi-for-rs-600-crore-ipo-12539797#publisher=newsstand",
-        "source": "NDTV Profit Markets",
-        "sources": [
-          {
-            "name": "NDTV Profit Markets",
-            "url": "https://www.ndtvprofit.com/markets/chartered-speed-files-preliminary-papers-with-sebi-for-rs-600-crore-ipo-12539797#publisher=newsstand"
-          }
-        ],
-        "published": "Fri, 01 Jan 2027 23:13:19 +0530",
-        "sector": "General Markets",
-        "sentiment": {
-          "label": "Neutral",
-          "score": 0
-        },
-        "is_ai_related": false,
-        "page": "pe_ib",
-        "in_simple_words": "Not a big mover either way for general markets right now. Chartered Speed reported revenue from operations of Rs 755 crore in FY26.",
         "means_for_you": [
           "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
         ],
@@ -2986,6 +2985,33 @@
         "watch": "Nifty 50, Sensex"
       },
       {
+        "id": "04dbe5c435",
+        "title": "The Iran war reignites. Markets face a rocky start to 2027.",
+        "summary": "Investors had already begun pricing in the possibility of renewed hostilities on Thursday.",
+        "link": "https://www.livemint.com/market/stock-market-news/the-iran-war-reignites-markets-face-a-rocky-start-to-2027-11798855097578.html",
+        "source": "LiveMint Markets",
+        "sources": [
+          {
+            "name": "LiveMint Markets",
+            "url": "https://www.livemint.com/market/stock-market-news/the-iran-war-reignites-markets-face-a-rocky-start-to-2027-11798855097578.html"
+          }
+        ],
+        "published": "Sat, 02 Jan 2027 07:30:44 +0530",
+        "sector": "General Markets",
+        "sentiment": {
+          "label": "Neutral",
+          "score": 0
+        },
+        "is_ai_related": false,
+        "page": "stock_market",
+        "in_simple_words": "Not a big mover either way for general markets right now. Investors had already begun pricing in the possibility of renewed hostilities on Thursday.",
+        "means_for_you": [
+          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
+        ],
+        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
+        "watch": "Nifty 50, Sensex"
+      },
+      {
         "id": "2da25d436c",
         "title": "Explained: How Polycab, KEI and RR Kabel could face margin pressure as Trump’s 15% copper tariff sends prices soaring",
         "summary": "Trump’s 15% copper tariff has triggered a global price rally, putting Polycab, KEI Industries and RR Kabel in focus. Higher prices could boost revenue realisations and distributor restocking, but rising input costs, margin pressure and weaker demand remain key risks.",
@@ -3122,18 +3148,18 @@
         "watch": "Nifty 50, Sensex"
       },
       {
-        "id": "f70a0fde6f",
-        "title": "Waaree Energies vs Acme Solar vs Vikram Solar: Best solar stock to buy? Govt notifies PM Surya Sarovar Yojana (PM-SSY)",
-        "summary": "Waaree Energies vs Acme Solar vs Vikram Solar: Experts believe solar stocks are expected to benefit after the rollout of PM Surya Sarovar Yojana by the GoI",
-        "link": "https://www.livemint.com/market/stock-market-news/waaree-energies-vs-acme-solar-vs-vikram-solar-best-solar-stock-to-buy-govt-notifies-pm-surya-sarovar-yojana-pmssy-11798791874743.html",
-        "source": "LiveMint Markets",
+        "id": "14104bdb51",
+        "title": "Ramayana Box Office Collection: How Malayalam, Tamil, Telugu And Kannada Versions Contributed To Film's Success",
+        "summary": "Ramayana released on November 5.",
+        "link": "https://www.ndtvprofit.com/entertainment/ramayana-box-office-collection-how-malayalam-tamil-telugu-and-kannada-versions-contributed-to-films-success-12540325#publisher=newsstand",
+        "source": "NDTV Profit Markets",
         "sources": [
           {
-            "name": "LiveMint Markets",
-            "url": "https://www.livemint.com/market/stock-market-news/waaree-energies-vs-acme-solar-vs-vikram-solar-best-solar-stock-to-buy-govt-notifies-pm-surya-sarovar-yojana-pmssy-11798791874743.html"
+            "name": "NDTV Profit Markets",
+            "url": "https://www.ndtvprofit.com/entertainment/ramayana-box-office-collection-how-malayalam-tamil-telugu-and-kannada-versions-contributed-to-films-success-12540325#publisher=newsstand"
           }
         ],
-        "published": "Fri, 01 Jan 2027 15:22:44 +0530",
+        "published": "Sat, 02 Jan 2027 06:56:19 +0530",
         "sector": "General Markets",
         "sentiment": {
           "label": "Neutral",
@@ -3141,7 +3167,115 @@
         },
         "is_ai_related": false,
         "page": "stock_market",
-        "in_simple_words": "Not a big mover either way for general markets right now. Waaree Energies vs Acme Solar vs Vikram Solar: Experts believe solar stocks are expected to benefit after the rollout of PM Surya Sarovar Yojana by the GoI",
+        "in_simple_words": "Not a big mover either way for general markets right now. Ramayana released on November 5.",
+        "means_for_you": [
+          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
+        ],
+        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
+        "watch": "Nifty 50, Sensex"
+      },
+      {
+        "id": "8f0353aa12",
+        "title": "King Box Office Collection Day 9: SRK's Film Sees 42% Jump. Will It Get Weekend Boost? Check Earnings",
+        "summary": "King released on December 24.",
+        "link": "https://www.ndtvprofit.com/entertainment/king-box-office-collection-day-9-srks-film-sees-42-jump-will-it-get-weekend-boost-check-earnings-12540298#publisher=newsstand",
+        "source": "NDTV Profit Markets",
+        "sources": [
+          {
+            "name": "NDTV Profit Markets",
+            "url": "https://www.ndtvprofit.com/entertainment/king-box-office-collection-day-9-srks-film-sees-42-jump-will-it-get-weekend-boost-check-earnings-12540298#publisher=newsstand"
+          }
+        ],
+        "published": "Sat, 02 Jan 2027 06:40:15 +0530",
+        "sector": "General Markets",
+        "sentiment": {
+          "label": "Bullish",
+          "score": 1
+        },
+        "is_ai_related": false,
+        "page": "stock_market",
+        "in_simple_words": "This is good news for general markets — sentiment turned more positive. King released on December 24.",
+        "means_for_you": [
+          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
+        ],
+        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
+        "watch": "Nifty 50, Sensex"
+      },
+      {
+        "id": "3165da25f8",
+        "title": "Blasts Heard In Dubai After US, Israel Launch Fresh Strikes On Iran",
+        "summary": "Dubai is on alert",
+        "link": "https://www.ndtvprofit.com/business/uae-attacked-blasts-heard-in-dubai-after-us-israel-launch-fresh-strikes-on-iran-12540273#publisher=newsstand",
+        "source": "NDTV Profit Markets",
+        "sources": [
+          {
+            "name": "NDTV Profit Markets",
+            "url": "https://www.ndtvprofit.com/business/uae-attacked-blasts-heard-in-dubai-after-us-israel-launch-fresh-strikes-on-iran-12540273#publisher=newsstand"
+          }
+        ],
+        "published": "Sat, 02 Jan 2027 06:23:34 +0530",
+        "sector": "General Markets",
+        "sentiment": {
+          "label": "Neutral",
+          "score": 0
+        },
+        "is_ai_related": false,
+        "page": "stock_market",
+        "in_simple_words": "Not a big mover either way for general markets right now. Dubai is on alert",
+        "means_for_you": [
+          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
+        ],
+        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
+        "watch": "Nifty 50, Sensex"
+      },
+      {
+        "id": "a1ad972e9b",
+        "title": "US, Israel Launch Fresh Strikes Against Iran",
+        "summary": "Iranian state media reported explosions in many places across the country, including in Tehran.",
+        "link": "https://www.ndtvprofit.com/world/us-israel-launch-fresh-strikes-against-iran-explosions-heard-around-the-country-12540174#publisher=newsstand",
+        "source": "NDTV Profit Markets",
+        "sources": [
+          {
+            "name": "NDTV Profit Markets",
+            "url": "https://www.ndtvprofit.com/world/us-israel-launch-fresh-strikes-against-iran-explosions-heard-around-the-country-12540174#publisher=newsstand"
+          }
+        ],
+        "published": "Sat, 02 Jan 2027 05:21:07 +0530",
+        "sector": "General Markets",
+        "sentiment": {
+          "label": "Bullish",
+          "score": 1
+        },
+        "is_ai_related": false,
+        "page": "stock_market",
+        "in_simple_words": "This is good news for general markets — sentiment turned more positive. Iranian state media reported explosions in many places across the country, including in Tehran.",
+        "means_for_you": [
+          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
+        ],
+        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
+        "watch": "Nifty 50, Sensex"
+      },
+      {
+        "id": "7bcbf08942",
+        "title": "Rs 1,498 Crore Invested Without Disclosures: How FPI QSF Closed SEBI Case For Rs 27.62 Lakh",
+        "summary": "Sebi alleged delayed portfolio segregation reporting and investments worth Rs 1,497.78 crore without beneficial ownership disclosures; QSF settled the case without admitting or denying the allegations.",
+        "link": "https://www.ndtvprofit.com/markets/rs-1-498-crore-invested-without-disclosures-how-fpi-qsf-closed-sebi-case-for-rs-27-62-lakh-12539859#publisher=newsstand",
+        "source": "NDTV Profit Markets",
+        "sources": [
+          {
+            "name": "NDTV Profit Markets",
+            "url": "https://www.ndtvprofit.com/markets/rs-1-498-crore-invested-without-disclosures-how-fpi-qsf-closed-sebi-case-for-rs-27-62-lakh-12539859#publisher=newsstand"
+          }
+        ],
+        "published": "Fri, 01 Jan 2027 23:38:44 +0530",
+        "sector": "General Markets",
+        "sentiment": {
+          "label": "Neutral",
+          "score": 0
+        },
+        "is_ai_related": false,
+        "page": "stock_market",
+        "in_simple_words": "Not a big mover either way for general markets right now. Sebi alleged delayed portfolio segregation reporting and investments worth Rs 1,497.78 crore without beneficial ownership disclosures; QSF settled the case without admitting or denying the allegations",
         "means_for_you": [
           "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
         ],
@@ -3223,87 +3357,6 @@
         "is_ai_related": false,
         "page": "stock_market",
         "in_simple_words": "Not a big mover either way for general markets right now. BYD recorded 243,972 vehicle registrations in Brazil during 2026.",
-        "means_for_you": [
-          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
-        ],
-        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
-        "watch": "Nifty 50, Sensex"
-      },
-      {
-        "id": "af9965963b",
-        "title": "DA Hike: Assam Govt Raises Dearness Allowance To 63%, Arrears From July 2026",
-        "summary": "The revised rate will be paid along with the January 2027 salary and pension in February.",
-        "link": "https://www.ndtvprofit.com/personal-finance/da-hike-assam-govt-raises-dearness-allowance-to-63-arrears-from-july-2026-12539829#publisher=newsstand",
-        "source": "NDTV Profit Markets",
-        "sources": [
-          {
-            "name": "NDTV Profit Markets",
-            "url": "https://www.ndtvprofit.com/personal-finance/da-hike-assam-govt-raises-dearness-allowance-to-63-arrears-from-july-2026-12539829#publisher=newsstand"
-          }
-        ],
-        "published": "Fri, 01 Jan 2027 23:23:02 +0530",
-        "sector": "General Markets",
-        "sentiment": {
-          "label": "Neutral",
-          "score": 0
-        },
-        "is_ai_related": false,
-        "page": "stock_market",
-        "in_simple_words": "Not a big mover either way for general markets right now. The revised rate will be paid along with the January 2027 salary and pension in February.",
-        "means_for_you": [
-          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
-        ],
-        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
-        "watch": "Nifty 50, Sensex"
-      },
-      {
-        "id": "8066584c4e",
-        "title": "Vaishno Devi Footfall Hits 14-Year High Of 96.6 Lakh In 2026, Sharpest Surge Since 2012",
-        "summary": "Mata Vaishno Devi shrine",
-        "link": "https://www.ndtvprofit.com/india/vaishno-devi-footfall-hits-14-year-high-of-96-6-lakh-in-2026-sharpest-surge-since-2012-12539767#publisher=newsstand",
-        "source": "NDTV Profit Markets",
-        "sources": [
-          {
-            "name": "NDTV Profit Markets",
-            "url": "https://www.ndtvprofit.com/india/vaishno-devi-footfall-hits-14-year-high-of-96-6-lakh-in-2026-sharpest-surge-since-2012-12539767#publisher=newsstand"
-          }
-        ],
-        "published": "Fri, 01 Jan 2027 23:03:06 +0530",
-        "sector": "General Markets",
-        "sentiment": {
-          "label": "Neutral",
-          "score": 0
-        },
-        "is_ai_related": false,
-        "page": "stock_market",
-        "in_simple_words": "Not a big mover either way for general markets right now. Mata Vaishno Devi shrine",
-        "means_for_you": [
-          "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
-        ],
-        "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
-        "watch": "Nifty 50, Sensex"
-      },
-      {
-        "id": "3deea88e2f",
-        "title": "'Do You Love Me Like A Dog': Netizens React To Alia's Bhow Bhow Chiki Laka' Song From Love & War",
-        "summary": "The film marks another collaboration between Bhansali and Alia after Gangubai Kathiawadi.",
-        "link": "https://www.ndtvprofit.com/entertainment/alia-bhatt-vicky-kaushal-love-and-war-song-do-you-love-me-like-a-dog-bhow-bhow-chiki-laka-video-12539733#publisher=newsstand",
-        "source": "NDTV Profit Markets",
-        "sources": [
-          {
-            "name": "NDTV Profit Markets",
-            "url": "https://www.ndtvprofit.com/entertainment/alia-bhatt-vicky-kaushal-love-and-war-song-do-you-love-me-like-a-dog-bhow-bhow-chiki-laka-video-12539733#publisher=newsstand"
-          }
-        ],
-        "published": "Fri, 01 Jan 2027 22:48:23 +0530",
-        "sector": "General Markets",
-        "sentiment": {
-          "label": "Neutral",
-          "score": 0
-        },
-        "is_ai_related": false,
-        "page": "stock_market",
-        "in_simple_words": "Not a big mover either way for general markets right now. The film marks another collaboration between Bhansali and Alia after Gangubai Kathiawadi.",
         "means_for_you": [
           "Keep an eye on Nifty 50, Sensex — sentiment here is currently supportive."
         ],
@@ -3804,60 +3857,6 @@
         ],
         "why_matters": "Banking is the single heaviest-weighted group in Nifty 50 and Sensex, so it tends to move the index before the index moves it. RBI repo-rate and NPA commentary especially affects NBFCs and housing finance names.",
         "watch": "HDFC Bank, ICICI Bank, SBI, Bank Nifty"
-      },
-      {
-        "id": "ccb8a9ab5d",
-        "title": "YES Bank To Seek Shareholder Nod On Jan 23 For SMBC Board Control: What's On EGM Agenda?",
-        "summary": "YES Bank seeks shareholder approval for SMBC's proposed board control and capital infusion.",
-        "link": "https://www.ndtvprofit.com/business/yes-bank-egm-on-jan-23-shareholders-to-vote-on-smbc-majority-board-control-and-rs-53-180-crore-capital-boost-12539771#publisher=newsstand",
-        "source": "NDTV Profit Markets",
-        "sources": [
-          {
-            "name": "NDTV Profit Markets",
-            "url": "https://www.ndtvprofit.com/business/yes-bank-egm-on-jan-23-shareholders-to-vote-on-smbc-majority-board-control-and-rs-53-180-crore-capital-boost-12539771#publisher=newsstand"
-          }
-        ],
-        "published": "Fri, 01 Jan 2027 22:55:59 +0530",
-        "sector": "Banks & Money",
-        "sentiment": {
-          "label": "Neutral",
-          "score": 0
-        },
-        "is_ai_related": false,
-        "page": "stock_market",
-        "in_simple_words": "Not a big mover either way for banks & money right now. YES Bank seeks shareholder approval for SMBC's proposed board control and capital infusion.",
-        "means_for_you": [
-          "Keep an eye on HDFC Bank, ICICI Bank, SBI, Bank Nifty — sentiment here is currently supportive."
-        ],
-        "why_matters": "Banking is the single heaviest-weighted group in Nifty 50 and Sensex, so it tends to move the index before the index moves it. RBI repo-rate and NPA commentary especially affects NBFCs and housing finance names.",
-        "watch": "HDFC Bank, ICICI Bank, SBI, Bank Nifty"
-      },
-      {
-        "id": "2d344c6416",
-        "title": "Union Bank Of India Officials Arrested In Rs 1-Crore Bribery Case: What CBI Raid Found",
-        "summary": "CBI recovers Rs 10 lakh in coordinated trap operation across Chandigarh, Zirakpur and Panchkula; three bank officials arrested over alleged demand to close vigilance case.",
-        "link": "https://www.ndtvprofit.com/business/union-bank-of-india-officials-arrested-in-rs-1-crore-bribery-case-what-cbi-raid-found-12539693#publisher=newsstand",
-        "source": "NDTV Profit Markets",
-        "sources": [
-          {
-            "name": "NDTV Profit Markets",
-            "url": "https://www.ndtvprofit.com/business/union-bank-of-india-officials-arrested-in-rs-1-crore-bribery-case-what-cbi-raid-found-12539693#publisher=newsstand"
-          }
-        ],
-        "published": "Fri, 01 Jan 2027 22:49:47 +0530",
-        "sector": "Banks & Money",
-        "sentiment": {
-          "label": "Bullish",
-          "score": 1
-        },
-        "is_ai_related": false,
-        "page": "stock_market",
-        "in_simple_words": "This is good news for banks & money — sentiment turned more positive. CBI recovers Rs 10 lakh in coordinated trap operation across Chandigarh, Zirakpur and Panchkula; three bank officials arrested over alleged demand to close vigilance case.",
-        "means_for_you": [
-          "Keep an eye on HDFC Bank, ICICI Bank, SBI, Bank Nifty — sentiment here is currently supportive."
-        ],
-        "why_matters": "Banking is the single heaviest-weighted group in Nifty 50 and Sensex, so it tends to move the index before the index moves it. RBI repo-rate and NPA commentary especially affects NBFCs and housing finance names.",
-        "watch": "HDFC Bank, ICICI Bank, SBI, Bank Nifty"
       }
     ],
     "FMCG": [
@@ -3970,33 +3969,6 @@
         ],
         "why_matters": "Pharma is largely export-driven (US generics), so it reacts sharply to USFDA plant approvals or warning letters — usually stock-specific, not index-wide.",
         "watch": "Sun Pharma, Cipla, Dr Reddy's, Nifty Pharma"
-      },
-      {
-        "id": "462f4c57f7",
-        "title": "Syncom Formulations (India) shares jump 10% after two-day losing streak. What's driving the pharma stock higher?",
-        "summary": "Syncom Formulations shares rose nearly 10% in Friday trading, reaching  ₹31.68 and heading toward a break in a two-session losing streak. The company reported Q2FY27 revenue growth of 13.23% and net profit growth of 60.54%, alongside improved operating profit and margins.",
-        "link": "https://www.livemint.com/market/stock-market-news/syncom-formulations-india-shares-jump-10-after-two-day-losing-streak-whats-driving-the-pharma-stock-higher-11798794792806.html",
-        "source": "LiveMint Markets",
-        "sources": [
-          {
-            "name": "LiveMint Markets",
-            "url": "https://www.livemint.com/market/stock-market-news/syncom-formulations-india-shares-jump-10-after-two-day-losing-streak-whats-driving-the-pharma-stock-higher-11798794792806.html"
-          }
-        ],
-        "published": "Fri, 01 Jan 2027 15:14:47 +0530",
-        "sector": "Medicine & Pharma",
-        "sentiment": {
-          "label": "Bullish",
-          "score": 3
-        },
-        "is_ai_related": false,
-        "page": "stock_market",
-        "in_simple_words": "This is good news for medicine & pharma — sentiment turned more positive. Syncom Formulations shares rose nearly 10% in Friday trading, reaching  ₹31.68 and heading toward a break in a two-session losing streak. The company reported Q2FY27 revenue growth of 13.23% and net p",
-        "means_for_you": [
-          "Keep an eye on Sun Pharma, Cipla, Dr Reddy's, Nifty Pharma — sentiment here is currently supportive."
-        ],
-        "why_matters": "Pharma is largely export-driven (US generics), so it reacts sharply to USFDA plant approvals or warning letters — usually stock-specific, not index-wide.",
-        "watch": "Sun Pharma, Cipla, Dr Reddy's, Nifty Pharma"
       }
     ],
     "Real Estate/Housing": [
@@ -4021,6 +3993,114 @@
         "is_ai_related": false,
         "page": "stock_market",
         "in_simple_words": "Not a big mover either way for real estate/housing right now. Bengaluru-based real estate firm Embassy Group, which holds the remaining 73 per cent stake in WeWork India, might also dilute some shareholdings to raise funds, they added.",
+        "means_for_you": [
+          "Keep an eye on Realty Index, DLF, cement and construction names — sentiment here is currently supportive."
+        ],
+        "why_matters": "Rate-sensitive sector — project financing costs move directly with RBI policy and bond yields.",
+        "watch": "Realty Index, DLF, cement and construction names"
+      },
+      {
+        "id": "c7fd256d1f",
+        "title": "Five defence stocks to watch ahead of Budget 2027",
+        "summary": "Last year, defence stocks fell across the board as the Budget delivered a smaller-than-expected increase in spending, offered no fresh procurement announcements and raised taxes on futures and options trading. What will this year bring?",
+        "link": "https://www.livemint.com/market/stock-market-news/defence-stocks-india-defence-stocks-budget-2027-11798806985236.html",
+        "source": "LiveMint Markets",
+        "sources": [
+          {
+            "name": "LiveMint Markets",
+            "url": "https://www.livemint.com/market/stock-market-news/defence-stocks-india-defence-stocks-budget-2027-11798806985236.html"
+          }
+        ],
+        "published": "Sat, 02 Jan 2027 07:00:03 +0530",
+        "sector": "Real Estate/Housing",
+        "sentiment": {
+          "label": "Neutral",
+          "score": 0
+        },
+        "is_ai_related": false,
+        "page": "stock_market",
+        "in_simple_words": "Not a big mover either way for real estate/housing right now. Last year, defence stocks fell across the board as the Budget delivered a smaller-than-expected increase in spending, offered no fresh procurement announcements and raised taxes on futures and options",
+        "means_for_you": [
+          "Keep an eye on Realty Index, DLF, cement and construction names — sentiment here is currently supportive."
+        ],
+        "why_matters": "Rate-sensitive sector — project financing costs move directly with RBI policy and bond yields.",
+        "watch": "Realty Index, DLF, cement and construction names"
+      },
+      {
+        "id": "eef363dcca",
+        "title": "Iran War Live Updates: US-Israel Strike Iran, Trump Warns Of Retaliation Against Energy Infrastructure",
+        "summary": "US President Donald Trump warns Iran against targeting regional energy infrastructure as fresh military strikes raise fears of a wider Middle East conflict.",
+        "link": "https://www.ndtvprofit.com/world/iran-war-live-updates-us-strikes-iran-trump-warns-of-retaliation-against-energy-infrastructure-12540313#publisher=newsstand",
+        "source": "NDTV Profit Markets",
+        "sources": [
+          {
+            "name": "NDTV Profit Markets",
+            "url": "https://www.ndtvprofit.com/world/iran-war-live-updates-us-strikes-iran-trump-warns-of-retaliation-against-energy-infrastructure-12540313#publisher=newsstand"
+          }
+        ],
+        "published": "Sat, 02 Jan 2027 07:02:36 +0530",
+        "sector": "Real Estate/Housing",
+        "sentiment": {
+          "label": "Bullish",
+          "score": 2
+        },
+        "is_ai_related": false,
+        "page": "stock_market",
+        "in_simple_words": "This is good news for real estate/housing — sentiment turned more positive. US President Donald Trump warns Iran against targeting regional energy infrastructure as fresh military strikes raise fears of a wider Middle East conflict.",
+        "means_for_you": [
+          "Keep an eye on Realty Index, DLF, cement and construction names — sentiment here is currently supportive."
+        ],
+        "why_matters": "Rate-sensitive sector — project financing costs move directly with RBI policy and bond yields.",
+        "watch": "Realty Index, DLF, cement and construction names"
+      },
+      {
+        "id": "a1ebef2ec9",
+        "title": "Trump Threatens To 'Obliterate' Iran's Energy Infrastructure After Fresh Strikes",
+        "summary": "Donald Trump file image.",
+        "link": "https://www.ndtvprofit.com/world/trump-threatens-to-obliterate-irans-energy-infrastructure-if-regional-supplies-are-hit-12540283#publisher=newsstand",
+        "source": "NDTV Profit Markets",
+        "sources": [
+          {
+            "name": "NDTV Profit Markets",
+            "url": "https://www.ndtvprofit.com/world/trump-threatens-to-obliterate-irans-energy-infrastructure-if-regional-supplies-are-hit-12540283#publisher=newsstand"
+          }
+        ],
+        "published": "Sat, 02 Jan 2027 06:53:42 +0530",
+        "sector": "Real Estate/Housing",
+        "sentiment": {
+          "label": "Neutral",
+          "score": 0
+        },
+        "is_ai_related": false,
+        "page": "stock_market",
+        "in_simple_words": "Not a big mover either way for real estate/housing right now. Donald Trump file image.",
+        "means_for_you": [
+          "Keep an eye on Realty Index, DLF, cement and construction names — sentiment here is currently supportive."
+        ],
+        "why_matters": "Rate-sensitive sector — project financing costs move directly with RBI policy and bond yields.",
+        "watch": "Realty Index, DLF, cement and construction names"
+      },
+      {
+        "id": "c7a2900b0a",
+        "title": "Democrats Say They Will Try To Curb Trump's Escalation In Iran",
+        "summary": "US President Donald Trump warns Iran against targeting regional energy infrastructure as fresh military strikes raise fears of a wider Middle East conflict.",
+        "link": "https://www.ndtvprofit.com/world/iran-war-live-updates-us-strikes-iran-trump-warns-of-retaliation-against-energy-infrastructure-12540310#publisher=newsstand",
+        "source": "NDTV Profit Markets",
+        "sources": [
+          {
+            "name": "NDTV Profit Markets",
+            "url": "https://www.ndtvprofit.com/world/iran-war-live-updates-us-strikes-iran-trump-warns-of-retaliation-against-energy-infrastructure-12540310#publisher=newsstand"
+          }
+        ],
+        "published": "Sat, 02 Jan 2027 06:51:56 +0530",
+        "sector": "Real Estate/Housing",
+        "sentiment": {
+          "label": "Bullish",
+          "score": 1
+        },
+        "is_ai_related": false,
+        "page": "stock_market",
+        "in_simple_words": "This is good news for real estate/housing — sentiment turned more positive. US President Donald Trump warns Iran against targeting regional energy infrastructure as fresh military strikes raise fears of a wider Middle East conflict.",
         "means_for_you": [
           "Keep an eye on Realty Index, DLF, cement and construction names — sentiment here is currently supportive."
         ],
@@ -4137,64 +4217,6 @@
         "why_matters": "This sector tracks Brent crude prices closely — rising crude squeezes margins and widens India's import bill; falling crude does the opposite.",
         "watch": "Reliance Industries, ONGC, oil marketing companies"
       }
-    ],
-    "Cars & Vehicles": [
-      {
-        "id": "072b96c182",
-        "title": "December Auto Sales Updates: Hero MotoCorp Total Sales Up 19%, Tata Motors PV Dispatches Rise 20% YoY",
-        "summary": "December Auto Sales",
-        "link": "https://www.ndtvprofit.com/business/december-auto-sales-live-updates-mahindra-ather-hero-motocorp-bajaj-auto-tata-motors-toyota-eicher-motors-ashok-leyland-hyundai-12536809#publisher=newsstand",
-        "source": "NDTV Profit Markets",
-        "sources": [
-          {
-            "name": "NDTV Profit Markets",
-            "url": "https://www.ndtvprofit.com/business/december-auto-sales-live-updates-mahindra-ather-hero-motocorp-bajaj-auto-tata-motors-toyota-eicher-motors-ashok-leyland-hyundai-12536809#publisher=newsstand"
-          }
-        ],
-        "published": "Fri, 01 Jan 2027 23:04:10 +0530",
-        "sector": "Cars & Vehicles",
-        "sentiment": {
-          "label": "Bullish",
-          "score": 1
-        },
-        "is_ai_related": false,
-        "page": "stock_market",
-        "in_simple_words": "This is good news for cars & vehicles — sentiment turned more positive. December Auto Sales",
-        "means_for_you": [
-          "Keep an eye on Maruti Suzuki, Tata Motors, M&M, Bajaj Auto — sentiment here is currently supportive."
-        ],
-        "why_matters": "Auto sales are a live read on consumer demand — rural monsoon strength, urban spend, and financing costs all show up here first.",
-        "watch": "Maruti Suzuki, Tata Motors, M&M, Bajaj Auto"
-      }
-    ],
-    "PSU & Government": [
-      {
-        "id": "a78d622b5c",
-        "title": "Budget 2027 Expectations Updates: What Taxpayers, Investors And Industry Want From FM Nirmala Sitharaman",
-        "summary": "Follow this space for the latest developments, reactions and updates ahead of the Union Budget 2027.",
-        "link": "https://www.ndtvprofit.com/business/budget-2027-expectations-live-updates-what-taxpayers-investors-and-industry-want-from-finance-minister-nirmala-sitharaman-12536893#publisher=newsstand",
-        "source": "NDTV Profit Markets",
-        "sources": [
-          {
-            "name": "NDTV Profit Markets",
-            "url": "https://www.ndtvprofit.com/business/budget-2027-expectations-live-updates-what-taxpayers-investors-and-industry-want-from-finance-minister-nirmala-sitharaman-12536893#publisher=newsstand"
-          }
-        ],
-        "published": "Fri, 01 Jan 2027 23:03:27 +0530",
-        "sector": "PSU & Government",
-        "sentiment": {
-          "label": "Neutral",
-          "score": 0
-        },
-        "is_ai_related": false,
-        "page": "stock_market",
-        "in_simple_words": "Not a big mover either way for psu & government right now. Follow this space for the latest developments, reactions and updates ahead of the Union Budget 2027.",
-        "means_for_you": [
-          "Keep an eye on PSU Bank Index, disinvestment-linked names — sentiment here is currently supportive."
-        ],
-        "why_matters": "PSU stocks react to government policy, budget allocations, and disinvestment news more than quarterly earnings alone.",
-        "watch": "PSU Bank Index, disinvestment-linked names"
-      }
     ]
   },
   "ai_in_finance": [
@@ -4307,33 +4329,6 @@
       "watch": "Nifty 50, Sensex"
     },
     {
-      "id": "e9140984d4",
-      "title": "Adani bets Rs 2.5 lakh cr on  nuclear power, commits $100B to AI data centres",
-      "summary": "The group plans to make five 'generational bets' to strengthen India's strategic capabilities, identifying energy, infrastructure and artificial intelligence as the new currency of national power.",
-      "link": "https://yourstory.com/2027/01/adani-bets-rs-25-lakh-cr-on--nuclear-power-commits-100b-to-ai-data-centres",
-      "source": "YourStory",
-      "sources": [
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2027/01/adani-bets-rs-25-lakh-cr-on--nuclear-power-commits-100b-to-ai-data-centres"
-        }
-      ],
-      "published": "Fri, 01 Jan 2027 09:27:22 GMT",
-      "sector": "Real Estate/Housing",
-      "sentiment": {
-        "label": "Neutral",
-        "score": 0
-      },
-      "is_ai_related": true,
-      "page": "startups",
-      "in_simple_words": "Not a big mover either way for real estate/housing right now. The group plans to make five 'generational bets' to strengthen India's strategic capabilities, identifying energy, infrastructure and artificial intelligence as the new currency of national power.",
-      "means_for_you": [
-        "Keep an eye on Realty Index, DLF, cement and construction names — sentiment here is currently supportive."
-      ],
-      "why_matters": "Rate-sensitive sector — project financing costs move directly with RBI policy and bond yields.",
-      "watch": "Realty Index, DLF, cement and construction names"
-    },
-    {
       "id": "1653dbf772",
       "title": "AI could upend cybersecurity; online world will never be the same again, says Ashwini Vaishnaw",
       "summary": "Electronics and Information Technology Minister Vaishnaw said increasingly powerful AI models were creating a new category of cyber threats that could expose weaknesses in existing security mechanisms, making it necessary to rethink the architecture of digital systems.",
@@ -4359,6 +4354,33 @@
       ],
       "why_matters": "A broad story without one clear sector driver — worth tracking the index reaction rather than betting on a specific stock off this alone.",
       "watch": "Nifty 50, Sensex"
+    },
+    {
+      "id": "e9140984d4",
+      "title": "Adani bets Rs 2.5 lakh cr on  nuclear power, commits $100B to AI data centres",
+      "summary": "The group plans to make five 'generational bets' to strengthen India's strategic capabilities, identifying energy, infrastructure and artificial intelligence as the new currency of national power.",
+      "link": "https://yourstory.com/2027/01/adani-bets-rs-25-lakh-cr-on--nuclear-power-commits-100b-to-ai-data-centres",
+      "source": "YourStory",
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2027/01/adani-bets-rs-25-lakh-cr-on--nuclear-power-commits-100b-to-ai-data-centres"
+        }
+      ],
+      "published": "Fri, 01 Jan 2027 09:27:22 GMT",
+      "sector": "Real Estate/Housing",
+      "sentiment": {
+        "label": "Neutral",
+        "score": 0
+      },
+      "is_ai_related": true,
+      "page": "startups",
+      "in_simple_words": "Not a big mover either way for real estate/housing right now. The group plans to make five 'generational bets' to strengthen India's strategic capabilities, identifying energy, infrastructure and artificial intelligence as the new currency of national power.",
+      "means_for_you": [
+        "Keep an eye on Realty Index, DLF, cement and construction names — sentiment here is currently supportive."
+      ],
+      "why_matters": "Rate-sensitive sector — project financing costs move directly with RBI policy and bond yields.",
+      "watch": "Realty Index, DLF, cement and construction names"
     },
     {
       "id": "be5b9c678a",
@@ -4447,7 +4469,7 @@
       "investment_implication": "Worth watching: Nifty 50, Sensex, USD-INR, India VIX"
     },
     "one_chart_question": "How has the stock price moved over the last year?",
-    "one_chart_insight": "The stock moved -24.0% over the last year (revenue history wasn't available to compare).",
+    "one_chart_insight": "The stock moved -11.2% over the last year (revenue history wasn't available to compare).",
     "one_concept": {
       "concept_name": "N/A",
       "company_example": "N/A",
@@ -4459,13 +4481,13 @@
       "what_could_move_it_down": "N/A"
     },
     "money_behind_business": {
-      "concept": "Operating Leverage",
+      "concept": "Free Cash Flow Conversion",
       "mechanism": "Not enough real cash-flow data available today to illustrate this concretely."
     },
     "industry_of_day": {
-      "sector": "IT & Software",
-      "overview": "IT earns most revenue in dollars from US/Europe clients, so it reacts more to US demand signals and the rupee-dollar rate than domestic news. Today's move: 0.44% (Growing).",
-      "who_wins": "Watch: TCS, Infosys, Wipro, HCLTech, Nifty IT. (Market-share and margin specifics for a full industry comparison need a paid data source or Gemini — this is mechanism-level only.)"
+      "sector": "Cars & Vehicles",
+      "overview": "Auto sales are a live read on consumer demand — rural monsoon strength, urban spend, and financing costs all show up here first. Today's move: 1.98% (Winning).",
+      "who_wins": "Watch: Maruti Suzuki, Tata Motors, M&M, Bajaj Auto. (Market-share and margin specifics for a full industry comparison need a paid data source or Gemini — this is mechanism-level only.)"
     },
     "bull_vs_bear": {
       "bull_case": [],
@@ -4484,8 +4506,8 @@
       ]
     },
     "do_the_math": {
-      "question": "Revenue = ₹1500 Cr, EBITDA Margin = 20%. Revenue falls 5%. What happens to EBITDA?",
-      "answer": "₹300 Cr → ₹285 Cr (a 5% revenue fall becomes a 5% EBITDA fall at a constant margin)."
+      "question": "Revenue = ₹1000 Cr, EBITDA Margin = 15%. Revenue falls 15%. What happens to EBITDA?",
+      "answer": "₹150 Cr → ₹128 Cr (a 15% revenue fall becomes a 15% EBITDA fall at a constant margin)."
     },
     "money_trail": {
       "fii": "Not mentioned in today's headlines.",
@@ -4549,219 +4571,219 @@
     "price_series": [
       {
         "date": "2025-12-31",
-        "close": 3295.6
+        "close": 949.05
       },
       {
         "date": "2026-01-07",
-        "close": 3192.5
+        "close": 925.45
       },
       {
         "date": "2026-01-14",
-        "close": 3122.6
+        "close": 920.35
       },
       {
         "date": "2026-01-21",
-        "close": 3200.1
+        "close": 932.7
       },
       {
         "date": "2026-01-28",
-        "close": 2999.1
+        "close": 953.1
       },
       {
         "date": "2026-02-04",
-        "close": 2909.8
+        "close": 927.1
       },
       {
         "date": "2026-02-11",
-        "close": 2694.9
+        "close": 924.7
       },
       {
         "date": "2026-02-18",
-        "close": 2629.3
+        "close": 907.6
       },
       {
         "date": "2026-02-25",
-        "close": 2587.8
+        "close": 868.65
       },
       {
         "date": "2026-03-04",
-        "close": 2464.9
+        "close": 833.95
       },
       {
         "date": "2026-03-11",
-        "close": 2440.8
+        "close": 843.05
       },
       {
         "date": "2026-03-18",
-        "close": 2377.4
+        "close": 782.3
       },
       {
         "date": "2026-03-25",
-        "close": 2408.2
+        "close": 742.25
       },
       {
         "date": "2026-04-01",
-        "close": 2559.2
+        "close": 816.1
       },
       {
         "date": "2026-04-08",
-        "close": 2554.9
+        "close": 809.9
       },
       {
         "date": "2026-04-15",
-        "close": 2538.5
+        "close": 799.9
       },
       {
         "date": "2026-04-22",
-        "close": 2474.7
+        "close": 779.0
       },
       {
         "date": "2026-04-29",
-        "close": 2435.4
+        "close": 796.55
       },
       {
         "date": "2026-05-06",
-        "close": 2272.8
+        "close": 749.6
       },
       {
         "date": "2026-05-13",
-        "close": 2327.4
+        "close": 759.5
       },
       {
         "date": "2026-05-20",
-        "close": 2284.2
+        "close": 758.65
       },
       {
         "date": "2026-05-27",
-        "close": 2241.7
+        "close": 753.65
       },
       {
         "date": "2026-06-03",
-        "close": 2153.9
+        "close": 746.85
       },
       {
         "date": "2026-06-10",
-        "close": 2223.0
+        "close": 787.1
       },
       {
         "date": "2026-06-17",
-        "close": 2109.0
+        "close": 793.2
       },
       {
         "date": "2026-06-24",
-        "close": 1982.6
+        "close": 796.15
       },
       {
         "date": "2026-07-01",
-        "close": 2057.5
+        "close": 810.3
       },
       {
         "date": "2026-07-08",
-        "close": 2189.2
+        "close": 815.45
       },
       {
         "date": "2026-07-15",
-        "close": 2208.3
+        "close": 753.15
       },
       {
         "date": "2026-07-22",
-        "close": 2446.6
+        "close": 748.2
       },
       {
         "date": "2026-07-29",
-        "close": 2413.0
+        "close": 735.0
       },
       {
         "date": "2026-08-05",
-        "close": 2349.7
+        "close": 729.0
       },
       {
         "date": "2026-08-12",
-        "close": 2289.0
+        "close": 720.0
       },
       {
         "date": "2026-08-19",
-        "close": 2270.0
+        "close": 727.2
       },
       {
         "date": "2026-08-26",
-        "close": 2348.0
+        "close": 700.8
       },
       {
         "date": "2026-09-02",
-        "close": 2208.0
+        "close": 687.1
       },
       {
         "date": "2026-09-09",
-        "close": 2188.8
+        "close": 721.5
       },
       {
         "date": "2026-09-16",
-        "close": 2089.6
+        "close": 737.25
       },
       {
         "date": "2026-09-23",
-        "close": 2050.6
+        "close": 708.7
       },
       {
         "date": "2026-09-30",
-        "close": 2080.3
+        "close": 702.75
       },
       {
         "date": "2026-10-07",
-        "close": 2304.9
+        "close": 710.7
       },
       {
         "date": "2026-10-14",
-        "close": 2529.0
+        "close": 706.95
       },
       {
         "date": "2026-10-21",
-        "close": 2460.0
+        "close": 685.3
       },
       {
         "date": "2026-10-28",
-        "close": 2436.0
+        "close": 736.7
       },
       {
         "date": "2026-11-04",
-        "close": 2472.1
+        "close": 806.6
       },
       {
         "date": "2026-11-11",
-        "close": 2379.5
+        "close": 808.15
       },
       {
         "date": "2026-11-18",
-        "close": 2517.3
+        "close": 846.2
       },
       {
         "date": "2026-11-25",
-        "close": 2522.3
+        "close": 858.15
       },
       {
         "date": "2026-12-02",
-        "close": 2693.0
+        "close": 866.5
       },
       {
         "date": "2026-12-09",
-        "close": 2562.1
+        "close": 879.0
       },
       {
         "date": "2026-12-16",
-        "close": 2500.0
+        "close": 865.0
       },
       {
         "date": "2026-12-23",
-        "close": 2432.4
+        "close": 831.8
       },
       {
         "date": "2026-12-30",
-        "close": 2518.9
+        "close": 847.9
       },
       {
         "date": "2027-01-01",
-        "close": 2506.0
+        "close": 842.5
       }
     ],
     "revenue_series": []
